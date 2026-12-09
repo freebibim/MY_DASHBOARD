@@ -1,0 +1,2529 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <meta name="theme-color" content="#0F1115" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="나만의 대시보드" />
+  <title>나만의 대시보드</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'%3E%3Crect width='128' height='128' rx='28' fill='%230F1115'/%3E%3Cpath d='M22 92 L54 42 L74 70 L88 52 L106 92 Z' fill='%23F97316'/%3E%3Ccircle cx='90' cy='34' r='10' fill='%2310B981'/%3E%3C/svg%3E" />
+  <link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'%3E%3Crect width='128' height='128' rx='28' fill='%230F1115'/%3E%3Cpath d='M22 92 L54 42 L74 70 L88 52 L106 92 Z' fill='%23F97316'/%3E%3Ccircle cx='90' cy='34' r='10' fill='%2310B981'/%3E%3C/svg%3E" />
+  <style>
+    :root {
+      --bg: #0F1115;
+      --surface: #171A21;
+      --surface-2: #1E222B;
+      --surface-3: #252A36;
+      --border: #2B3140;
+      --text: #F1F5F9;
+      --text-dim: #94A3B8;
+      --text-muted: #64748B;
+      --accent: #F97316;
+      --accent-soft: rgba(249, 115, 22, 0.14);
+      --accent-hover: #EA580C;
+      --emerald: #10B981;
+      --emerald-soft: rgba(16, 185, 129, 0.15);
+      --forest: #143325;
+      --forest-border: #1F4E38;
+      --blue: #38BDF8;
+      --blue-soft: rgba(56, 189, 248, 0.14);
+      --amber: #F59E0B;
+      --amber-soft: rgba(245, 158, 11, 0.15);
+      --red: #EF4444;
+      --red-soft: rgba(239, 68, 68, 0.15);
+      --radius: 14px;
+      --radius-sm: 10px;
+      --nav-h: 64px;
+      --sidebar-w: 228px;
+      --font: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Pretendard", "Malgun Gothic", "Segoe UI", sans-serif;
+    }
+    * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+    html, body {
+      margin: 0; padding: 0;
+      background: var(--bg); color: var(--text);
+      font-family: var(--font); font-size: 14px; line-height: 1.5;
+      min-height: 100%; overflow-x: hidden;
+    }
+    a { color: inherit; text-decoration: none; }
+    button, input, select, textarea { font-family: inherit; color: inherit; }
+    button { cursor: pointer; border: none; background: none; padding: 0; }
+    input, select, textarea {
+      background: var(--bg); border: 1px solid var(--border);
+      border-radius: 10px; padding: 9px 12px; font-size: 13.5px; color: var(--text);
+      outline: none; width: 100%;
+    }
+    input:focus, select:focus, textarea:focus { border-color: var(--accent); }
+    textarea { resize: vertical; }
+
+    /* Layout Shell */
+    .app-shell { display: flex; min-height: 100vh; }
+    .sidebar {
+      display: none; position: fixed; top: 0; left: 0; bottom: 0;
+      width: var(--sidebar-w); background: var(--surface);
+      border-right: 1px solid var(--border); padding: 20px 14px;
+      flex-direction: column; z-index: 40;
+    }
+    .brand {
+      display: flex; align-items: center; gap: 10px;
+      padding: 6px 10px 18px; border-bottom: 1px solid var(--border); margin-bottom: 14px;
+    }
+    .brand-icon {
+      width: 34px; height: 34px; border-radius: 10px;
+      background: linear-gradient(135deg, #F97316, #EA580C);
+      display: flex; align-items: center; justify-content: center;
+      font-size: 18px; flex-shrink: 0;
+    }
+    .brand-title { font-weight: 800; font-size: 15px; letter-spacing: -0.3px; }
+    .brand-sub { font-size: 11px; color: var(--text-dim); }
+    .side-nav { display: flex; flex-direction: column; gap: 6px; flex: 1; }
+    .side-btn {
+      display: flex; align-items: center; gap: 10px; width: 100%;
+      padding: 11px 12px; border-radius: 11px; font-size: 13.5px; font-weight: 600;
+      color: var(--text-dim); transition: all 0.15s; text-align: left;
+    }
+    .side-btn:hover { background: var(--surface-2); color: var(--text); }
+    .side-btn.active { background: var(--accent-soft); color: var(--accent); }
+    .side-btn .badge-cnt {
+      margin-left: auto; font-size: 11px; padding: 2px 7px; border-radius: 99px;
+      background: var(--surface-3); color: var(--text-dim);
+    }
+    .side-btn.active .badge-cnt { background: var(--accent); color: #fff; }
+    .side-footer { padding-top: 14px; border-top: 1px solid var(--border); display: flex; flex-direction: column; gap: 8px; }
+
+    .main-wrap {
+      flex: 1; width: 100%;
+      padding-bottom: calc(var(--nav-h) + 28px + env(safe-area-inset-bottom));
+    }
+    .topbar {
+      position: sticky; top: 0; z-index: 30;
+      background: rgba(15, 17, 21, 0.88); backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+      padding: 10px 16px; display: flex; align-items: center; justify-content: space-between; gap: 8px;
+    }
+    .topbar-left { display: flex; align-items: center; gap: 8px; min-width: 0; }
+    .topbar-title { font-weight: 800; font-size: 15px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .sync-dot {
+      width: 7px; height: 7px; border-radius: 50%; background: var(--emerald);
+      flex-shrink: 0; display: inline-block;
+    }
+    .topbar-actions { display: flex; align-items: center; gap: 6px; flex-shrink: 0; }
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 5px;
+      padding: 7px 12px; border-radius: 10px; font-size: 12.5px; font-weight: 600;
+      transition: all 0.15s; white-space: nowrap;
+    }
+    .btn-primary { background: var(--accent); color: #fff; }
+    .btn-primary:hover { background: var(--accent-hover); }
+    .btn-emerald { background: var(--emerald); color: #052e16; }
+    .btn-emerald:hover { filter: brightness(1.06); }
+    .btn-ghost { background: var(--surface-2); color: var(--text); border: 1px solid var(--border); }
+    .btn-ghost:hover { background: var(--surface-3); }
+    .btn-danger { background: var(--red-soft); color: #FCA5A5; border: 1px solid rgba(239,68,68,0.3); }
+    .btn-sm { padding: 5px 9px; font-size: 12px; border-radius: 8px; }
+    .btn-xs { padding: 4px 8px; font-size: 11.5px; border-radius: 7px; }
+
+    .content { max-width: 1060px; margin: 0 auto; padding: 14px 14px 20px; }
+
+    /* Mobile Bottom Nav */
+    .bottom-nav {
+      position: fixed; left: 0; right: 0; bottom: 0; z-index: 40;
+      height: calc(var(--nav-h) + env(safe-area-inset-bottom));
+      padding-bottom: env(safe-area-inset-bottom);
+      background: rgba(23, 26, 33, 0.96); backdrop-filter: blur(14px);
+      border-top: 1px solid var(--border);
+      display: grid; grid-template-columns: repeat(4, 1fr);
+    }
+    .bnav-btn {
+      display: flex; flex-direction: column; align-items: center; justify-content: center;
+      gap: 3px; color: var(--text-muted); font-size: 11px; font-weight: 600; position: relative;
+    }
+    .bnav-btn .ico { font-size: 19px; line-height: 1; }
+    .bnav-btn.active { color: var(--accent); }
+    .bnav-btn.active::before {
+      content: ""; position: absolute; top: 0; left: 22%; right: 22%; height: 2.5px;
+      background: var(--accent); border-radius: 0 0 4px 4px;
+    }
+
+    /* Hero Banners */
+    .hero {
+      border-radius: 16px; padding: 18px; margin-bottom: 14px;
+      position: relative; overflow: hidden;
+    }
+    .hero-orange {
+      background: linear-gradient(135deg, #EA580C 0%, #C2410C 55%, #9A3412 100%);
+      color: #fff;
+    }
+    .hero-forest {
+      background: linear-gradient(135deg, #163C2B 0%, #102B1F 100%);
+      border: 1px solid var(--forest-border); color: #ECFDF5;
+    }
+    .hero-slate {
+      background: linear-gradient(135deg, #1E293B 0%, #0F172A 100%);
+      border: 1px solid #334155; color: #F8FAFC;
+    }
+    .hero-title { font-size: 20px; font-weight: 800; margin: 0 0 6px; letter-spacing: -0.4px; }
+    .hero-desc { font-size: 13px; opacity: 0.92; margin: 0 0 12px; line-height: 1.55; }
+    .hero-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; font-size: 12px; }
+    .hero-pill {
+      padding: 4px 10px; border-radius: 99px; font-weight: 600; font-size: 12px;
+      background: rgba(255,255,255,0.16); color: #fff;
+    }
+    .hero-pill.active { background: #fff; color: #C2410C; }
+
+    /* Filters & Controls */
+    .scroll-row {
+      display: flex; gap: 7px; overflow-x: auto; padding-bottom: 6px; margin-bottom: 10px;
+      scrollbar-width: none;
+    }
+    .scroll-row::-webkit-scrollbar { display: none; }
+    .chip {
+      flex-shrink: 0; padding: 6px 12px; border-radius: 99px;
+      background: var(--surface); border: 1px solid var(--border);
+      color: var(--text-dim); font-size: 12.5px; font-weight: 600; transition: all 0.15s;
+    }
+    .chip:hover { border-color: #475569; color: var(--text); }
+    .chip.active { background: var(--text); color: var(--bg); border-color: var(--text); }
+    .chip.active-orange { background: var(--accent); color: #fff; border-color: var(--accent); }
+    .chip.active-emerald { background: var(--emerald); color: #052e16; border-color: var(--emerald); }
+    .chip.active-blue { background: var(--blue); color: #082f49; border-color: var(--blue); }
+
+    .subtabs {
+      display: inline-flex; gap: 4px; padding: 4px; border-radius: 12px;
+      background: var(--surface); border: 1px solid var(--border); margin-bottom: 12px;
+    }
+    .subtab {
+      padding: 7px 14px; border-radius: 9px; font-size: 13px; font-weight: 700; color: var(--text-dim);
+    }
+    .subtab.active { background: var(--surface-3); color: var(--text); }
+
+    .search-bar { display: flex; gap: 8px; margin-bottom: 10px; }
+    .search-bar input { flex: 1; }
+    .search-bar select { width: auto; min-width: 112px; }
+
+    /* Cards & Grids */
+    .card-grid { display: grid; grid-template-columns: 1fr; gap: 12px; }
+    .card {
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: var(--radius); padding: 15px; transition: border-color 0.15s;
+    }
+    .card:hover { border-color: #3B4459; }
+    .card.dimmed { opacity: 0.56; }
+    .card-top { display: flex; align-items: flex-start; justify-content: space-between; gap: 10px; margin-bottom: 8px; }
+    .card-title { font-size: 15px; font-weight: 700; line-height: 1.4; margin: 0; letter-spacing: -0.2px; }
+    .card-title a:hover { color: var(--accent); text-decoration: underline; }
+    .meta-row { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; font-size: 12px; color: var(--text-dim); margin: 5px 0 8px; }
+
+    /* Tags / Badges */
+    .tag {
+      display: inline-flex; align-items: center; gap: 3px;
+      padding: 2px 8px; border-radius: 6px; font-size: 11px; font-weight: 700;
+      background: var(--surface-3); color: var(--text-dim);
+    }
+    .tag-orange { background: var(--accent-soft); color: #FB923C; }
+    .tag-emerald { background: var(--emerald-soft); color: #34D399; }
+    .tag-blue { background: var(--blue-soft); color: #7DD3FC; }
+    .tag-amber { background: var(--amber-soft); color: #FCD34D; }
+    .tag-red { background: var(--red-soft); color: #FCA5A5; }
+
+    .why-box {
+      background: var(--surface-2); border-left: 3px solid var(--accent);
+      border-radius: 8px; padding: 9px 11px; font-size: 12.5px; color: #CBD5E1;
+      margin: 8px 0 10px; line-height: 1.5;
+    }
+    .why-box.green { border-left-color: var(--emerald); }
+    .why-box.blue { border-left-color: var(--blue); }
+
+    .card-foot {
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+      gap: 8px; padding-top: 10px; border-top: 1px solid rgba(255,255,255,0.06);
+    }
+    .stars { display: inline-flex; align-items: center; gap: 3px; }
+    .star-btn {
+      font-size: 17px; line-height: 1; padding: 3px; color: #334155; transition: transform 0.1s;
+    }
+    .star-btn.on { color: var(--accent); }
+    .star-btn:active { transform: scale(1.2); }
+
+    /* Progress / Score Bars */
+    .bar-wrap { height: 7px; background: var(--surface-3); border-radius: 99px; overflow: hidden; flex: 1; }
+    .bar-fill { height: 100%; border-radius: 99px; background: var(--accent); transition: width 0.25s; }
+    .bar-fill.emerald { background: var(--emerald); }
+    .bar-fill.amber { background: var(--amber); }
+
+    /* Hotdeal Specific */
+    .price-row { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; margin-bottom: 6px; }
+    .price-main { font-size: 20px; font-weight: 800; letter-spacing: -0.5px; color: #fff; }
+    .price-sub { font-size: 12px; color: var(--text-dim); }
+    .bullet-list { margin: 6px 0; padding-left: 16px; font-size: 12.5px; }
+    .bullet-list li { margin-bottom: 3px; }
+    .bullet-list.pros li { color: #CBD5E1; }
+    .bullet-list.cons li { color: #FCA5A5; }
+
+    /* Spot Specific */
+    .spot-card { display: flex; gap: 13px; align-items: stretch; cursor: pointer; }
+    .spot-dist {
+      width: 66px; flex-shrink: 0; border-radius: 11px; background: var(--surface-2);
+      border: 1px solid var(--border); display: flex; flex-direction: column;
+      align-items: center; justify-content: center; padding: 8px 4px; text-align: center;
+    }
+    .spot-dist-num { font-size: 17px; font-weight: 800; color: var(--text); line-height: 1.15; }
+    .spot-dist-unit { font-size: 10.5px; color: var(--text-dim); margin-top: 2px; }
+    .spot-body { flex: 1; min-width: 0; }
+
+    /* Section Panels */
+    .panel {
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: var(--radius); padding: 16px; margin-top: 16px;
+    }
+    .panel-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 12px; }
+    .panel-title { font-size: 15px; font-weight: 800; margin: 0; }
+    .weight-row { display: grid; grid-template-columns: 92px 1fr 42px; align-items: center; gap: 10px; margin-bottom: 8px; font-size: 12.5px; }
+
+    /* Modals */
+    .modal-backdrop {
+      position: fixed; inset: 0; z-index: 80;
+      background: rgba(0, 0, 0, 0.72); backdrop-filter: blur(4px);
+      display: none; align-items: flex-end; justify-content: center;
+    }
+    .modal-backdrop.open { display: flex; }
+    .modal-sheet {
+      width: 100%; max-width: 640px; max-height: 90vh;
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: 20px 20px 0 0; display: flex; flex-direction: column; overflow: hidden;
+      animation: slideUp 0.18s ease-out;
+    }
+    @keyframes slideUp { from { transform: translateY(24px); opacity: 0.6; } to { transform: translateY(0); opacity: 1; } }
+    .modal-head {
+      padding: 15px 18px; border-bottom: 1px solid var(--border);
+      display: flex; align-items: center; justify-content: space-between; gap: 10px;
+    }
+    .modal-title { font-size: 16px; font-weight: 800; margin: 0; }
+    .modal-body { padding: 16px 18px 24px; overflow-y: auto; flex: 1; }
+    .close-btn {
+      width: 32px; height: 32px; border-radius: 50%; background: var(--surface-2);
+      color: var(--text-dim); font-size: 16px; display: flex; align-items: center; justify-content: center;
+    }
+    .close-btn:hover { background: var(--surface-3); color: #fff; }
+
+    .kv-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; margin: 12px 0; }
+    .kv-box { background: var(--surface-2); border: 1px solid var(--border); border-radius: 10px; padding: 10px 12px; }
+    .kv-label { font-size: 11px; color: var(--text-dim); margin-bottom: 3px; }
+    .kv-val { font-size: 13.5px; font-weight: 700; color: var(--text); }
+
+    .form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+    .form-field { display: flex; flex-direction: column; gap: 5px; margin-bottom: 10px; }
+    .form-field.full { grid-column: 1 / -1; }
+    .form-field label { font-size: 12px; font-weight: 600; color: var(--text-dim); }
+
+    /* Toast */
+    .toast {
+      position: fixed; left: 50%; bottom: calc(var(--nav-h) + 18px);
+      transform: translateX(-50%) translateY(16px); z-index: 120;
+      background: #1E293B; color: #fff; border: 1px solid #475569;
+      padding: 10px 16px; border-radius: 99px; font-size: 13px; font-weight: 600;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.45); opacity: 0; pointer-events: none;
+      transition: all 0.2s; max-width: 90vw; text-align: center;
+    }
+    .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+
+    .empty-box {
+      text-align: center; padding: 36px 16px; color: var(--text-dim);
+      background: var(--surface); border: 1px dashed var(--border); border-radius: var(--radius);
+    }
+
+    /* Desktop Responsive */
+    @media (min-width: 900px) {
+      .sidebar { display: flex; }
+      .bottom-nav { display: none; }
+      .main-wrap { margin-left: var(--sidebar-w); padding-bottom: 36px; }
+      .card-grid.cols-2 { grid-template-columns: repeat(2, 1fr); }
+      .modal-backdrop { align-items: center; padding: 20px; }
+      .modal-sheet { border-radius: 18px; max-height: 85vh; }
+      .toast { bottom: 26px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Desktop Sidebar -->
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-icon">⛰️</div>
+        <div>
+          <div class="brand-title">나만의 대시보드</div>
+          <div class="brand-sub">Briefing · Deals · Spots</div>
+        </div>
+      </div>
+      <nav class="side-nav" id="sideNav"></nav>
+      <div class="side-footer">
+        <button class="btn btn-primary" data-action="open-update">✨ 데이터 업데이트</button>
+        <button class="btn btn-ghost" data-action="open-settings">⚙️ 설정 · 백업 · 자동연동</button>
+      </div>
+    </aside>
+
+    <!-- Main Container -->
+    <div class="main-wrap">
+      <header class="topbar">
+        <div class="topbar-left">
+          <span class="sync-dot" id="syncDot" title="로컬 저장 정상"></span>
+          <span class="topbar-title" id="topbarTitle">데일리 유튜브 브리핑</span>
+        </div>
+        <div class="topbar-actions">
+          <button class="btn btn-primary btn-sm" data-action="open-update">✨ 업데이트</button>
+          <button class="btn btn-ghost btn-sm" data-action="open-settings">⚙️ 설정</button>
+        </div>
+      </header>
+
+      <main class="content" id="appContent"></main>
+    </div>
+
+    <!-- Mobile Bottom Nav -->
+    <nav class="bottom-nav" id="bottomNav"></nav>
+  </div>
+
+  <!-- Shared Modal -->
+  <div class="modal-backdrop" id="modalBackdrop" data-action="close-modal-bg">
+    <div class="modal-sheet" role="dialog" aria-modal="true">
+      <div class="modal-head">
+        <h3 class="modal-title" id="modalTitle">상세 정보</h3>
+        <button class="close-btn" data-action="close-modal" aria-label="닫기">✕</button>
+      </div>
+      <div class="modal-body" id="modalBody"></div>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div class="toast" id="toast"></div>
+
+<script>
+(function () {
+  'use strict';
+
+  const STORAGE_KEY = 'my_dashboard_gh_v1';
+
+  /* ==================== Safe Storage ==================== */
+  const memStore = {};
+  const storage = {
+    get(key) {
+      try { return window.localStorage.getItem(key); } catch (e) { return memStore[key] || null; }
+    },
+    set(key, val) {
+      try { window.localStorage.setItem(key, val); } catch (e) { memStore[key] = val; }
+    },
+    remove(key) {
+      try { window.localStorage.removeItem(key); } catch (e) { delete memStore[key]; }
+    }
+  };
+
+  /* ==================== Constants ==================== */
+  const TABS = [
+    { id: 'youtube', label: '브리핑', fullTitle: '데일리 유튜브 브리핑', icon: '🎧' },
+    { id: 'deals',   label: '핫딜',   fullTitle: '백패킹/등산 핫딜 레이더', icon: '🔥' },
+    { id: 'spots',   label: '박지',   fullTitle: '국내 백패킹 박지 리스트', icon: '⛺' },
+    { id: 'news',    label: '장비·이슈', fullTitle: '최신 장비 & 핫이슈', icon: '🗞️' }
+  ];
+
+  const YT_CATS = {
+    outdoor: { name: '백패킹·등산', color: 'tag-emerald' },
+    tech:    { name: 'AI·테크',    color: 'tag-blue' },
+    science: { name: '과학',       color: 'tag-blue' },
+    human:   { name: '인문·역사',   color: 'tag-amber' },
+    sports:  { name: '스포츠·취미', color: 'tag-orange' },
+    talk:    { name: '가벼운 토크', color: '' },
+    news:    { name: '시사·경제',   color: 'tag-red' }
+  };
+
+  const GAP_SUGGESTIONS = [
+    { name: '체인젠 / 동계 아이젠 & 스패츠', cat: '동계용품', targetPrice: 55000, currency: 'KRW', note: '290mm(XL) 호환 필수' },
+    { name: '소이어 스퀴즈 / 28mm 정수필터', cat: '취사·식수', targetPrice: 48000, currency: 'KRW', note: 'Cnoc VectoX 2L 28mm 호환' },
+    { name: '초경량 고어텍스 레인 팬츠 (34/L)', cat: '의류', targetPrice: 160000, currency: 'KRW', note: '방수 하의 보강용' },
+    { name: '850~1000FP 경량 동계 다운 파카 (US L)', cat: '의류', targetPrice: 280000, currency: 'KRW', note: '영하권 박지 정체 보온용' },
+    { name: '나이트코어 NU25 UL (USB-C 헤드랜턴)', cat: '랜턴', targetPrice: 45000, currency: 'KRW', note: '기존 건전지식 페츨 업그레이드' },
+    { name: '비방수 경량 트레일러닝화 (290mm / US 11)', cat: '신발', targetPrice: 170000, currency: 'KRW', note: '장거리·해외 트레킹용 Non-GTX' }
+  ];
+
+  /* ==================== Initial Seed Data ==================== */
+  function createDefaultState() {
+    return {
+      version: 1,
+      activeTab: 'youtube',
+      settings: {
+        originLabel: '울산 남구',
+        customOriginAddress: '',
+        autoLoadLocalJson: true,
+        externalDataUrl: '',
+        lastSyncAt: '',
+        telegramMinScore: 70,
+        telegramNotifyLowest: true
+      },
+      /* --- TAB 1: YOUTUBE --- */
+      yt: {
+        selectedDate: '2026-12-09',
+        filterCat: 'all',
+        onlyWeekend: false,
+        briefings: [
+          {
+            date: '2026-12-09',
+            label: '12/9 (수)',
+            intro: '카콰 55 설산 동계 패킹과 영하 5도 경량 후기부터 리만 가설·원자시계, 앤트로픽 암호 이슈, 2026 K리그 어워즈, 핑계고, KBS 글로벌 경제까지 10편을 모았어요.',
+            items: [
+              { vid: 'aDvP-QvVkmE', title: '겨울 백패킹 준비물 총정리｜설산 대비 경량 장비 패킹 (Kakwa 55)', channel: '카리봉', cat: 'outdoor', dur: '20:57', durMin: 21, pub: '11/24', screenRec: true, why: '보유 중인 카콰 55 배낭으로 설산 동계 경량 패킹을 꾸리는 실전 가이드 (주말에 화면으로 보기 좋아요)' },
+              { vid: '6UEQteUyZPU', title: '경량 백패킹만 하다가 결국 이렇게 됐습니다. 영하 5도 동계 백패킹', channel: '귤섬', cat: 'outdoor', dur: '17:39', durMin: 18, pub: '11/26', screenRec: true, why: '경량 세팅으로 영하 5도 동계 백패킹을 겪으며 체감한 보온·무게 균형 후기 (주말에 화면으로 보기 좋아요)' },
+              { vid: 'EbFW-CnYsYQ', title: 'AI가 양자내성암호를 깼다? 미국 정부가 서두르라고 한 건 다른 암호였다 | 앤트로픽·NSA·빅테크 9곳', channel: '마인드더갭', cat: 'tech', dur: '9:37', durMin: 10, pub: '12/5', screenRec: false, why: '앤트로픽·NSA 암호 전환 이슈를 출근길에 귀로 빠르게 정리하는 해설' },
+              { vid: 'PjwWMDfJXyE', title: 'AI 안경의 경고 2026년 12월 부터 본격적인 대중화 되는 스마트 안경이 한국에 몰고 올 특이점', channel: '머니스트랩', cat: 'tech', dur: '22:24', durMin: 22, pub: '11/18', screenRec: false, why: '스마트폰 다음 폼팩터로 주목받는 AI 스마트 안경 트렌드 오디오 해설' },
+              { vid: 'wouHo74eNes', title: '단 하나의 반례도 없어야 하는 수학 최대 난제, 리만 가설', channel: '안될과학 Unrealscience', cat: 'science', dur: '15:00', durMin: 15, pub: '12/5', screenRec: false, why: '소수의 규칙과 현대 암호의 뿌리가 되는 리만 가설을 술술 듣기 좋게 풀어낸 해설' },
+              { vid: 'gy2qZEafJcc', title: '100만 분의 1초가 300m 차이를 만드는 이유 | 우리가 쓰는 시간의 비밀 | 극한의 과학자들', channel: '안될과학 Unrealscience', cat: 'science', dur: '21:04', durMin: 21, pub: '12/4', screenRec: false, why: 'GPS와 원자시계 원리를 한국표준과학연구원 현장 이야기로 풀어낸 다큐' },
+              { vid: 'ZKLa0oWLnx0', title: '《문무》보다 드라마틱한 정사 고구려-당 전쟁과 연개소문', channel: '써에이스쇼 sirace show', cat: 'human', dur: '27:24', durMin: 27, pub: '11/20', screenRec: false, why: '정사 속 고구려-당 전쟁과 연개소문 이야기를 라디오처럼 듣기 좋은 해설' },
+              { vid: '3HZTldoTqOo', title: '[히풋k] 이스타가 뽑은 올 시즌 최고의 K리그 선수는? l 2026 K리그 어워즈 by 이스타', channel: '이스타', cat: 'sports', dur: '1:42:29', durMin: 102, pub: '11/25', screenRec: false, why: '2026 K리그 시즌을 총결산하는 유쾌한 축구 팟캐스트형 토크' },
+              { vid: '3e65t7eoWpo', title: '[EN] 레트로는 핑계고｜EP.124 #공유 #송혜교 #양세찬 #유재석', channel: '뜬뜬 DdeunDdeun', cat: 'talk', dur: '1:15:12', durMin: 75, pub: '11/14', screenRec: false, why: '출근길에 화면 없이 틀어놓고 가볍게 웃기 좋은 수다 편' },
+              { vid: 'WuTHaZE3Pfg', title: '버핏 별세 · 젠슨 황 청문회...독일 반도체 특구 현장까지 (KBS_2회_2026.12.6.방송)', channel: 'KBS 세계는지금', cat: 'news', dur: '43:22', durMin: 43, pub: '12/6', screenRec: false, why: '정치 편향 없이 글로벌 경제와 반도체 현장을 사실 중심으로 짚은 해설' }
+            ]
+          },
+          {
+            date: '2026-12-08',
+            label: '12/8 (화)',
+            intro: '동계 백패킹 장비 총정리와 침낭 테스트, 양자내성암호·양자중력 과학 이슈, 조선 왕실 역사, 2026 드라이버 비교까지 8편을 모았어요.',
+            items: [
+              { vid: 'TBrX_-BoNQI', title: '동계 백패킹 장비 총정리 | 장비부터 의류까지', channel: '캠핑두목', cat: 'outdoor', dur: '9:34', durMin: 10, pub: '11/26', screenRec: true, why: '브린제·제로그램 알파90·니모 텐서 올시즌 등 보유 장비와 겹치는 동계 실전 세팅 (주말에 화면으로 보기 좋아요)' },
+              { vid: 'B3GIeogUuaE', title: '영하의 날씨에서 직접 써봤습니다! 동계백패킹 가벼운 침낭으로 직접 필드테스트', channel: '조로존CAMP', cat: 'outdoor', dur: '16:59', durMin: 17, pub: '11/9', screenRec: false, why: '영하권 경량 동계 침낭 체감 온도와 보온력 비교 토크' },
+              { vid: 'eHOo_OWY8Q8', title: '피클·키링·부이·하크 총정리 — 2026년 12월 AI 에이전트 6파전, 내게 맞는 AI 비서는?', channel: '지식랩', cat: 'tech', dur: '5:53', durMin: 6, pub: '12/6', screenRec: false, why: '최신 실행형 AI 에이전트 동향을 짧고 명쾌하게 정리' },
+              { vid: 'Tw7eQmrOQlE', title: '비트코인 폭락의 원인? NSA는 왜 "암호를 바꾸라"고 했을까? 양자내성암호, 더 이상 기다릴 수 없게 된 이유!', channel: '안될과학 Unrealscience', cat: 'science', dur: '13:00', durMin: 13, pub: '12/3', screenRec: false, why: 'NSA 양자내성암호 권고와 격자 암호의 원리를 이해하기 쉽게 해설' },
+              { vid: 'JRb9VbxcGco', title: '블랙홀 비밀과 상대성 이론이 드디어 합쳐지나? AI가 풀어낸 양자중력, 과연 진짜일까?', channel: '안될과학 Unrealscience', cat: 'science', dur: '19:12', durMin: 19, pub: '12/1', screenRec: false, why: '스탠퍼드 물리학자가 AI와 함께 푼 최신 양자중력 논문 해설' },
+              { vid: 'gOjRyG9LkmA', title: '왕과 왕비는 혼례 날 바로 합궁했을까? | 혜경궁 홍씨가 5년을 기다린 날 | 조선시대 왕실의 부부생활', channel: '역사요지경', cat: 'human', dur: '15:21', durMin: 15, pub: '12/7', screenRec: false, why: '조선왕조실록 기록을 바탕으로 사극 속 오해를 풀어주는 흥미로운 역사 이야기' },
+              { vid: 'WLw7a_wdjW0', title: '[4K] 2026 드라이버 4대장 리얼 시타! GTS2 vs G440 K vs QUANTUM MAX vs Qi4D', channel: '어서와~필드공방', cat: 'sports', dur: '34:21', durMin: 34, pub: '7/15', screenRec: true, why: '아마추어 시선으로 비교한 2026 신형 드라이버 타구감·관용성 리뷰 (주말에 화면으로 보기 좋아요)' },
+              { vid: 'WqTp8iDg8mg', title: 'AI 시대에서 살아남기 (정재승 교수 특강)', channel: '침착맨', cat: 'talk', dur: '1:30:33', durMin: 91, pub: '11/29', screenRec: false, why: '뇌과학과 피지컬 AI를 침착맨 특유의 가벼운 호흡으로 듣는 긴 토크' }
+            ]
+          }
+        ],
+        listened: {},
+        weekendSaved: {},
+        ratings: {},
+        channelStats: {},
+        profile: {
+          weights: { outdoor: 0.22, tech: 0.18, science: 0.14, human: 0.14, sports: 0.12, talk: 0.10, news: 0.10 },
+          likedChannels: ['안될과학 Unrealscience', '캠핑두목', '카리봉', 'KBS 세계는지금'],
+          avoidChannels: [],
+          excludeTopics: ['산업안전', '안전보건', '중대재해처벌법', '산재', '인사·노무', '노동법', 'HR·채용', '직장·자기계발', '투자 강의'],
+          notes: '출근길 화면 없이 듣는 오디오 위주. 솔로 경량·동계 백패킹, AI·과학 해설, 역사, K리그·골프 선호. 본업(산업안전·노무·HR) 완전 제외.'
+        }
+      },
+
+      /* --- TAB 2: HOT DEALS --- */
+      deals: {
+        filterMode: 'all',
+        filterCat: '전체',
+        sortBy: 'score',
+        lastRunAt: '2026-12-10 06:00',
+        sourcesOk: ['펨코 핫딜', '디시 UL백패킹갤', '디시 유루캠갤', '어미새', '뽐뿌', 'REI / Backcountry'],
+        sourcesManual: ['네이버 카페(등산아고라·고윈클럽) → 수동 딜 분석기 이용'],
+        feedback: {},
+        items: [
+          {
+            id: 'rei-nu25ul-2612',
+            title: 'Nitecore NU25 UL 400루멘 초경량 USB-C 헤드랜턴 (45g)',
+            productKey: 'nitecore-nu25-ul',
+            cat: '랜턴',
+            price: 31.95,
+            origPrice: 39.95,
+            prevLow: 33.50,
+            currency: 'USD',
+            isOverseas: true,
+            shop: 'REI Outlet (미국 직구)',
+            source: 'REI',
+            url: 'https://www.rei.com/search?q=Nitecore+NU25+UL',
+            postedAt: '12/10 04:10',
+            verdict: 'low',
+            score: 88,
+            status: 'live',
+            reasons: ['기존 페츨 Zipka(건전지식) 대비 초경량 45g USB-C 충전 업그레이드', '최근 6개월 현지가 역대 최저($31.95) 갱신', '솔로 경량 백패킹 세팅에 최적'],
+            cons: ['해외 직구 배대지/직배송비 별도(현지가 표기)', '동계 강추위 시 고속모드 런타임 주의'],
+            hist: [39.95, 39.95, 36.95, 34.95, 33.50, 31.95]
+          },
+          {
+            id: 'fm-montbell-plasma-2612',
+            title: '몽벨 플라즈마 1000 알파인 다운 파카 (US L / 일본 XL)',
+            productKey: 'montbell-plasma1000-alpine',
+            cat: '의류',
+            price: 38500,
+            origPrice: 44000,
+            prevLow: 39600,
+            currency: 'JPY',
+            isOverseas: true,
+            shop: '몽벨 재팬 아울렛',
+            source: '몽벨 재팬',
+            url: 'https://webshop.montbell.jp/',
+            postedAt: '12/09 22:30',
+            verdict: 'low',
+            score: 86,
+            status: 'live',
+            reasons: ['선호 브랜드(몽벨) 최상급 1000FP 동계 보온 파카(236g)', '보유 중인 시에라디자인 경량자켓 대비 영하권 박지 정체 보온력 대폭 업그레이드', '일본 공식 아울렛 최저가'],
+            cons: ['일본 XL(US L) 품절 속도 빠름 — 재고 확인 필요', '7D 초경량 원단이라 나뭇가지 스크래치 주의'],
+            hist: [44000, 44000, 41800, 39600, 38500]
+          },
+          {
+            id: 'dc-sawyer-squeeze-2612',
+            title: '소이어 스퀴즈 정수필터 SP129 정품 (28mm 구경 호환)',
+            productKey: 'sawyer-squeeze-sp129',
+            cat: '취사·식수',
+            price: 47900,
+            origPrice: 62000,
+            prevLow: 46500,
+            currency: 'KRW',
+            isOverseas: false,
+            shop: '쿠팡 로켓직구',
+            source: '디시 UL백패킹갤',
+            url: 'https://www.coupang.com/np/search?q=소이어+스퀴즈',
+            postedAt: '12/09 19:20',
+            verdict: 'near',
+            score: 84,
+            status: 'live',
+            reasons: ['보유 장비에 비어 있는 정수필터 카테고리 보강', '역대 최저가 대비 +3% 이내 근접가', '일반 생수병·Cnoc 28mm 파우치 직결 가능'],
+            cons: ['동계 영하권에서 필터 내부 결빙 시 파손 주의(침낭 보관 필수)'],
+            hist: [62000, 58000, 54000, 49800, 46500, 47900]
+          },
+          {
+            id: 'eo-arcteryx-beta-pants-2612',
+            title: '아크테릭스 베타 레인 팬츠 (Men L / 34~35인치)',
+            productKey: 'arcteryx-beta-pant-l',
+            cat: '의류',
+            price: 209.00,
+            origPrice: 300.00,
+            prevLow: 210.00,
+            currency: 'USD',
+            isOverseas: true,
+            shop: 'Backcountry (미국)',
+            source: '어미새',
+            url: 'https://www.backcountry.com/search?q=Arcteryx+Beta+Pant',
+            postedAt: '12/09 16:40',
+            verdict: 'low',
+            score: 81,
+            status: 'live',
+            reasons: ['선호 브랜드(아크테릭스) & 보유 장비에 없는 방수 레인 팬츠 보강', 'US L 사이즈(34~35인치) 재고 확인됨', '정가 대비 30% 할인 역대 최저 수준'],
+            cons: ['기장 Regular 기준 키 188cm에는 발목 길이가 살짝 짧을 수 있음(Tall 옵션 확인)'],
+            hist: [300, 270, 240, 225, 210, 209]
+          },
+          {
+            id: 'pp-snowline-chain-2612',
+            title: '스노우라인 체인젠 프로 아이젠 (XL 280~300mm)',
+            productKey: 'snowline-chainsen-pro-xl',
+            cat: '동계용품',
+            price: 49800,
+            origPrice: 65000,
+            prevLow: 48900,
+            currency: 'KRW',
+            isOverseas: false,
+            shop: '네이버 스마트스토어',
+            source: '뽐뿌',
+            url: 'https://search.shopping.naver.com/search/all?query=스노우라인+체인젠+프로+XL',
+            postedAt: '12/09 14:15',
+            verdict: 'near',
+            score: 79,
+            status: 'live',
+            reasons: ['290mm 등산화(마운틴크루저 600)에 딱 맞는 XL 사이즈 재고 있음', '동계 영남알프스·설산 필수 접지 장비 보강', '최저가 대비 +1.8% 근접 딜'],
+            cons: ['경량 모델(라이트) 대비 무게는 다소 있음(약 410g)'],
+            hist: [65000, 59000, 54000, 51000, 48900, 49800]
+          },
+          {
+            id: 'fm-montbell-storm-2612',
+            title: '몽벨 스톰크루저 자켓 Men L (고어텍스 3L)',
+            productKey: 'montbell-storm-cruiser-l',
+            cat: '의류',
+            price: 228000,
+            origPrice: 310000,
+            prevLow: 235000,
+            currency: 'KRW',
+            isOverseas: false,
+            shop: 'SSG / 국내 아웃렛',
+            source: '펨코 핫딜',
+            url: 'https://search.shopping.naver.com/search/all?query=몽벨+스톰크루저',
+            postedAt: '12/09 11:05',
+            verdict: 'low',
+            score: 52,
+            status: 'live',
+            reasons: ['국내 정발가 대비 역대 최저 수준(26% 할인)', '선호 브랜드 몽벨 대표 레인쉘'],
+            cons: ['보유 장비 DB에 동일 모델(몽벨 스톰크루저) 이미 보유 (-30점 반영)', '여벌 목적이 아니라면 패스 권장'],
+            hist: [310000, 289000, 265000, 245000, 235000, 228000]
+          },
+          {
+            id: 'dc-hoka-mafate-2612',
+            title: '호카 마파테 스피드 4 트레일러닝화 (290mm / US 11)',
+            productKey: 'hoka-mafate-speed4-290',
+            cat: '신발',
+            price: 159000,
+            origPrice: 239000,
+            prevLow: 155000,
+            currency: 'KRW',
+            isOverseas: false,
+            shop: '무신사 / 공식 아울렛',
+            source: '어미새',
+            url: 'https://search.shopping.naver.com/search/all?query=호카+마파테+스피드4+290',
+            postedAt: '12/08 21:10',
+            verdict: 'near',
+            score: 76,
+            status: 'live',
+            reasons: ['보유 중인 챌린저 GTX(방수) 대비 통기성 좋은 비방수 장거리 트레일화 보강', '290mm(US 11) 발볼 넉넉한 편 + 비브람 메가그립', '정가 대비 33% 할인'],
+            cons: ['발볼 10.5cm 기준 와이드(2E) 여부 확인 필요'],
+            hist: [239000, 215000, 189000, 169000, 155000, 159000]
+          },
+          {
+            id: 'fm-nemo-tensor-2612',
+            title: '니모 텐서 올시즌 롱와이드 (R-Value 5.4)',
+            productKey: 'nemo-tensor-allseason-lw',
+            cat: '침낭·매트',
+            price: 249000,
+            origPrice: 315000,
+            prevLow: 245000,
+            currency: 'KRW',
+            isOverseas: false,
+            shop: '오케이몰 특가',
+            source: '디시 유루캠갤',
+            url: 'https://search.shopping.naver.com/search/all?query=니모+텐서+올시즌+롱와이드',
+            postedAt: '12/08 15:40',
+            verdict: 'near',
+            score: 48,
+            status: 'ended',
+            reasons: ['롱와이드 규격 + 사계절 인기 매트 특가'],
+            cons: ['보유 장비 DB에 동일 모델 이미 보유 (-30점 반영)', '현재 품절/종료 확인됨'],
+            hist: [315000, 295000, 279000, 260000, 245000, 249000]
+          }
+        ],
+        wants: [
+          { id: 'w1', name: '나이트코어 NU25 UL', cat: '랜턴', targetPrice: 35, currency: 'USD', note: 'USB-C 초경량 업그레이드' },
+          { id: 'w2', name: '스노우라인 체인젠 프로 XL', cat: '동계용품', targetPrice: 50000, currency: 'KRW', note: '290mm 등산화용' },
+          { id: 'w3', name: '소이어 스퀴즈 정수필터', cat: '취사·식수', targetPrice: 50000, currency: 'KRW', note: '28mm 구경' }
+        ],
+        ownedGear: [
+          { cat: '텐트·타프', name: '더스턴기어 엑스돔 1+ 솔리드 (일반 카본폴·그라운드시트)' },
+          { cat: '텐트·타프', name: '빅아그네스 카퍼스퍼 HV UL2 롱' },
+          { cat: '텐트·타프', name: '니모 로시 3P' },
+          { cat: '텐트·타프', name: '어썸홀리데이 레디언스 4P EX' },
+          { cat: '텐트·타프', name: '백컨트리 280 쉘터' },
+          { cat: '텐트·타프', name: '몽벨 미니헥사 타프 + 165cm 알루폴' },
+          { cat: '텐트·타프', name: '티타늄 스크류데크팩 10개 / 오징어 데크팩 10개' },
+          { cat: '배낭·수납', name: '더스턴기어 카콰 55 (L)' },
+          { cat: '배낭·수납', name: '야마토미치 미니 2 블랙' },
+          { cat: '배낭·수납', name: '엑스페드 익스페디션 100L' },
+          { cat: '배낭·수납', name: '파타고니아 더트 로머 웨이스트백' },
+          { cat: '배낭·수납', name: '트레일라이트랩 모노팩 다이니마 파우치 1.5L / 스터프색 2L' },
+          { cat: '침낭·매트', name: '랩 뉴트리노 엔듀런스 600 XL' },
+          { cat: '침낭·매트', name: '몽벨 심리스 다운허거 800 #5 롱' },
+          { cat: '침낭·매트', name: '몽벨 웜업라이너' },
+          { cat: '침낭·매트', name: '니모 텐서 올시즌 롱와이드' },
+          { cat: '침낭·매트', name: '써머레스트 지라이트 솔' },
+          { cat: '침낭·매트', name: '몽벨 트레일 쿠션 / 플렉스테일 베개' },
+          { cat: '의류', name: '아크테릭스 스쿼미시 자켓 L' },
+          { cat: '의류', name: '아크테릭스 감마 라이트웨이트 후디 L' },
+          { cat: '의류', name: '아크테릭스 감마 팬츠 34' },
+          { cat: '의류', name: '몽벨 스톰크루저 / 크리마그리드 / 샤미스 / 위크론' },
+          { cat: '의류', name: '몽벨 수페리어 다운팬츠 XL / 다운 풋워머 XL' },
+          { cat: '의류', name: '시에라디자인 뮤어 경량 자켓 (N3421HDJC3)' },
+          { cat: '의류', name: '제로그램 알파 90 후디' },
+          { cat: '의류', name: '파타고니아 윈터 선 후디 / 런쉐이드 / 캐필린 1' },
+          { cat: '의류', name: '브린제 상하의 베이스레이어' },
+          { cat: '의류', name: '룰루레몬 ABC 팬츠·조거 / 스마트울 스키양말' },
+          { cat: '신발', name: '몽벨 마운틴 크루저 600 (290mm)' },
+          { cat: '신발', name: '호카 챌린저 GTX (290mm)' },
+          { cat: '신발', name: '살로몬 센스라이드 4 (290mm)' },
+          { cat: '스틱·랜턴', name: '컴퍼델 카본 FXP4 어프로치 바리오 / C4 바리오' },
+          { cat: '스틱·랜턴', name: '페츨 Zipka Plus / 몽벨 초경량 헤드랜턴 / T137' },
+          { cat: '취사·가구', name: '소토 윈드마스터 / 트란지아 스톰쿡셋' },
+          { cat: '취사·가구', name: '에버뉴 티타늄 머그팟 900 + 400FD 컵' },
+          { cat: '취사·가구', name: '헬리녹스 체어원 / 체어원 라지 / 체어제로 / 선셋체어' },
+          { cat: '취사·가구', name: '소토 필드 호퍼 ST-632 / 스노우라인 카본 L5 / 테트라 테이블' }
+        ]
+      },
+
+      /* --- TAB 3: BACKPACKING SPOTS (30 Gyeongsang + 12 National = 42) --- */
+      spots: {
+        subtab: 'list',
+        query: '',
+        sortBy: 'dist',
+        regionFilter: 'all',
+        extraFilter: 'all',
+        favorites: { 's-sinbul-forest': true, 's-hwawang': true, 's-seonjaryeong': true },
+        visited: { 's-sinbul-forest': { date: '2026-11-15', memo: '첫 정상 백패킹 완료. 동계 바람 강해 솔리드 이너가 큰 도움 됨.' } },
+        items: [
+          // === 경상권 30곳 (울산·부산·양산 10 / 경남 12 / 경북 8) ===
+          { id: 's-daewangam', name: '대왕암공원 오토캠핑장 (백패킹존)', region: '경상권', area: '울산 동구', driveMin: 30, driveKm: 19, hikeMin: 5, hikeText: '도보 5분', ground: '데크·파쇄석', cap: '지정 사이트', legality: '예약·합법', pop: 5, windRisk: true, trailhead: '대왕암공원 캠핑장 주차장', facility: '화장실·샤워실·개수대 완비', season: '사계절', addedAt: '2026-12-08', lat: 35.4932, lng: 129.4426, reserveUrl: 'https://daewangam.donggu.ulsan.kr/', desc: '동해 바다가 코앞에 펼쳐지는 울산 대표 합법 해변 캠핑장. 가볍게 솔로 테스트나 가족 동반 박지로 훌륭함.', caution: '바닷바람이 강해 팩다운 필수. 사전 온라인 예약 필요.' },
+          { id: 's-goheon', name: '고헌산 정상 부근', region: '경상권', area: '울산 울주군 상북면', driveMin: 35, driveKm: 28, hikeMin: 55, hikeText: '편도 50~60분', ground: '흙·풀 공터', cap: '5~10동', legality: '관행적', pop: 4, windRisk: true, trailhead: '외항재(소호령) 또는 대성사 인근 임도', facility: '시설 없음(식수 지참)', season: '가을·겨울(일출)', addedAt: '2026-12-08', lat: 35.6305, lng: 129.0928, desc: '영남알프스 7봉 중 하나로 해발 700m 근처까지 차량 접근이 가능해 울산에서 가장 가볍게 오르는 일출 박지.', caution: '인접 도립·군립공원 경계 및 산불조심기간 입산통제 필수 확인. 화기 절대 금지.' },
+          { id: 's-sinbul-forest', name: '신불산폭포자연휴양림 (상단 백패킹 데크)', region: '경상권', area: '울산 울주군 상북면', driveMin: 40, driveKm: 32, hikeMin: 25, hikeText: '도보 20~30분', ground: '데크', cap: '지정 데크', legality: '예약·합법', pop: 5, windRisk: false, trailhead: '신불산폭포자연휴양림 하단/상단 매표소', facility: '화장실·취사장 완비', season: '사계절', addedAt: '2026-12-08', lat: 35.5612, lng: 129.0485, reserveUrl: 'https://www.foresttrip.go.kr/', desc: '국립 자연휴양림 내 합법 백패킹 데크. 계곡과 폭포 소리를 들으며 안전하게 1박 가능.', caution: '숲나들e 사전 예약 필수. 숯·장작 등 직화 금지.' },
+          { id: 's-munbok', name: '문복산 정상·드린바위 능선', region: '경상권', area: '울산 울주군·경북 청도', driveMin: 48, driveKm: 41, hikeMin: 90, hikeText: '편도 1시간 30분', ground: '흙·잔디', cap: '6~8동', legality: '관행적', pop: 4, windRisk: true, trailhead: '삼계리 대현3리 마을회관', facility: '시설 없음', season: '봄·가을·겨울', addedAt: '2026-12-08', lat: 35.6689, lng: 129.0203, desc: '영남알프스 7봉 중 한 곳으로 탁 트인 조망과 완만한 정상부 공터가 매력적인 산행 박지.', caution: '산불조심기간 입산 통제 확인, 비화식 LNT 준수 필수.' },
+          { id: 's-cheonsung', name: '양산 천성산 화엄벌 인근', region: '경상권', area: '경남 양산시 상북면', driveMin: 42, driveKm: 34, hikeMin: 95, hikeText: '편도 1시간 30분', ground: '흙·억새 평원', cap: '5~10동', legality: '단속 주의', pop: 4, windRisk: true, trailhead: '홍룡사 주차장 또는 원효암 주차장', facility: '원효암 화장실(하단)', season: '가을 억새·겨울', addedAt: '2026-12-08', lat: 35.4214, lng: 129.1045, desc: '동해 일출을 한반도에서 가장 먼저 볼 수 있는 고산 평원. 넓은 억새밭 풍경이 압권.', caution: '화엄늪 습지보호구역 내 야영·취사 엄격 단속. 보호구역 외곽 및 최신 통제 공지 확인 필수.' },
+          { id: 's-daewon-forest', name: '양산 대운산자연휴양림 야영장', region: '경상권', area: '경남 양산시 탑골길', driveMin: 35, driveKm: 27, hikeMin: 5, hikeText: '도보 5분', ground: '데크', cap: '지정 데크', legality: '예약·합법', pop: 4, windRisk: false, trailhead: '대운산자연휴양림 관리사무소', facility: '화장실·샤워장·개수대', season: '봄·여름·가을', addedAt: '2026-12-08', lat: 35.4055, lng: 129.2192, reserveUrl: 'https://www.foresttrip.go.kr/', desc: '울산과 바로 맞닿은 숲속 합법 데크 야영장. 대운산 연계 등산 후 가볍게 1박하기 좋음.', caution: '숲나들e 예약 필수. 데크 크기(3x3m~) 확인 후 텐트 선택.' },
+          { id: 's-busan-ahopsan', name: '기장 달음산 정상 전망대 인근', region: '경상권', area: '부산 기장군 일광읍', driveMin: 45, driveKm: 39, hikeMin: 60, hikeText: '편도 1시간', ground: '암석·흙', cap: '3~5동', legality: '관행적', pop: 3, windRisk: true, trailhead: '옥정사 주차장', facility: '시설 없음', season: '가을·겨울', addedAt: '2026-12-08', lat: 35.3025, lng: 129.2082, desc: '울산 남구에서 동해고속도로로 빠르게 접근 가능하며 동해바다와 기장 야경을 동시에 조망.', caution: '정상부는 암릉 구간이므로 자립형 텐트 필수, 강풍 시 하단 평지 이용.' },
+          { id: 's-busan-hwangnyeong', name: '부산 금정산 고당봉 하단 임도·야영장', region: '경상권', area: '부산 금정구', driveMin: 55, driveKm: 52, hikeMin: 40, hikeText: '편도 40분', ground: '흙·데크', cap: '소규모', legality: '단속 주의', pop: 4, windRisk: true, trailhead: '범어사 또는 북문 방면', facility: '산성마을 인근', season: '봄·가을', addedAt: '2026-12-08', lat: 35.2804, lng: 129.0507, desc: '부산 시내 야경과 산성 능선이 돋보이는 코스. 가급적 인근 합법 야영장 이용 권장.', caution: '금정산성 문화재 보호구역 및 국립공원 추진 구역으로 비지정 야영 단속 강화 중.' },
+          { id: 's-ulsan-jinha', name: '울주 진하해수욕장 솔밭·명선도 인근', region: '경상권', area: '울산 울주군 서생면', driveMin: 35, driveKm: 26, hikeMin: 5, hikeText: '도보 5분', ground: '모래·솔밭', cap: '20동+', legality: '단속 주의', pop: 4, windRisk: true, trailhead: '진하해수욕장 공영주차장', facility: '공중화장실', season: '봄·가을', addedAt: '2026-12-08', lat: 35.3852, lng: 129.3461, desc: '명선도 야경과 일출을 가까이서 즐길 수 있는 울산 대표 해변. 성수기 외 한적한 편.', caution: '해수욕장 개장 기간 및 지자체 야영 제한 구역 표지판 반드시 확인. 취사 금지 구역 유의.' },
+          { id: 's-gijang-imrang', name: '기장 임랑·일광 해변 백패킹 구역', region: '경상권', area: '부산 기장군 장안읍', driveMin: 40, driveKm: 33, hikeMin: 5, hikeText: '도보 5분', ground: '모래', cap: '15동+', legality: '관행적', pop: 3, windRisk: true, trailhead: '임랑해수욕장 공영주차장', facility: '공중화장실', season: '봄·가을', addedAt: '2026-12-08', lat: 35.3189, lng: 129.2636, desc: '울산에서 40분 거리로 파도 소리를 들으며 가볍게 미니멀 백패킹을 즐기기 좋은 해변.', caution: '모래용 샌드팩 또는 스톤팩 활용. 취사·모닥불 절대 금지.' },
+          { id: 's-hwawang', name: '창녕 화왕산 배바위·억새평원', region: '경상권', area: '경남 창녕군 창녕읍', driveMin: 85, driveKm: 96, hikeMin: 75, hikeText: '편도 1시간 15분', ground: '흙·잔디', cap: '15~20동', legality: '단속 주의', pop: 5, windRisk: true, trailhead: '자하곡 주차장 (제3등산로)', facility: '하단 화장실', season: '봄 진달래·가을 억새', addedAt: '2026-12-08', lat: 35.5453, lng: 128.5322, desc: '넓은 산성과 억새 평원이 장관인 영남권 대표 명산. 일몰과 운해가 특히 아름다움.', caution: '화왕산군립공원 구역으로 지정 장소 외 야영·취사 단속 대상. 출발 전 군청 공지 필수 확인.' },
+          { id: 's-miryang-jaeyak', name: '밀양 사자평·표충사 인근 야영장', region: '경상권', area: '경남 밀양시 단장면', driveMin: 60, driveKm: 58, hikeMin: 60, hikeText: '편도 1시간(케이블카 연계)', ground: '데크·흙', cap: '지정/소규모', legality: '예약·합법', pop: 5, windRisk: true, trailhead: '얼음골 케이블카 또는 표충사', facility: '표충사 인근 야영장 완비', season: '가을·겨울', addedAt: '2026-12-08', lat: 35.5528, lng: 128.9834, desc: '재약산·천황산 사자평 억새를 즐긴 뒤 하단 합법 야영장(밀양알프스/자연휴양림) 연계 코스.', caution: '사자평 습지보호구역 내 야영 엄격 금지. 반드시 하단 지정 야영장 이용.' },
+          { id: 's-hwangmae', name: '합천 황매산 오토캠핑장 (백패킹 데크)', region: '경상권', area: '경남 합천군 가회면', driveMin: 125, driveKm: 158, hikeMin: 10, hikeText: '도보 10분', ground: '데크·파쇄석', cap: '30동+', legality: '예약·합법', pop: 5, windRisk: true, trailhead: '황매산 군립공원 정상 주차장', facility: '화장실·개수대·매점', season: '5월 철쭉·10월 억새·은하수', addedAt: '2026-12-08', lat: 35.4898, lng: 127.9776, reserveUrl: 'https://www.hc.go.kr/', desc: '해발 850m 고지대에 위치한 합법 캠핑장. 은하수·철쭉·억새 성지로 사계절 인기 최상.', caution: '고지대 특성상 야간 기온 급강하 및 강풍 잦음. 온라인 선착순 예약 필수.' },
+          { id: 's-namhae-seolheul', name: '남해 설흘산·응봉산 능선', region: '경상권', area: '경남 남해군 남면', driveMin: 135, driveKm: 175, hikeMin: 65, hikeText: '편도 1시간 5분', ground: '흙·잔디', cap: '5~8동', legality: '관행적', pop: 5, windRisk: true, trailhead: '가천 다랭이마을 상단', facility: '마을 공중화장실', season: '겨울·봄(온화)', addedAt: '2026-12-08', lat: 34.7316, lng: 127.8938, desc: '남해 바다와 다랭이마을을 발아래 두고 자는 바다 조망 능선 박지. 한겨울에도 비교적 온화함.', caution: '해풍이 강하고 봉수대 문화재 구역은 피해서 설치. 비화식 LNT 필수.' },
+          { id: 's-namhae-pyeonbaek', name: '국립 남해편백자연휴양림 야영장', region: '경상권', area: '경남 남해군 삼동면', driveMin: 130, driveKm: 166, hikeMin: 10, hikeText: '도보 5~10분', ground: '데크', cap: '지정 데크', legality: '예약·합법', pop: 5, windRisk: false, trailhead: '남해편백자연휴양림', facility: '화장실·샤워실·취사장', season: '사계절', addedAt: '2026-12-08', lat: 34.7601, lng: 128.0235, reserveUrl: 'https://www.foresttrip.go.kr/', desc: '울창한 편백나무 숲속 합법 데크 야영장. 피톤치드 가득한 힐링 백패킹 명소.', caution: '숲나들e 예약 필수. 데크 규격 확인 후 텐트 선택.' },
+          { id: 's-tongyeong-yeondaedo', name: '통영 연대도·만지도 에코아일랜드', region: '경상권', area: '경남 통영시 산양읍', driveMin: 125, driveKm: 152, hikeMin: 20, hikeText: '배 20분 + 도보 15분', ground: '데크·잔디', cap: '15동+', legality: '예약·합법', pop: 5, windRisk: true, trailhead: '달아항 여객선터미널', facility: '화장실·샤워실', season: '봄·가을', addedAt: '2026-12-08', lat: 34.7429, lng: 128.3746, desc: '출렁다리로 이어진 만지도와 연대도 지겟길 트레킹을 함께 즐기는 경남 대표 섬 백패킹.', caution: '선박 기상 통제 및 에코체험센터 캠핑장 사전 예약 여부 확인.' },
+          { id: 's-tongyeong-bijindo', name: '통영 비진도 산호빛 해변 야영장', region: '경상권', area: '경남 통영시 한산면', driveMin: 130, driveKm: 150, hikeMin: 15, hikeText: '배 40분 + 도보 15분', ground: '모래·데크', cap: '25동+', legality: '예약·합법', pop: 5, windRisk: true, trailhead: '통영여객선터미널', facility: '화장실·샤워실·매점', season: '봄·초여름·가을', addedAt: '2026-12-08', lat: 34.7124, lng: 128.4662, desc: '에메랄드빛 해변과 선유봉 트레킹을 동시에 즐기는 남해안 최고의 섬 백패킹 성지.', caution: '한려해상국립공원 구역으로 지정 야영 구역 외 설치 금지.' },
+          { id: 's-geoje-mangsan', name: '거제 망산·내봉산 능선', region: '경상권', area: '경남 거제시 남부면', driveMin: 115, driveKm: 132, hikeMin: 60, hikeText: '편도 1시간', ground: '흙·바위', cap: '4~6동', legality: '관행적', pop: 4, windRisk: true, trailhead: '명사해수욕장 또는 각지미', facility: '시설 없음', season: '겨울·봄', addedAt: '2026-12-08', lat: 34.7186, lng: 128.6064, desc: '다도해 섬들이 한눈에 펼쳐지는 거제 최남단 바다 조망 산행지.', caution: '한려해상 경계 및 산불통제 확인 필수. 물 보급처 없음.' },
+          { id: 's-geoje-hakdong', name: '거제 학동자동차야영장 (백패킹 구역)', region: '경상권', area: '경남 거제시 동부면', driveMin: 105, driveKm: 122, hikeMin: 5, hikeText: '도보 5분', ground: '데크·파쇄석', cap: '지정 사이트', legality: '예약·합법', pop: 4, windRisk: false, trailhead: '학동 흑진주 몽돌해변 인근', facility: '국립공원 야영장 풀옵션', season: '사계절', addedAt: '2026-12-08', lat: 34.7736, lng: 128.6413, reserveUrl: 'https://reservation.knps.or.kr/', desc: '국립공원공단 직영의 쾌적한 합법 야영장. 노자산·가라산 산행 베이스캠프로 활용.', caution: '국립공원 예약시스템 사전 예약 필수.' },
+          { id: 's-sacheon-biseul', name: '사천 비토섬·월등도 인근 캠핑존', region: '경상권', area: '경남 사천시 서포면', driveMin: 115, driveKm: 148, hikeMin: 10, hikeText: '도보 10분', ground: '데크·흙', cap: '15동+', legality: '예약·합법', pop: 4, windRisk: true, trailhead: '비토국민여가캠핑장', facility: '화장실·샤워장', season: '봄·가을', addedAt: '2026-12-08', lat: 34.9742, lng: 127.9918, desc: '별주부전 전설의 섬. 낙조와 갯벌 풍경이 일품인 합법 해변 캠핑지.', caution: '물때 확인 및 지정 캠핑장 예약 이용.' },
+          { id: 's-geochang-gamak', name: '거창 감악산 별바람언덕 인근', region: '경상권', area: '경남 거창군 신원면', driveMin: 135, driveKm: 174, hikeMin: 20, hikeText: '도보 15~20분', ground: '흙·잔디', cap: '5~8동', legality: '단속 주의', pop: 5, windRisk: true, trailhead: '감악산 항노화 웰니스 체험장', facility: '주차장 화장실', season: '9~10월 아스타국화·겨울', addedAt: '2026-12-08', lat: 35.5917, lng: 127.9163, desc: '해발 900m 풍력발전기와 보랏빛 아스타국화, 지리산 조망이 압도적인 고지대.', caution: '축제 기간 및 꽃밭 구역 야영 엄격 금지. 야영 허용 구역 및 최신 공지 확인 필수.' },
+          { id: 's-uiryeong-jagul', name: '의령 자굴산·한우산 쇠목재', region: '경상권', area: '경남 의령군 대의면', driveMin: 95, driveKm: 118, hikeMin: 35, hikeText: '편도 30~40분', ground: '흙·임도 공터', cap: '6~10동', legality: '관행적', pop: 4, windRisk: true, trailhead: '쇠목재 생태주차장', facility: '쇠목재 화장실', season: '봄 철쭉·가을·겨울', addedAt: '2026-12-08', lat: 35.3831, lng: 128.2097, desc: '쇠목재까지 차로 올라가 짧은 도보로 한우산·자굴산 능선과 별밤을 만끽.', caution: '산불조심기간 입산통제 확인 및 비화식 원칙 준수.' },
+          { id: 's-gyeongju-geumo', name: '경주 토함산 자연휴양림 야영장', region: '경상권', area: '경북 경주시 양북면', driveMin: 40, driveKm: 34, hikeMin: 5, hikeText: '도보 5분', ground: '데크', cap: '40동+', legality: '예약·합법', pop: 5, windRisk: false, trailhead: '토함산자연휴양림', facility: '화장실·샤워장·개수대', season: '사계절', addedAt: '2026-12-08', lat: 35.7924, lng: 129.3665, reserveUrl: 'https://www.foresttrip.go.kr/', desc: '울산에서 40분 거리로 가성비 최고인 시립 자연휴양림 데크. 동계에도 접근성 우수.', caution: '숲나들e 예약 필수. 야간 매너타임 엄수.' },
+          { id: 's-pohang-guryongpo', name: '포항 호미반도 해안둘레길·구만리 인근', region: '경상권', area: '경북 포항시 남구 호미곶면', driveMin: 75, driveKm: 76, hikeMin: 15, hikeText: '도보 15분', ground: '자갈·모래', cap: '10동+', legality: '관행적', pop: 4, windRisk: true, trailhead: '호미곶 해맞이광장 인근', facility: '인근 공중화장실', season: '봄·가을·겨울', addedAt: '2026-12-08', lat: 36.0772, lng: 129.5678, desc: '동해안 절경 해안둘레길 트레킹과 일출 백패킹을 묶기 좋은 포항 대표 코스.', caution: '파도 높은 날 해안가 근접 설치 금지. 사유지·금지 표지판 확인.' },
+          { id: 's-pohang-naeyeon', name: '포항 비학산 자연휴양림 백패킹 데크', region: '경상권', area: '경북 포항시 북구 기북면', driveMin: 78, driveKm: 82, hikeMin: 10, hikeText: '도보 10분', ground: '데크', cap: '지정 데크', legality: '예약·합법', pop: 4, windRisk: false, trailhead: '비학산자연휴양림', facility: '화장실·개수대', season: '사계절', addedAt: '2026-12-08', lat: 36.1438, lng: 129.1852, reserveUrl: 'https://www.foresttrip.go.kr/', desc: '조용한 숲속 데크에서 비학산 산행과 함께 즐기는 합법 힐링 박지.', caution: '숲나들e 사전 예약 필수.' },
+          { id: 's-yeongdeok-blue', name: '영덕 블루로드 B코스 (경정~축산항)', region: '경상권', area: '경북 영덕군 축산면', driveMin: 100, driveKm: 112, hikeMin: 30, hikeText: '트레킹 연계', ground: '데크·자갈', cap: '지정 야영장', legality: '예약·합법', pop: 5, windRisk: true, trailhead: '고래불국민야영장 / 해맞이캠핑장', facility: '야영장 시설 완비', season: '봄·가을', addedAt: '2026-12-08', lat: 36.5067, lng: 129.4422, desc: '동해안 최고의 해안 트레킹 코스와 합법 해변 야영장을 연계하는 장거리 백패킹.', caution: '지정 야영장 예약 이용 권장, 해풍 대비 폴대 보강.' },
+          { id: 's-cheongdo-unmun', name: '청도 국립 운문산자연휴양림 야영장', region: '경상권', area: '경북 청도군 운문면', driveMin: 58, driveKm: 52, hikeMin: 5, hikeText: '도보 5분', ground: '데크', cap: '지정 데크', legality: '예약·합법', pop: 5, windRisk: false, trailhead: '운문산자연휴양림 매표소', facility: '화장실·취사장', season: '사계절(단풍·설경)', addedAt: '2026-12-08', lat: 35.6476, lng: 129.0005, reserveUrl: 'https://www.foresttrip.go.kr/', desc: '영남알프스 가지산·운문산 산행 전후로 이용하기 가장 좋은 국립 숲속 데크.', caution: '숲나들e 예약 필수. 동계 결빙 시 체인·윈터타이어 확인.' },
+          { id: 's-daegu-biseul', name: '대구 비슬산 자연휴양림 야영장', region: '경상권', area: '대구 달성군 유가읍', driveMin: 82, driveKm: 103, hikeMin: 10, hikeText: '도보 10분', ground: '데크', cap: '지정 데크', legality: '예약·합법', pop: 4, windRisk: false, trailhead: '비슬산자연휴양림', facility: '화장실·샤워실·전기', season: '봄 참꽃·가을·겨울', addedAt: '2026-12-08', lat: 35.6941, lng: 128.5142, reserveUrl: 'https://www.foresttrip.go.kr/', desc: '대견사·참꽃군락지 산행과 깔끔한 데크 야영을 묶을 수 있는 영남권 인기 휴양림.', caution: '성수기 주말 예약 경쟁 치열.' },
+          { id: 's-gumi-geumo', name: '구미 천생산 정상·통신바위 인근', region: '경상권', area: '경북 구미시 인의동', driveMin: 95, driveKm: 125, hikeMin: 45, hikeText: '편도 45분', ground: '흙·암반', cap: '5~8동', legality: '관행적', pop: 4, windRisk: true, trailhead: '천생산성 산림욕장 주차장', facility: '주차장 화장실', season: '가을·겨울', addedAt: '2026-12-08', lat: 36.1102, lng: 128.4581, desc: '평평한 정상부(하늘이 내린 산)에서 구미 시내 야경과 일출을 감상하는 경북 인기 박지.', caution: '산성 유적지 훼손 주의, 화기 절대 금지 및 LNT 준수.' },
+          { id: 's-yeongyang-geomma', name: '영양 검마산자연휴양림 백패킹 데크', region: '경상권', area: '경북 영양군 수비면', driveMin: 135, driveKm: 156, hikeMin: 10, hikeText: '도보 10분', ground: '데크', cap: '지정 데크', legality: '예약·합법', pop: 4, windRisk: false, trailhead: '국립검마산자연휴양림', facility: '화장실·취사장', season: '여름 피서·가을 별밤', addedAt: '2026-12-08', lat: 36.7377, lng: 129.2452, reserveUrl: 'https://www.foresttrip.go.kr/', desc: '국제밤하늘보호공원 인근에 위치해 경북에서 별과 은하수가 가장 선명하게 쏟아지는 합법 박지.', caution: '오지라 식료품·연료 사전 준비 필수.' },
+
+          // === 전국 성지 12곳 ===
+          { id: 's-seonjaryeong', name: '평창 선자령 (동계 백패킹 1번 성지)', region: '전국 성지', area: '강원 평창군 대관령면', driveMin: 235, driveKm: 318, hikeMin: 120, hikeText: '편도 2시간(5.5km)', ground: '눈·초지·흙', cap: '50동+', legality: '관행적', pop: 5, windRisk: true, trailhead: '대관령마을휴게소(구 영동고속도로)', facility: '휴게소 화장실(들머리)', season: '겨울 설산(12~2월)', addedAt: '2026-12-08', lat: 37.7176, lng: 128.7535, desc: '대한민국 동계 백패킹의 상징. 풍력발전기와 광활한 설원, 초속 15~20m 강풍 체험이 가능한 성지.', caution: '극심한 강풍과 체감 영하 20도 이하 대비 필수. 솔리드 텐트·설산 팩·동계 침낭 필수. 취사 화기 극도 주의.' },
+          { id: 's-maebong', name: '태백 매봉산 바람의 언덕 인근', region: '전국 성지', area: '강원 태백시 창죽동', driveMin: 185, driveKm: 235, hikeMin: 40, hikeText: '편도 40분', ground: '흙·임도·눈', cap: '10~15동', legality: '단속 주의', pop: 5, windRisk: true, trailhead: '삼수령(피재) 주차장', facility: '삼수령 화장실', season: '여름 배추밭·겨울 설경', addedAt: '2026-12-08', lat: 37.2134, lng: 128.9721, desc: '울산에서 강원권 중 가장 접근성이 좋은 해발 1,303m 고산 능선. 운해와 설경이 장관.', caution: '고랭지 채소밭 사유지 침범 금지. 백두대간 보호구역 단속 여부 확인 필수.' },
+          { id: 's-anbandegi', name: '강릉 안반데기 멍에전망대 인근', region: '전국 성지', area: '강원 강릉시 왕산면', driveMin: 225, driveKm: 302, hikeMin: 15, hikeText: '도보 15분', ground: '흙·데크', cap: '지정/소규모', legality: '단속 주의', pop: 5, windRisk: true, trailhead: '안반데기 마을 주차장', facility: '마을 공중화장실', season: '여름 은하수·겨울', addedAt: '2026-12-08', lat: 37.6241, lng: 128.7405, desc: '해발 1,100m 대한민국 최고 은하수·별밤 성지.', caution: '농가 사유지 및 주차장 취사·야영 민원 많아 지정 구역/마을 운영 캠핑존 확인 필수.' },
+          { id: 's-gangcheon', name: '여주 강천섬 캠핑장 (백패킹 전용)', region: '전국 성지', area: '경기 여주시 강천면', driveMin: 205, driveKm: 278, hikeMin: 25, hikeText: '평지 도보 20~25분', ground: '잔디·흙', cap: '지정 50동', legality: '예약·합법', pop: 5, windRisk: false, trailhead: '강천섬 주차장', facility: '화장실·개수대', season: '가을 은행나무·봄', addedAt: '2026-12-08', lat: 37.2698, lng: 127.7166, reserveUrl: 'https://www.yeoju.go.kr/', desc: '남한강 위 황금빛 은행나무 길과 광활한 잔디밭을 합법적으로 누리는 전국 백패커 성지.', caution: '여주시 사전 예약 필수. 숯·장작 화로대 사용 금지(버너만 허용 규정 확인).' },
+          { id: 's-gulupdo', name: '옹진 굴업도 개머리언덕', region: '전국 성지', area: '인천 옹진군 덕적면', driveMin: 310, driveKm: 390, hikeMin: 50, hikeText: '배 2회 + 도보 50분', ground: '초지·흙', cap: '30동+', legality: '관행적', pop: 5, windRisk: true, trailhead: '인천항 연안여객터미널 → 덕적도 환승', facility: '마을 민박(하단)', season: '봄·가을(5월·10월)', addedAt: '2026-12-08', lat: 37.1945, lng: 125.9802, desc: '한국의 갈라파고스라 불리는 국내 섬 백패킹 0순위 성지. 사슴과 은하수, 바다 절벽이 압권.', caution: '해풍 매우 강함(자립 텐트·가이라인 필수). 야생 사슴 먹이 주기 금지, 쓰레기 전량 되가져오기.' },
+          { id: 's-soya', name: '옹진 소야도 떼뿌루해변·죽노골', region: '전국 성지', area: '인천 옹진군 덕적면', driveMin: 295, driveKm: 385, hikeMin: 20, hikeText: '배 1시간 + 도보 20분', ground: '모래·솔밭', cap: '30동+', legality: '예약·합법', pop: 4, windRisk: true, trailhead: '인천항 연안여객터미널', facility: '화장실·샤워장·개수대', season: '봄·가을', addedAt: '2026-12-08', lat: 37.2069, lng: 126.1654, desc: '굴업도 배편이 부담스러울 때 대안으로 최고인 서해 섬 백패킹 명소.', caution: '지정 야영장 이용료 현장/사전 확인.' },
+          { id: 's-taean-hakampo', name: '태안 학암포·바람아래 해변 야영장', region: '전국 성지', area: '충남 태안군 원북면', driveMin: 255, driveKm: 345, hikeMin: 5, hikeText: '도보 5분', ground: '데크·모래', cap: '지정 사이트', legality: '예약·합법', pop: 4, windRisk: true, trailhead: '학암포 자동차야영장', facility: '국립공원 야영장 완비', season: '봄·가을(서해 낙조)', addedAt: '2026-12-08', lat: 36.8981, lng: 126.2008, reserveUrl: 'https://reservation.knps.or.kr/', desc: '서해안 붉은 낙조와 솔숲을 합법적으로 즐기는 국립공원 해변 야영지.', caution: '국립공원공단 사전 예약 필수.' },
+          { id: 's-boeun-gubyeong', name: '충북 단양 두산활공장·소백산 자락길', region: '전국 성지', area: '충북 단양군 가곡면', driveMin: 170, driveKm: 224, hikeMin: 30, hikeText: '도보 30분', ground: '데크·흙', cap: '지정 캠핑존', legality: '예약·합법', pop: 4, windRisk: true, trailhead: '단양 사평리 인근', facility: '인근 캠핑장', season: '가을 운해·봄', addedAt: '2026-12-08', lat: 36.9936, lng: 128.3958, desc: '남한강 굽이와 아침 운해가 장관인 내륙 전망 백패킹 명소.', caution: '활공장 이착륙 구역 내 텐트 설치 절대 금지.' },
+          { id: 's-jeju-biyangdo', name: '제주 우도 비양도 야영지', region: '전국 성지', area: '제주 제주시 우도면', driveMin: 180, driveKm: 350, hikeMin: 15, hikeText: '항공+우도 배+도보 15분', ground: '잔디·현무암', cap: '25동+', legality: '관행적', pop: 5, windRisk: true, trailhead: '성산포항 → 우도 천진항', facility: '공중화장실', season: '봄·가을(4~5월, 10월)', addedAt: '2026-12-08', lat: 33.4955, lng: 126.9741, desc: '대한민국에서 가장 이국적인 잔디 해변과 성산일출봉 일몰을 감상하는 제주 1번 성지.', caution: '제주 강풍 주의(솔리드·강한 팩 필수). 취사 제한 및 쓰레기 전량 수거.' },
+          { id: 's-jeju-gwanumsa', name: '제주 한라산 관음사 야영장', region: '전국 성지', area: '제주 제주시 아라동', driveMin: 160, driveKm: 330, hikeMin: 5, hikeText: '도보 5분', ground: '데크', cap: '지정 데크', legality: '예약·합법', pop: 5, windRisk: false, trailhead: '한라산 관음사 탐방안내소', facility: '화장실·취사장·샤워실', season: '사계절(한라산 산행 연계)', addedAt: '2026-12-08', lat: 33.4216, lng: 126.5494, reserveUrl: 'https://visithalla.jeju.go.kr/', desc: '한라산 정상 산행 전날 묵기 완벽한 숲속 합법 데크 야영장. 가격도 매우 합리적.', caution: '제주 한라산국립공원 사전 예약 필수.' },
+          { id: 's-yeosu-gaedo', name: '여수 금오도 비렁길·안도 해변', region: '전국 성지', area: '전남 여수시 남면', driveMin: 175, driveKm: 230, hikeMin: 30, hikeText: '배 30분 + 트레킹', ground: '데크·모래', cap: '지정 야영장', legality: '예약·합법', pop: 5, windRisk: true, trailhead: '여수 신기항 여객선터미널', facility: '야영장 시설 완비', season: '봄·가을·겨울', addedAt: '2026-12-08', lat: 34.5042, lng: 127.7634, desc: '아찔한 해안 절벽 비렁길 트레킹과 남해 바다 캠핑을 함께 즐기는 호남 대표 성지.', caution: '지정 야영장(안도/두포 등) 예약 이용.' },
+          { id: 's-goheung-yeompo', name: '고흥 나로우주해수욕장·팔영산 야영장', region: '전국 성지', area: '전남 고흥군 영남면', driveMin: 195, driveKm: 256, hikeMin: 5, hikeText: '도보 5분', ground: '데크·솔밭', cap: '지정 사이트', legality: '예약·합법', pop: 4, windRisk: false, trailhead: '팔영산 자동차야영장', facility: '국립공원 야영장 완비', season: '봄·가을·겨울', addedAt: '2026-12-08', lat: 34.6231, lng: 127.4418, reserveUrl: 'https://reservation.knps.or.kr/', desc: '다도해해상국립공원 팔영산 암릉 종주와 쾌적한 합법 야영을 함께 누리는 남도 명소.', caution: '국립공원공단 사전 예약 필수.' }
+        ],
+        prohibited: [
+          { name: '국립공원 전체 (지정 야영장 외)', law: '자연공원법 제27조·제86조', desc: '지정된 야영장 밖에서 야영·취사·오물 투기 시 최대 200만 원 과태료 부과. (지리산·설악산·한라산·소백산·경주국립공원 등)', link: 'https://www.knps.or.kr/', linkLabel: '국립공원공단 공지 ↗' },
+          { name: '산림보호법 화기·흡연 강화 (2026.11 개정)', law: '산림보호법 개정 시행', desc: '산림 내 허가 없이 불을 피우거나 불을 가지고 들어가는 행위 최대 200만 원, 산림 내 흡연·담배꽁초 투기 최대 100만 원 과태료.', link: 'https://www.forest.go.kr/', linkLabel: '산림청 안내 ↗' },
+          { name: '간월재·신불산 정상 데크 (신불산군립공원)', law: '자연공원법 · 울주군 단속', desc: '간월재 목재 데크 및 신불산군립공원 지정 장소 외 야영·취사는 불법 단속 대상. 합법 숙박은 하단 신불산폭포자연휴양림 이용.', link: 'https://www.ulju.ulsan.kr/', linkLabel: '울주군 공지 ↗' },
+          { name: '영남알프스 도립공원 구역 (가지산·천황산·재약산 사자평)', law: '자연공원법 · 습지보전법', desc: '가지산도립공원 및 사자평 습지보호구역은 야영·비박·취사 전면 금지 및 집중 순찰 구역.', link: 'https://www.forest.go.kr/', linkLabel: '입산통제 조회 ↗' },
+          { name: '천성산 화엄늪 습지보호구역', law: '습지보전법 · 양산시', desc: '화엄늪 고산습지 보호를 위해 데크 및 습지 주변 야영·취사 강력 단속.', link: 'https://www.yangsan.go.kr/', linkLabel: '양산시 안내 ↗' },
+          { name: '봄·가을 산불조심기간 입산통제 구역', law: '산림보호법 제15조', desc: '통상 봄(2/1~5/15), 가을(11/1~12/15) 주요 비법정·통제 탐방로 출입 시 과태료 부과. 출발 전 산림청 지도 필수 확인.', link: 'https://www.forest.go.kr/kfsweb/kfs/subIdx/Index.do?mn=NKFS_02_02_01_05', linkLabel: '입산통제 확인 ↗' },
+          { name: '민통선·군사시설 보호구역 및 사유지 농경지', law: '군사기지법 · 경범죄처벌법', desc: '강원 고랭지 배추밭(안반데기·매봉산 농경지), 해안 군 경계 초소 인근 야영 및 무단 주차 금지.', link: 'https://www.forest.go.kr/', linkLabel: '안전 산행 수칙 ↗' }
+        ]
+      },
+
+      /* --- TAB 4: GEAR NEWS & HOT ISSUES --- */
+      news: {
+        selectedWeek: '2026-W50',
+        originFilter: 'all',
+        catFilter: 'all',
+        query: '',
+        bookmarks: {},
+        read: {},
+        weeks: [
+          {
+            id: '2026-W50',
+            label: '2026년 12월 2주차',
+            updatedAt: '2026-12-09',
+            summary: '해외 UL 씬에서는 다이니마 자립형 텐트(Durston X-Dome Pro 1+) 2차 품절 대란과 키 큰 백패커용 XL 텐트, 자가발열 보조배터리가 화제입니다. 국내에서는 헬리녹스 초경량 LT 신소재 라인업이 주목받고 있어요.'
+          },
+          {
+            id: '2026-W49',
+            label: '2026년 12월 1주차',
+            updatedAt: '2026-12-02',
+            summary: '동계 시즌 본격화로 1000FP 경량 우모복 레이어링 논쟁, 영하권 에어매트 R-Value 실측 비교, 폴라텍 알파 다이렉트(Alpha Direct) + 윈드쉘 조합이 레딧과 국내 UL 갤러리에서 핵심 이슈로 떠올랐습니다.'
+          }
+        ],
+        items: [
+          {
+            id: 'n-xdome-pro',
+            weekId: '2026-W50',
+            origin: '해외',
+            cat: '신제품',
+            brand: 'Durston',
+            title: 'Durston X-Dome Pro 1+ (DCF) 2차 판매도 조기 품절',
+            date: '2026-12-07',
+            summary: '다이니마(DCF) 플라이를 적용한 1인용 자립형 더블월 텐트(약 780g). 1차 완판에 이어 2차 예약 물량도 수 분 만에 소진되며 1월 말 재입고가 예고됐습니다.',
+            whyHot: '트레킹폴 비자립 텐트가 주류였던 UL 시장에서 카본 폴 자립 구조 + 780g 무게를 동시에 잡아 해외 포럼(r/Ultralight)에서 최고 화제작으로 꼽힙니다.',
+            specCheck: '보유 중인 엑스돔 1+ 솔리드(실폴리) 대비 약 200g 이상 감량 가능하나, 동계 설산·가격 대비 교체 시급성은 낮음. 일반 1+의 넉넉한 실내 길이(224cm)로 188cm 신장 호환 검증됨.',
+            specs: '무게 약 780g · 1인+ 자립형 · DCF 플라이',
+            sourceName: 'Field Mag / Durston',
+            sourceUrl: 'https://durstongear.com/',
+            officialUrl: 'https://durstongear.com/products/x-dome-1-plus-ultralight-backpacking-tent',
+            wishName: 'Durston X-Dome Pro 1+',
+            wishCat: '텐트·타프',
+            wishPrice: 699,
+            wishCurrency: 'USD'
+          },
+          {
+            id: 'n-zpacks-duplexl',
+            weekId: '2026-W50',
+            origin: '해외',
+            cat: '신제품',
+            brand: 'Zpacks',
+            title: '장신 백패커 전용 Zpacks DupleXL Pro 출시',
+            date: '2026-12-06',
+            summary: 'Zpacks 대표 초경량 2인 텐트 듀플렉스의 바닥 길이를 약 244cm(96인치)로 늘린 장신 특화 모델. 두꺼운 롱와이드 에어매트와 동계 침낭을 써도 머리·발끝이 벽면에 닿지 않도록 설계됐습니다.',
+            whyHot: '기존 UL 텐트들의 고질적인 단점이었던 "185cm 이상 신장 결로 접촉" 문제를 정면으로 해결해 장신 하이커들 사이에서 호평이 이어지고 있습니다.',
+            specCheck: '188cm 신장 + 니모 텐서 롱와이드(193cm) + 랩 뉴트리노 XL 조합에 완벽히 여유로운 길이. 단, 트레킹폴 비자립 싱글월이라 국내 데크 박지 활용도는 보유 중인 엑스돔/카퍼스퍼 UL2 롱이 유리.',
+            specs: '바닥 244×102cm · DCF 싱글월 · 비자립',
+            sourceName: 'SectionHiker / Zpacks',
+            sourceUrl: 'https://zpacks.com/',
+            officialUrl: 'https://zpacks.com/',
+            wishName: 'Zpacks DupleXL Pro',
+            wishCat: '텐트·타프',
+            wishPrice: 699,
+            wishCurrency: 'USD'
+          },
+          {
+            id: 'n-helinox-acg',
+            weekId: '2026-W50',
+            origin: '국내',
+            cat: '신제품',
+            brand: 'Helinox',
+            title: '헬리녹스 × 나이키 ACG 초경량 한정판 LT 3종 공개',
+            date: '2026-12-05',
+            summary: '헬리녹스가 나이키 ACG와 협업해 체어 제로 LT(534g), 테이블 제로 LT(254g), 캠프색 3종을 시그니처 오렌지 포인트 한정판으로 선보였습니다.',
+            whyHot: '경량 백패킹 감성과 ACG 컬러웨이가 결합해 국내 백패킹 커뮤니티와 어미새 등에서 발매 직후 높은 관심을 모았습니다.',
+            specCheck: '이미 헬리녹스 체어원·체어제로와 소토 필드호퍼·스노우라인 L5를 보유 중. 체중 90kg 기준 체어제로 계열은 내하중(120kg) 이내이나 장시간 착좌 안정감은 보유 중인 체어원이 우위.',
+            specs: '체어 제로 LT 534g · 테이블 제로 LT 254g',
+            sourceName: '헬리녹스 코리아',
+            sourceUrl: 'https://www.helinox.co.kr/',
+            officialUrl: 'https://www.helinox.co.kr/',
+            wishName: '헬리녹스 체어 제로 LT',
+            wishCat: '취사·가구',
+            wishPrice: 189000,
+            wishCurrency: 'KRW'
+          },
+          {
+            id: 'n-helinox-ghostgrid',
+            weekId: '2026-W50',
+            origin: '국내',
+            cat: '경량 트렌드',
+            brand: 'Helinox',
+            title: '헬리녹스 그라운드 체어 LT, 자체 개발 "고스트그리드" 원단 적용',
+            date: '2026-12-04',
+            summary: '헬리녹스가 자체 개발한 반투명 초경량 립스톱 메시 "고스트그리드" 원단을 적용해 인열 강도를 유지하면서도 무게를 줄인 신형 그라운드 체어를 공개했습니다.',
+            whyHot: '기존 립스톱 나일론을 대체할 차세대 경량 퍼니처 원단으로, 쉘터·전실 좌식 백패킹 유저들 사이에서 화제입니다.',
+            specCheck: '동계 백컨트리 280 쉘터 좌식 모드나 솔로 쉘터 안에서 체어원보다 낮은 포지션이 필요할 때 고려할 만한 아이템.',
+            specs: '고스트그리드 반투명 원단 · 초경량 좌식 구조',
+            sourceName: '헬리녹스 코리아',
+            sourceUrl: 'https://www.helinox.co.kr/',
+            officialUrl: 'https://www.helinox.co.kr/',
+            wishName: '헬리녹스 그라운드 체어 LT',
+            wishCat: '취사·가구',
+            wishPrice: 175000,
+            wishCurrency: 'KRW'
+          },
+          {
+            id: 'n-nitecore-summit10',
+            weekId: '2026-W50',
+            origin: '해외',
+            cat: '동계',
+            brand: 'Nitecore',
+            title: '영하권 자가발열 보조배터리, 나이트코어 Summit 10 (10,000mAh)',
+            date: '2026-12-03',
+            summary: '영하 40℃ 환경에서도 배터리 급격 방전을 막기 위해 저온 감지 시 내부 히팅 모드가 자동 작동하는 카본파이버 일체형 동계 보조배터리(약 172g)입니다.',
+            whyHot: '겨울 산행 중 스마트폰·가민 워치·액션캠 방전으로 고생하는 동계 백패커들 사이에서 NB10000의 동계 대체재로 급부상했습니다.',
+            specCheck: '동계 영남알프스·설산 1박 시 침낭 안에 보조배터리를 넣는 번거로움을 줄여주는 실용적인 동계 보강 아이템.',
+            specs: '10,000mAh · 약 172g · 영하 40℃ 대응 히팅',
+            sourceName: 'GearJunkie / Nitecore',
+            sourceUrl: 'https://www.nitecore.com/',
+            officialUrl: 'https://www.nitecore.com/',
+            wishName: 'Nitecore Summit 10000',
+            wishCat: '동계용품',
+            wishPrice: 89,
+            wishCurrency: 'USD'
+          },
+          {
+            id: 'n-stove-cold-issue',
+            weekId: '2026-W50',
+            origin: '국내',
+            cat: '이슈·리콜',
+            brand: '소토·이소가스',
+            title: '동계 영하 10℃ 이하 마이크로 레귤레이터 스토브 화력 저하 실전 정리',
+            date: '2026-12-02',
+            summary: '디시 UL 백패킹 갤러리와 유튜브 필드 테스트에서 일반 이소가스 대비 동계 전용(프로판 비율 상향) 가스 + 보온 패드/워터배스 사용 시 화력 유지 차이가 집중 공유됐습니다.',
+            whyHot: '겨울 첫 설산 백패킹 시즌을 맞아 "레귤레이터 스토브면 무조건 동계 OK"라는 오해를 바로잡는 실전 팁이 큰 공감을 얻었습니다.',
+            specCheck: '보유 중인 소토 윈드마스터는 레귤레이터 성능이 우수하지만 영하 10℃ 아래에서는 동계용 가스(예: 프로판 20%+)와 400FD 컵 활용한 미지근한 물 워밍 조합을 권장.',
+            specs: '동계 가스 프로판 비율 확인 · 직화 과열 주의',
+            sourceName: '디시인사이드 UL 백패킹 갤러리',
+            sourceUrl: 'https://gall.dcinside.com/mgallery/board/lists/?id=bpl',
+            officialUrl: 'https://sotooutdoors.com/',
+            wishName: '동계용 이소가스 110g/230g',
+            wishCat: '취사·식수',
+            wishPrice: 4500,
+            wishCurrency: 'KRW'
+          },
+          {
+            id: 'n-alpha-windshell',
+            weekId: '2026-W49',
+            origin: '해외',
+            cat: '경량 트렌드',
+            brand: 'Polartec Alpha',
+            title: 'r/Ultralight 2026 동계 운행복 정석: 메쉬 베이스 + 알파 90 + 윈드쉘',
+            date: '2026-11-30',
+            summary: '땀 배출이 많은 오르막에서는 알파 다이렉트 90을 단독 착용하고, 능선 바람이 터지면 초경량 윈드쉘만 덧입는 3단 레이어링이 올해 가장 높은 만족도를 기록했습니다.',
+            whyHot: '기존 두꺼운 플리스 대비 무게는 절반(130g대)이면서 땀 정체(저체온증 원인)를 획기적으로 줄여준다는 실사용 후기가 쏟아졌습니다.',
+            specCheck: '이미 브린제(메쉬) + 제로그램 알파 90 + 아크테릭스 스쿼미시/감마 후디를 모두 보유 중! 최신 글로벌 UL 정석 조합과 100% 일치합니다.',
+            specs: '액티브 보온 + 투습 극대화 조합',
+            sourceName: 'Reddit r/Ultralight',
+            sourceUrl: 'https://www.reddit.com/r/Ultralight/',
+            officialUrl: 'https://www.reddit.com/r/Ultralight/',
+            wishName: 'Senchi Designs Alpha 90 Hoodie (L)',
+            wishCat: '의류',
+            wishPrice: 95,
+            wishCurrency: 'USD'
+          },
+          {
+            id: 'n-rvalue-stack',
+            weekId: '2026-W49',
+            origin: '해외',
+            cat: '동계',
+            brand: 'NEMO · Therm-a-Rest',
+            title: '동계 매트 조합 공식: R-Value 합산과 발포매트 위치(위 vs 아래)',
+            date: '2026-11-28',
+            summary: 'BackpackingLight 실측 결과, 눈밭에서는 발포매트(지라이트 솔, R 2.0)를 에어매트 아래에 깔면 펑크 방지 효과가, 위에 깔면 즉각적인 체감 복사열(은박 반사) 효과가 높게 나타났습니다.',
+            whyHot: '동계 백패커들이 매해 논쟁하는 "은박 발포매트를 에어매트 위에 까느냐 아래에 까느냐"에 대한 열화상 데이터가 공개되며 화제가 됐습니다.',
+            specCheck: '보유 중인 니모 텐서 올시즌(R 5.4) + 써머레스트 지라이트 솔(R 2.0) 합산 R 7.4로 국내 극동계(영하 15~20℃) 설산까지 추가 구매 없이 충분.',
+            specs: '합산 R-Value 7.4 (극동계 대응)',
+            sourceName: 'BackpackingLight',
+            sourceUrl: 'https://backpackinglight.com/',
+            officialUrl: 'https://www.nemoequipment.com/',
+            wishName: 'Therm-a-Rest Z Lite Sol Regular',
+            wishCat: '침낭·매트',
+            wishPrice: 55000,
+            wishCurrency: 'KRW'
+          },
+          {
+            id: 'n-kakwa-ultra',
+            weekId: '2026-W49',
+            origin: '해외',
+            cat: '이슈·리콜',
+            brand: 'Durston',
+            title: 'Ultra 200X 원단 배낭 장기 사용기 및 하중 전달 프레임 점검 팁',
+            date: '2026-11-26',
+            summary: 'Ultra 200X 원단을 적용한 카콰 55(Kakwa 55) 등 경량 배낭의 1년 이상 실사용 리뷰에서 방수 코팅 박리 최소화 관리법과 알루미늄 프레임 하단 모서리 마모 예방 팁이 공유됐습니다.',
+            whyHot: 'Ultra 원단이 DCF를 대체하는 주력 배낭 소재로 자리 잡으면서 내구성과 세탁·건조 관리법이 핵심 검색어로 떠올랐습니다.',
+            specCheck: '보유 중인 더스턴기어 카콰 55 관리에 직결: 세탁기 금지(미지근한 물 손세척), 동계 14kg 이상 패킹 시 하단 프레임 포켓 텐션 점검 권장.',
+            specs: 'Ultra 200X 원단 관리 · 권장 최대하중 ~20kg',
+            sourceName: 'Reddit r/Ultralight',
+            sourceUrl: 'https://www.reddit.com/r/Ultralight/',
+            officialUrl: 'https://durstongear.com/products/kakwa-55',
+            wishName: 'Durston Kakwa 55',
+            wishCat: '배낭·수납',
+            wishPrice: 260,
+            wishCurrency: 'USD'
+          },
+          {
+            id: 'n-norda-trail',
+            weekId: '2026-W49',
+            origin: '해외',
+            cat: '경량 트렌드',
+            brand: 'Norda · Hoka',
+            title: '2026 장거리 하이커 신발 트렌드: 다이니마 갑피 & 비방수(Non-GTX) 확산',
+            date: '2026-11-25',
+            summary: 'TMB(투르 드 몽블랑)와 일본 알프스 종주 하이커들 사이에서 젖어도 빨리 마르는 비방수 트레일러닝화(호카 마파테·노르다 001 등)와 방수 양말 조합이 대세로 자리 잡았습니다.',
+            whyHot: '고어텍스 등산화는 한 번 물이 유입되면 며칠간 마르지 않는 단점이 있어, 멀티데이 트레킹일수록 비방수 경량화 선호가 뚜렷해졌습니다.',
+            specCheck: '보유 중인 마운틴크루저 600(중등산화)·챌린저 GTX(방수)에 더해, 추후 해외 멀티데이 트레킹(TMB·일본 알프스) 준비 시 290mm 비방수 트레일화 1켤레 보강이 이상적.',
+            specs: '비브람 메가그립 · 속건성 메쉬/다이니마 갑피',
+            sourceName: 'GearJunkie',
+            sourceUrl: 'https://gearjunkie.com/',
+            officialUrl: 'https://nordarun.com/',
+            wishName: 'Norda 001 / Hoka Mafate Speed 4 (290mm)',
+            wishCat: '신발',
+            wishPrice: 170000,
+            wishCurrency: 'KRW'
+          }
+        ]
+      }
+    };
+  }
+
+  /* ==================== State Management ==================== */
+  function loadState() {
+    const def = createDefaultState();
+    try {
+      const raw = storage.get(STORAGE_KEY);
+      if (!raw) return def;
+      const parsed = JSON.parse(raw);
+      return {
+        ...def,
+        ...parsed,
+        settings: { ...def.settings, ...(parsed.settings || {}) },
+        yt: { ...def.yt, ...(parsed.yt || {}), profile: { ...def.yt.profile, ...((parsed.yt && parsed.yt.profile) || {}) } },
+        deals: { ...def.deals, ...(parsed.deals || {}) },
+        spots: { ...def.spots, ...(parsed.spots || {}) },
+        news: { ...def.news, ...(parsed.news || {}) }
+      };
+    } catch (e) {
+      return def;
+    }
+  }
+
+  let state = loadState();
+  function saveState() {
+    storage.set(STORAGE_KEY, JSON.stringify(state));
+  }
+
+  /* ==================== Helpers ==================== */
+  function esc(str) {
+    return String(str == null ? '' : str)
+      .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
+      .replace(/"/g, '&quot;').replace(/'/g, '&#39;');
+  }
+
+  function showToast(msg) {
+    const el = document.getElementById('toast');
+    el.textContent = msg;
+    el.classList.add('show');
+    clearTimeout(showToast._t);
+    showToast._t = setTimeout(() => el.classList.remove('show'), 2600);
+  }
+
+  function copyText(text, successMsg) {
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(() => showToast(successMsg)).catch(() => fallbackCopy(text, successMsg));
+    } else {
+      fallbackCopy(text, successMsg);
+    }
+  }
+  function fallbackCopy(text, successMsg) {
+    const ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try { document.execCommand('copy'); showToast(successMsg); } catch (e) { showToast('복사에 실패했습니다. 직접 선택해 복사해 주세요.'); }
+    document.body.removeChild(ta);
+  }
+
+  function fmtPrice(val, currency) {
+    const n = Number(val);
+    if (isNaN(n)) return '-';
+    if (currency === 'USD') return '$' + n.toLocaleString('en-US', { minimumFractionDigits: n % 1 ? 2 : 0, maximumFractionDigits: 2 });
+    if (currency === 'JPY') return '¥' + Math.round(n).toLocaleString('ja-JP');
+    if (currency === 'EUR') return '€' + n.toLocaleString('en-US', { maximumFractionDigits: 2 });
+    if (currency === 'GBP') return '£' + n.toLocaleString('en-US', { maximumFractionDigits: 2 });
+    return Math.round(n).toLocaleString('ko-KR') + '원';
+  }
+
+  function fmtMins(mins) {
+    const m = Math.round(mins || 0);
+    if (m < 60) return m + '분';
+    const h = Math.floor(m / 60);
+    const r = m % 60;
+    return r ? `${h}시간 ${r}분` : `${h}시간`;
+  }
+
+  function todayISO() {
+    const d = new Date();
+    const kst = new Date(d.getTime() + (9 * 60 + d.getTimezoneOffset()) * 60000);
+    const y = kst.getFullYear();
+    const m = String(kst.getMonth() + 1).padStart(2, '0');
+    const day = String(kst.getDate()).padStart(2, '0');
+    return `${y}-${m}-${day}`;
+  }
+
+  function buildSparkline(hist) {
+    if (!hist || hist.length < 2) return '';
+    const w = 110, h = 28, pad = 3;
+    const min = Math.min(...hist), max = Math.max(...hist);
+    const span = max - min || 1;
+    const pts = hist.map((v, i) => {
+      const x = pad + (i / (hist.length - 1)) * (w - pad * 2);
+      const y = h - pad - ((v - min) / span) * (h - pad * 2);
+      return `${x.toFixed(1)},${y.toFixed(1)}`;
+    }).join(' ');
+    const last = hist[hist.length - 1];
+    const lastX = w - pad;
+    const lastY = h - pad - ((last - min) / span) * (h - pad * 2);
+    const stroke = last <= min ? '#10B981' : '#F97316';
+    return `<svg width="${w}" height="${h}" viewBox="0 0 ${w} ${h}" aria-label="가격 추이" style="display:block;flex-shrink:0;">
+      <polyline fill="none" stroke="${stroke}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" points="${pts}" />
+      <circle cx="${lastX.toFixed(1)}" cy="${lastY.toFixed(1)}" r="3" fill="${stroke}" />
+    </svg>`;
+  }
+
+  function matchWantsTarget(deal) {
+    const titleLow = (deal.title + ' ' + (deal.productKey || '')).toLowerCase();
+    for (const w of state.deals.wants) {
+      const tokens = w.name.toLowerCase().split(/\s+/).filter(t => t.length >= 2);
+      const hit = tokens.length > 0 && tokens.filter(t => titleLow.includes(t)).length >= Math.min(2, tokens.length);
+      if (hit) {
+        const reached = w.targetPrice > 0 && (w.currency || 'KRW') === (deal.currency || 'KRW') && deal.price <= w.targetPrice;
+        return { matched: true, reached, want: w };
+      }
+    }
+    return { matched: false, reached: false, want: null };
+  }
+
+  function normalizeWeights(weights) {
+    const keys = Object.keys(YT_CATS);
+    const out = {};
+    keys.forEach(k => {
+      let v = Number(weights[k]);
+      if (isNaN(v)) v = 0.14;
+      out[k] = Math.max(0.06, Math.min(0.35, v));
+    });
+    const sum = keys.reduce((a, k) => a + out[k], 0) || 1;
+    keys.forEach(k => { out[k] = Number((out[k] / sum).toFixed(4)); });
+    return out;
+  }
+
+  /* ==================== Navigation Render ==================== */
+  function renderNav() {
+    const curBrief = state.yt.briefings.find(b => b.date === state.yt.selectedDate) || state.yt.briefings[0];
+    const ytUnlistened = curBrief ? curBrief.items.filter(it => !state.yt.listened[it.vid]).length : 0;
+    const liveHotDeals = state.deals.items.filter(d => d.status === 'live' && d.score >= 70).length;
+    const counts = {
+      youtube: ytUnlistened,
+      deals: liveHotDeals,
+      spots: state.spots.items.length,
+      news: state.news.items.length
+    };
+
+    document.getElementById('sideNav').innerHTML = TABS.map(t => `
+      <button class="side-btn ${state.activeTab === t.id ? 'active' : ''}" data-action="switch-tab" data-tab="${t.id}">
+        <span>${t.icon}</span>
+        <span>${t.label}</span>
+        <span class="badge-cnt">${counts[t.id]}</span>
+      </button>
+    `).join('');
+
+    document.getElementById('bottomNav').innerHTML = TABS.map(t => `
+      <button class="bnav-btn ${state.activeTab === t.id ? 'active' : ''}" data-action="switch-tab" data-tab="${t.id}">
+        <span class="ico">${t.icon}</span>
+        <span>${t.label}</span>
+      </button>
+    `).join('');
+
+    const activeMeta = TABS.find(t => t.id === state.activeTab) || TABS[0];
+    document.getElementById('topbarTitle').textContent = activeMeta.fullTitle;
+  }
+
+  /* ==================== TAB 1: YOUTUBE BRIEFING ==================== */
+  function renderYoutube() {
+    const briefs = state.yt.briefings;
+    const cur = briefs.find(b => b.date === state.yt.selectedDate) || briefs[0];
+    if (!cur) return `<div class="empty-box">브리핑 데이터가 없습니다. 우측 상단 [업데이트]로 추가해 주세요.</div>`;
+
+    const allItems = cur.items || [];
+    const totalMin = allItems.reduce((a, b) => a + (b.durMin || 0), 0);
+    const remainItems = allItems.filter(it => !state.yt.listened[it.vid]);
+    const remainMin = remainItems.reduce((a, b) => a + (b.durMin || 0), 0);
+    const playlistIds = (remainItems.length ? remainItems : allItems).map(it => it.vid).filter(Boolean).slice(0, 50);
+    const playlistUrl = playlistIds.length ? `https://www.youtube.com/watch_videos?video_ids=${playlistIds.join(',')}` : '#';
+
+    const weekendCount = Object.values(state.yt.weekendSaved).filter(Boolean).length;
+
+    let displayItems = state.yt.onlyWeekend
+      ? briefs.flatMap(b => b.items).filter((it, idx, arr) => state.yt.weekendSaved[it.vid] && arr.findIndex(x => x.vid === it.vid) === idx)
+      : allItems.slice();
+
+    if (state.yt.filterCat !== 'all') {
+      displayItems = displayItems.filter(it => it.cat === state.yt.filterCat);
+    }
+
+    displayItems.sort((a, b) => {
+      const la = state.yt.listened[a.vid] ? 1 : 0;
+      const lb = state.yt.listened[b.vid] ? 1 : 0;
+      return la - lb;
+    });
+
+    const catCounts = {};
+    allItems.forEach(it => { catCounts[it.cat] = (catCounts[it.cat] || 0) + 1; });
+
+    const weights = normalizeWeights(state.yt.profile.weights);
+
+    return `
+      <section class="hero hero-orange">
+        <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:10px;flex-wrap:wrap;">
+          <div>
+            <h1 class="hero-title">오늘의 출근길 리스트</h1>
+            <p class="hero-desc">${esc(cur.intro)}</p>
+          </div>
+          <a href="${esc(playlistUrl)}" target="_blank" rel="noopener" class="btn" style="background:#fff;color:#C2410C;font-weight:800;">
+            ▶ 미청취 ${playlistIds.length}편 연속 재생
+          </a>
+        </div>
+        <div class="hero-meta">
+          <span class="hero-pill">총 ${allItems.length}편 · ${fmtMins(totalMin)}</span>
+          <span class="hero-pill">남은 청취 ${remainItems.length}편 (${fmtMins(remainMin)})</span>
+          ${briefs.slice(0, 6).map(b => `
+            <button class="hero-pill ${!state.yt.onlyWeekend && b.date === cur.date ? 'active' : ''}" data-action="yt-date" data-date="${esc(b.date)}">${esc(b.label || b.date)}</button>
+          `).join('')}
+          <button class="hero-pill ${state.yt.onlyWeekend ? 'active' : ''}" data-action="yt-toggle-weekend">📺 주말 보관함 (${weekendCount})</button>
+        </div>
+      </section>
+
+      <div class="scroll-row">
+        <button class="chip ${state.yt.filterCat === 'all' ? 'active' : ''}" data-action="yt-cat" data-cat="all">전체 (${allItems.length})</button>
+        ${Object.entries(YT_CATS).map(([k, v]) => `
+          <button class="chip ${state.yt.filterCat === k ? 'active-orange' : ''}" data-action="yt-cat" data-cat="${k}">${v.name} (${catCounts[k] || 0})</button>
+        `).join('')}
+      </div>
+
+      ${displayItems.length === 0 ? `<div class="empty-box">조건에 맞는 영상이 없습니다.</div>` : `
+        <div class="card-grid cols-2">
+          ${displayItems.map(it => {
+            const catMeta = YT_CATS[it.cat] || { name: it.cat, color: '' };
+            const isDone = !!state.yt.listened[it.vid];
+            const isSaved = !!state.yt.weekendSaved[it.vid];
+            const rating = state.yt.ratings[it.vid] || 0;
+            const ytUrl = `https://www.youtube.com/watch?v=${encodeURIComponent(it.vid)}`;
+            return `
+              <article class="card ${isDone ? 'dimmed' : ''}">
+                <div class="card-top">
+                  <div style="flex:1;min-width:0;">
+                    <div class="meta-row" style="margin-top:0;">
+                      <span class="tag ${catMeta.color}">${catMeta.name}</span>
+                      ${it.screenRec ? `<span class="tag tag-amber">📺 화면 추천</span>` : ''}
+                      <span>${esc(it.dur || '–')}</span>
+                      <span>· ${esc(it.pub || '')}</span>
+                    </div>
+                    <h3 class="card-title"><a href="${ytUrl}" target="_blank" rel="noopener">${esc(it.title)}</a></h3>
+                    <div class="meta-row" style="margin-bottom:0;">
+                      <strong style="color:#CBD5E1;">${esc(it.channel)}</strong>
+                    </div>
+                  </div>
+                </div>
+                <div class="why-box">${esc(it.why)}</div>
+                <div class="card-foot">
+                  <div style="display:flex;align-items:center;gap:6px;">
+                    <button class="btn btn-xs ${isDone ? 'btn-emerald' : 'btn-ghost'}" data-action="yt-done" data-vid="${esc(it.vid)}">
+                      ${isDone ? '✓ 청취 완료' : '○ 청취 체크'}
+                    </button>
+                    <button class="btn btn-xs ${isSaved ? 'btn-primary' : 'btn-ghost'}" data-action="yt-save-wk" data-vid="${esc(it.vid)}">
+                      ${isSaved ? '📺 보관됨' : '📺 주말보관'}
+                    </button>
+                    <a href="${ytUrl}" target="_blank" rel="noopener" class="btn btn-xs btn-ghost">열기 ↗</a>
+                  </div>
+                  <div class="stars" title="별점 평가 (같은 별 재클릭 시 취소)">
+                    ${[1, 2, 3].map(s => `
+                      <button class="star-btn ${rating >= s ? 'on' : ''}" data-action="yt-rate" data-vid="${esc(it.vid)}" data-cat="${esc(it.cat)}" data-channel="${esc(it.channel)}" data-score="${s}" aria-label="${s}점">★</button>
+                    `).join('')}
+                  </div>
+                </div>
+              </article>
+            `;
+          }).join('')}
+        </div>
+      `}
+
+      <section class="panel">
+        <div class="panel-head">
+          <h3 class="panel-title">🎛️ 내 취향 프로필 (별점 자동 학습 + 직접 편집)</h3>
+          <button class="btn btn-xs btn-ghost" data-action="open-yt-profile">직접 편집</button>
+        </div>
+        <div style="margin-bottom:12px;">
+          ${Object.entries(YT_CATS).map(([k, v]) => {
+            const pct = Math.round((weights[k] || 0) * 100);
+            return `
+              <div class="weight-row">
+                <span style="color:#CBD5E1;font-weight:600;">${v.name}</span>
+                <div class="bar-wrap"><div class="bar-fill" style="width:${Math.min(100, pct * 2.5)}%"></div></div>
+                <span style="text-align:right;font-weight:700;color:var(--accent);">${pct}%</span>
+              </div>
+            `;
+          }).join('')}
+        </div>
+        <div class="meta-row" style="gap:6px;margin-bottom:6px;">
+          <span style="color:var(--text-dim);font-weight:700;">선호 채널:</span>
+          ${state.yt.profile.likedChannels.length ? state.yt.profile.likedChannels.map(c => `<span class="tag tag-emerald">${esc(c)}</span>`).join('') : '<span class="tag">없음</span>'}
+        </div>
+        <div class="meta-row" style="gap:6px;margin-bottom:6px;">
+          <span style="color:var(--text-dim);font-weight:700;">차단 채널:</span>
+          ${state.yt.profile.avoidChannels.length ? state.yt.profile.avoidChannels.map(c => `<span class="tag tag-red">${esc(c)}</span>`).join('') : '<span class="tag">없음</span>'}
+        </div>
+        <div class="meta-row" style="gap:6px;margin-bottom:8px;">
+          <span style="color:var(--text-dim);font-weight:700;">제외 주제:</span>
+          ${state.yt.profile.excludeTopics.map(t => `<span class="tag">${esc(t)}</span>`).join('')}
+        </div>
+        <div style="font-size:12px;color:var(--text-dim);">${esc(state.yt.profile.notes)}</div>
+      </section>
+    `;
+  }
+
+  /* ==================== TAB 2: HOT DEAL RADAR ==================== */
+  function renderDeals() {
+    const all = state.deals.items || [];
+    const cats = ['전체', ...Array.from(new Set(all.map(d => d.cat)))];
+    const mode = state.deals.filterMode;
+
+    let list = all.filter(d => {
+      if (mode === 'ended') return d.status === 'ended';
+      if (d.status === 'ended') return false;
+      if (mode === 'hot') return d.score >= 70;
+      if (mode === 'low') return d.verdict === 'low' || matchWantsTarget(d).reached;
+      if (mode === 'overseas') return !!d.isOverseas;
+      return true;
+    });
+
+    if (state.deals.filterCat !== '전체') {
+      list = list.filter(d => d.cat === state.deals.filterCat);
+    }
+
+    list.sort((a, b) => {
+      const ra = matchWantsTarget(a).reached ? 1 : 0;
+      const rb = matchWantsTarget(b).reached ? 1 : 0;
+      if (ra !== rb) return rb - ra;
+      if (state.deals.sortBy === 'discount') {
+        const da = a.origPrice ? (a.origPrice - a.price) / a.origPrice : 0;
+        const db = b.origPrice ? (b.origPrice - b.price) / b.origPrice : 0;
+        return db - da;
+      }
+      if (state.deals.sortBy === 'recent') return String(b.postedAt).localeCompare(String(a.postedAt));
+      return (b.score || 0) - (a.score || 0);
+    });
+
+    const liveCount = all.filter(d => d.status === 'live').length;
+    const hotCount = all.filter(d => d.status === 'live' && d.score >= 70).length;
+
+    return `
+      <section class="hero hero-forest">
+        <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:10px;flex-wrap:wrap;">
+          <div>
+            <h1 class="hero-title">백패킹·등산 핫딜 레이더</h1>
+            <p class="hero-desc">마지막 스캔 ${esc(state.deals.lastRunAt)} · 진행 중 ${liveCount}건 · 추천(70+) ${hotCount}건 · 해외 직구는 관부가세 제외 현지가 표기</p>
+          </div>
+          <button class="btn btn-primary" data-action="open-manual-deal">🔍 수동 딜 분석기</button>
+        </div>
+        <div class="hero-meta" style="gap:6px;">
+          ${state.deals.sourcesOk.map(s => `<span class="tag tag-emerald">✓ ${esc(s)}</span>`).join('')}
+          <span class="tag tag-amber">수동 분석: 등산아고라·고윈클럽</span>
+        </div>
+      </section>
+
+      <div class="scroll-row">
+        <button class="chip ${mode === 'all' ? 'active' : ''}" data-action="deal-mode" data-mode="all">진행 중 (${liveCount})</button>
+        <button class="chip ${mode === 'hot' ? 'active-orange' : ''}" data-action="deal-mode" data-mode="hot">🔥 추천 70+ (${hotCount})</button>
+        <button class="chip ${mode === 'low' ? 'active-emerald' : ''}" data-action="deal-mode" data-mode="low">역대최저·목표가</button>
+        <button class="chip ${mode === 'overseas' ? 'active' : ''}" data-action="deal-mode" data-mode="overseas">✈️ 해외직구</button>
+        <button class="chip ${mode === 'ended' ? 'active' : ''}" data-action="deal-mode" data-mode="ended">종료됨</button>
+      </div>
+
+      <div class="search-bar">
+        <div class="scroll-row" style="margin:0;padding:0;flex:1;">
+          ${cats.map(c => `<button class="chip ${state.deals.filterCat === c ? 'active' : ''}" data-action="deal-cat" data-cat="${esc(c)}">${esc(c)}</button>`).join('')}
+        </div>
+        <select data-action-change="deal-sort" style="width:118px;">
+          <option value="score" ${state.deals.sortBy === 'score' ? 'selected' : ''}>점수순</option>
+          <option value="discount" ${state.deals.sortBy === 'discount' ? 'selected' : ''}>할인율순</option>
+          <option value="recent" ${state.deals.sortBy === 'recent' ? 'selected' : ''}>최신순</option>
+        </select>
+      </div>
+
+      ${list.length === 0 ? `<div class="empty-box">조건에 맞는 딜이 없습니다.</div>` : `
+        <div class="card-grid cols-2">
+          ${list.map(d => {
+            const wantHit = matchWantsTarget(d);
+            const fb = state.deals.feedback[d.id] || '';
+            const discPct = d.origPrice > d.price ? Math.round(((d.origPrice - d.price) / d.origPrice) * 100) : 0;
+            const verdictMap = {
+              low: { label: '역대 최저', cls: 'tag-emerald' },
+              near: { label: '최저 근접', cls: 'tag-blue' },
+              avg: { label: '평균가', cls: '' },
+              high: { label: '비쌈', cls: 'tag-red' },
+              new: { label: '첫 기록', cls: 'tag-amber' }
+            };
+            const vm = verdictMap[d.verdict] || verdictMap.new;
+            const barCls = d.score >= 75 ? 'emerald' : (d.score >= 55 ? '' : 'amber');
+            return `
+              <article class="card ${fb === 'pass' ? 'dimmed' : ''}">
+                <div class="price-row">
+                  <div>
+                    <span class="price-main">${fmtPrice(d.price, d.currency)}</span>
+                    ${discPct > 0 ? `<span class="tag tag-orange" style="margin-left:6px;">-${discPct}%</span>` : ''}
+                    ${d.isOverseas ? `<span class="tag tag-blue" style="margin-left:4px;">현지가</span>` : ''}
+                  </div>
+                  <div style="display:flex;gap:4px;flex-wrap:wrap;justify-content:flex-end;">
+                    ${wantHit.reached ? `<span class="tag tag-orange">🔥 목표가 도달</span>` : ''}
+                    <span class="tag ${vm.cls}">${vm.label}</span>
+                  </div>
+                </div>
+                <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:8px;">
+                  <div class="price-sub">
+                    ${d.prevLow ? `이전 최저 ${fmtPrice(d.prevLow, d.currency)}` : '참고가 기준'}
+                    ${d.origPrice ? ` · 정가 ${fmtPrice(d.origPrice, d.currency)}` : ''}
+                  </div>
+                  ${buildSparkline(d.hist)}
+                </div>
+                <h3 class="card-title" style="margin-bottom:6px;">${esc(d.title)}</h3>
+                <div style="display:flex;align-items:center;gap:8px;margin-bottom:8px;">
+                  <span style="font-size:12px;color:var(--text-dim);font-weight:700;">취향 점수</span>
+                  <div class="bar-wrap"><div class="bar-fill ${barCls}" style="width:${Math.min(100, d.score)}%"></div></div>
+                  <strong style="font-size:14px;color:${d.score >= 70 ? 'var(--emerald)' : 'var(--accent)'};">${d.score}점</strong>
+                </div>
+                ${(d.reasons && d.reasons.length) ? `<ul class="bullet-list pros">${d.reasons.map(r => `<li>${esc(r)}</li>`).join('')}</ul>` : ''}
+                ${(d.cons && d.cons.length) ? `<ul class="bullet-list cons">${d.cons.map(c => `<li>${esc(c)}</li>`).join('')}</ul>` : ''}
+                <div class="meta-row">
+                  <span class="tag">${esc(d.cat)}</span>
+                  <span>${esc(d.shop)}</span>
+                  <span>· ${esc(d.source)}</span>
+                  <span>· ${esc(d.postedAt)}</span>
+                </div>
+                <div class="card-foot">
+                  <div style="display:flex;gap:5px;flex-wrap:wrap;">
+                    <button class="btn btn-xs ${fb === 'like' ? 'btn-emerald' : 'btn-ghost'}" data-action="deal-fb" data-id="${esc(d.id)}" data-type="like">👍 관심</button>
+                    <button class="btn btn-xs ${fb === 'pass' ? 'btn-danger' : 'btn-ghost'}" data-action="deal-fb" data-id="${esc(d.id)}" data-type="pass">👎 패스</button>
+                    <button class="btn btn-xs btn-ghost" data-action="deal-bought" data-id="${esc(d.id)}">✅ 구매완료</button>
+                    ${d.status === 'live' ? `<button class="btn btn-xs btn-ghost" data-action="deal-end" data-id="${esc(d.id)}">품절</button>` : ''}
+                  </div>
+                  <a href="${esc(d.url)}" target="_blank" rel="noopener" class="btn btn-xs btn-primary">원글 보기 ↗</a>
+                </div>
+              </article>
+            `;
+          }).join('')}
+        </div>
+      `}
+
+      <!-- Interactive Gear & Wants Profile -->
+      <section class="panel">
+        <div class="panel-head">
+          <h3 class="panel-title">🎒 내 장비 스펙 & 찾는 장비(Wants)</h3>
+          <div style="display:flex;gap:6px;">
+            <button class="btn btn-xs btn-primary" data-action="open-add-want">+ 찾는 장비</button>
+            <button class="btn btn-xs btn-ghost" data-action="open-owned-gear">보유 DB (${state.deals.ownedGear.length}종)</button>
+          </div>
+        </div>
+        <div class="meta-row" style="margin-bottom:10px;">
+          <span class="tag tag-blue">188cm · 90kg</span>
+          <span class="tag">상의 110 (US L)</span>
+          <span class="tag">하의 34~35</span>
+          <span class="tag">신발 290mm (US 11)</span>
+          <span class="tag">침낭·매트 Long / LW</span>
+        </div>
+        <div style="display:grid;gap:8px;margin-bottom:12px;">
+          ${state.deals.wants.length === 0 ? `<div style="font-size:12.5px;color:var(--text-dim);">등록된 찾는 장비가 없습니다. 아래 제안 또는 4번 탭 [장비·이슈]에서 추가해 보세요.</div>` :
+            state.deals.wants.map(w => `
+              <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;background:var(--surface-2);padding:9px 12px;border-radius:10px;border:1px solid var(--border);">
+                <div>
+                  <strong style="font-size:13px;">${esc(w.name)}</strong>
+                  <span class="tag" style="margin-left:5px;">${esc(w.cat)}</span>
+                  <div style="font-size:11.5px;color:var(--text-dim);">목표가: ${w.targetPrice ? fmtPrice(w.targetPrice, w.currency) : '미정'} ${w.note ? '· ' + esc(w.note) : ''}</div>
+                </div>
+                <button class="btn btn-xs btn-danger" data-action="remove-want" data-id="${esc(w.id)}">삭제</button>
+              </div>
+            `).join('')
+          }
+        </div>
+        <div style="font-size:12px;color:var(--text-dim);margin-bottom:6px;font-weight:700;">💡 보유 장비 기준 보강 후보 (클릭 시 찾는 장비에 즉시 추가):</div>
+        <div style="display:flex;flex-wrap:wrap;gap:6px;">
+          ${GAP_SUGGESTIONS.map((g, i) => `
+            <button class="btn btn-xs btn-ghost" data-action="quick-add-want" data-idx="${i}">+ ${esc(g.name)}</button>
+          `).join('')}
+        </div>
+      </section>
+    `;
+  }
+
+  /* ==================== TAB 3: BACKPACKING SPOTS ==================== */
+  function renderSpots() {
+    const sub = state.spots.subtab;
+    const all = state.spots.items || [];
+    const gyeongsangCnt = all.filter(s => s.region === '경상권').length;
+    const nationalCnt = all.filter(s => s.region !== '경상권').length;
+    const visitedCnt = Object.keys(state.spots.visited || {}).length;
+
+    let list = all.slice();
+    if (state.spots.regionFilter !== 'all') {
+      list = list.filter(s => s.region === state.spots.regionFilter);
+    }
+    if (state.spots.extraFilter === 'legal') list = list.filter(s => s.legality === '예약·합법');
+    if (state.spots.extraFilter === 'deck') list = list.filter(s => s.ground.includes('데크'));
+    if (state.spots.extraFilter === 'fav') list = list.filter(s => state.spots.favorites[s.id]);
+    if (state.spots.extraFilter === 'visited') list = list.filter(s => state.spots.visited[s.id]);
+
+    const q = (state.spots.query || '').trim().toLowerCase();
+    if (q) {
+      list = list.filter(s =>
+        (s.name + ' ' + s.area + ' ' + s.ground + ' ' + s.trailhead + ' ' + s.desc).toLowerCase().includes(q)
+      );
+    }
+
+    list.sort((a, b) => {
+      if (state.spots.sortBy === 'pop') return (b.pop - a.pop) || (a.driveMin - b.driveMin);
+      if (state.spots.sortBy === 'new') return String(b.addedAt).localeCompare(String(a.addedAt));
+      return a.driveMin - b.driveMin;
+    });
+
+    const legBadge = (l) => {
+      if (l === '예약·합법') return 'tag-emerald';
+      if (l === '단속 주의') return 'tag-red';
+      return 'tag-amber';
+    };
+
+    return `
+      <section class="hero hero-forest">
+        <h1 class="hero-title">국내 백패킹 박지 리스트</h1>
+        <p class="hero-desc">출발 기준: <strong>${esc(state.settings.originLabel)}</strong> · 총 ${all.length}곳 (경상권 ${gyeongsangCnt} · 전국 성지 ${nationalCnt}) · 다녀온 곳 ${visitedCnt}곳</p>
+        <div class="subtabs" style="margin-bottom:0;background:rgba(0,0,0,0.28);border-color:rgba(255,255,255,0.12);">
+          <button class="subtab ${sub === 'list' ? 'active' : ''}" data-action="spot-subtab" data-sub="list">⛺ 박지 (${all.length})</button>
+          <button class="subtab ${sub === 'prohibited' ? 'active' : ''}" data-action="spot-subtab" data-sub="prohibited">🚫 금지·주의 구역 (${state.spots.prohibited.length})</button>
+        </div>
+      </section>
+
+      ${sub === 'prohibited' ? `
+        <div class="why-box" style="margin-top:0;border-left-color:var(--red);">
+          국립·도립·군립공원, 습지보호구역, 산불조심기간 통제 탐방로는 지정 구역 외 야영·취사가 금지됩니다. 출발 전 반드시 최신 지자체·산림청 공지를 확인하세요.
+        </div>
+        <div class="card-grid cols-2">
+          ${state.spots.prohibited.map(p => `
+            <article class="card">
+              <div class="meta-row" style="margin-top:0;">
+                <span class="tag tag-red">금지·단속</span>
+                <span>${esc(p.law)}</span>
+              </div>
+              <h3 class="card-title" style="margin-bottom:6px;">${esc(p.name)}</h3>
+              <p style="font-size:13px;color:#CBD5E1;margin:0 0 10px;">${esc(p.desc)}</p>
+              <a href="${esc(p.link)}" target="_blank" rel="noopener" class="btn btn-xs btn-ghost">${esc(p.linkLabel || '공식 안내 ↗')}</a>
+            </article>
+          `).join('')}
+        </div>
+      ` : `
+        <div class="search-bar">
+          <input type="search" id="spotSearchInput" placeholder="박지명·지역·바닥 검색 (예: 데크, 남해, 설산)" value="${esc(state.spots.query)}" data-action-input="spot-search" />
+          <select data-action-change="spot-sort">
+            <option value="dist" ${state.spots.sortBy === 'dist' ? 'selected' : ''}>가까운 순</option>
+            <option value="pop" ${state.spots.sortBy === 'pop' ? 'selected' : ''}>인기 순</option>
+            <option value="new" ${state.spots.sortBy === 'new' ? 'selected' : ''}>새로 추가 순</option>
+          </select>
+        </div>
+
+        <div class="scroll-row">
+          <button class="chip ${state.spots.regionFilter === 'all' ? 'active' : ''}" data-action="spot-region" data-val="all">전체 (${all.length})</button>
+          <button class="chip ${state.spots.regionFilter === '경상권' ? 'active-emerald' : ''}" data-action="spot-region" data-val="경상권">경상권 (${gyeongsangCnt})</button>
+          <button class="chip ${state.spots.regionFilter === '전국 성지' ? 'active-orange' : ''}" data-action="spot-region" data-val="전국 성지">전국 성지 (${nationalCnt})</button>
+          <button class="chip ${state.spots.extraFilter === 'legal' ? 'active-emerald' : ''}" data-action="spot-extra" data-val="legal">✓ 예약·합법</button>
+          <button class="chip ${state.spots.extraFilter === 'deck' ? 'active' : ''}" data-action="spot-extra" data-val="deck">데크 박지</button>
+          <button class="chip ${state.spots.extraFilter === 'fav' ? 'active-orange' : ''}" data-action="spot-extra" data-val="fav">★ 찜한 곳</button>
+          <button class="chip ${state.spots.extraFilter === 'visited' ? 'active-emerald' : ''}" data-action="spot-extra" data-val="visited">✓ 다녀온 곳</button>
+        </div>
+
+        ${list.length === 0 ? `<div class="empty-box">조건에 맞는 박지가 없습니다.</div>` : `
+          <div class="card-grid cols-2">
+            ${list.map(s => {
+              const isFav = !!state.spots.favorites[s.id];
+              const isVis = !!state.spots.visited[s.id];
+              return `
+                <article class="card spot-card" data-action="open-spot" data-id="${esc(s.id)}">
+                  <div class="spot-dist">
+                    <div class="spot-dist-num">${fmtMins(s.driveMin).replace('시간 ', 'h')}</div>
+                    <div class="spot-dist-unit">차 ${s.driveKm}km</div>
+                  </div>
+                  <div class="spot-body">
+                    <div style="display:flex;align-items:flex-start;justify-content:space-between;gap:6px;">
+                      <h3 class="card-title">${esc(s.name)}</h3>
+                      <span style="font-size:14px;flex-shrink:0;">${isVis ? '✅' : ''}${isFav ? '★' : ''}</span>
+                    </div>
+                    <div style="font-size:12px;color:var(--text-dim);margin-top:2px;">${esc(s.area)}</div>
+                    <div class="meta-row">
+                      <span class="tag ${legBadge(s.legality)}">${esc(s.legality)}</span>
+                      <span class="tag">인기 ${'★'.repeat(s.pop)}</span>
+                      <span class="tag">${esc(s.ground)}</span>
+                    </div>
+                    <div style="font-size:12px;color:#CBD5E1;">${esc(s.hikeText)} · ${esc(s.cap)} · ${esc(s.season)}</div>
+                  </div>
+                </article>
+              `;
+            }).join('')}
+          </div>
+        `}
+      `}
+    `;
+  }
+
+  /* ==================== TAB 4: GEAR NEWS & HOT ISSUES ==================== */
+  function renderNews() {
+    const weeks = state.news.weeks || [];
+    const curWeek = weeks.find(w => w.id === state.news.selectedWeek);
+    let list = (state.news.items || []).slice();
+
+    if (state.news.selectedWeek !== 'all') {
+      list = list.filter(n => n.weekId === state.news.selectedWeek);
+    }
+    if (state.news.originFilter !== 'all') {
+      list = list.filter(n => n.origin === state.news.originFilter);
+    }
+    if (state.news.catFilter === 'bookmark') {
+      list = list.filter(n => state.news.bookmarks[n.id]);
+    } else if (state.news.catFilter !== 'all') {
+      list = list.filter(n => n.cat === state.news.catFilter);
+    }
+    const q = (state.news.query || '').trim().toLowerCase();
+    if (q) {
+      list = list.filter(n => (n.title + ' ' + n.brand + ' ' + n.summary + ' ' + n.whyHot).toLowerCase().includes(q));
+    }
+
+    return `
+      <section class="hero hero-slate">
+        <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:10px;flex-wrap:wrap;margin-bottom:8px;">
+          <div>
+            <h1 class="hero-title">최신 백패킹·등산 장비 & 핫이슈</h1>
+            <div style="font-size:12px;color:#94A3B8;">매주 월요일 국내외 UL 씬(Reddit·Field Mag·디시·유튜브) 번역·요약</div>
+          </div>
+          <select data-action-change="news-week" style="width:auto;background:rgba(15,17,21,0.7);border-color:#475569;">
+            ${weeks.map(w => `<option value="${esc(w.id)}" ${state.news.selectedWeek === w.id ? 'selected' : ''}>${esc(w.label)}</option>`).join('')}
+            <option value="all" ${state.news.selectedWeek === 'all' ? 'selected' : ''}>전체 주차 아카이브</option>
+          </select>
+        </div>
+        ${curWeek ? `<p class="hero-desc" style="margin-bottom:0;">${esc(curWeek.summary)}</p>` : ''}
+      </section>
+
+      <div class="search-bar">
+        <input type="search" placeholder="브랜드·장비·키워드 검색 (예: Durston, 헬리녹스, 알파)" value="${esc(state.news.query)}" data-action-input="news-search" />
+      </div>
+
+      <div class="scroll-row">
+        <button class="chip ${state.news.originFilter === 'all' ? 'active' : ''}" data-action="news-origin" data-val="all">국내+해외</button>
+        <button class="chip ${state.news.originFilter === '해외' ? 'active-blue' : ''}" data-action="news-origin" data-val="해외">🌍 해외</button>
+        <button class="chip ${state.news.originFilter === '국내' ? 'active-emerald' : ''}" data-action="news-origin" data-val="국내">🇰🇷 국내</button>
+        ${['all', '신제품', '경량 트렌드', '동계', '이슈·리콜', 'bookmark'].map(c => {
+          const label = c === 'all' ? '전체 주제' : (c === 'bookmark' ? '🔖 북마크' : c);
+          return `<button class="chip ${state.news.catFilter === c ? 'active-orange' : ''}" data-action="news-cat" data-val="${c}">${label}</button>`;
+        }).join('')}
+      </div>
+
+      ${list.length === 0 ? `<div class="empty-box">조건에 맞는 장비 소식이 없습니다.</div>` : `
+        <div class="card-grid cols-2">
+          ${list.map(n => {
+            const isBm = !!state.news.bookmarks[n.id];
+            return `
+              <article class="card" style="cursor:pointer;" data-action="open-news" data-id="${esc(n.id)}">
+                <div class="meta-row" style="margin-top:0;">
+                  <span class="tag ${n.origin === '해외' ? 'tag-blue' : 'tag-emerald'}">${esc(n.origin)}</span>
+                  <span class="tag tag-orange">${esc(n.cat)}</span>
+                  <span class="tag">${esc(n.brand)}</span>
+                  <span style="margin-left:auto;">${isBm ? '🔖' : ''} ${esc(n.date)}</span>
+                </div>
+                <h3 class="card-title" style="margin-bottom:6px;">${esc(n.title)}</h3>
+                <p style="font-size:12.5px;color:#CBD5E1;margin:0 0 10px;line-height:1.55;">${esc(n.summary)}</p>
+                <div class="why-box green" style="margin:0 0 10px;font-size:12px;">
+                  <strong>내 기준 체크:</strong> ${esc(n.specCheck)}
+                </div>
+                <div style="display:flex;justify-content:space-between;align-items:center;font-size:12px;">
+                  <span style="color:var(--text-dim);">출처: ${esc(n.sourceName)}</span>
+                  <span style="color:var(--accent);font-weight:700;">자세히 보기 →</span>
+                </div>
+              </article>
+            `;
+          }).join('')}
+        </div>
+      `}
+    `;
+  }
+
+  /* ==================== Modals ==================== */
+  function openModal(title, html) {
+    document.getElementById('modalTitle').textContent = title;
+    document.getElementById('modalBody').innerHTML = html;
+    document.getElementById('modalBackdrop').classList.add('open');
+  }
+  function closeModal() {
+    document.getElementById('modalBackdrop').classList.remove('open');
+  }
+
+  /* Smart Gear Recommendation for Spot */
+  function buildSpotGearMatch(spot) {
+    const recs = [];
+    if (spot.ground.includes('데크')) {
+      recs.push('⛺ <strong>텐트·팩:</strong> 더스턴기어 엑스돔 1+ 솔리드 또는 빅아그네스 카퍼스퍼 UL2 롱 + <strong>오징어·티타늄 스크류 데크팩</strong>');
+    } else if (spot.windRisk) {
+      recs.push('⛺ <strong>텐트:</strong> 능선·해풍 대비 <strong>더스턴기어 엑스돔 1+ 솔리드</strong> (가이라인 보강)');
+    } else {
+      recs.push('⛺ <strong>텐트:</strong> 엑스돔 1+ 솔리드 또는 카퍼스퍼 UL2 롱');
+    }
+    if (spot.hikeMin >= 50) {
+      recs.push('🎒 <strong>배낭·스틱:</strong> 더스턴기어 카콰 55 + 컴퍼델 카본 FXP4 스틱 (경량 패킹 권장)');
+    } else {
+      recs.push('🎒 <strong>배낭·가구:</strong> 카콰 55(또는 야마토미치 미니2) + 헬리녹스 체어원 + 소토 필드 호퍼');
+    }
+    recs.push('🛌 <strong>침구:</strong> 동계 랩 뉴트리노 600 XL + 니모 텐서 올시즌 LW (+ 지라이트 솔) / 하계 몽벨 #5 롱');
+    return recs;
+  }
+
+  function openSpotDetail(id) {
+    const s = state.spots.items.find(x => x.id === id);
+    if (!s) return;
+    const isFav = !!state.spots.favorites[s.id];
+    const vis = state.spots.visited[s.id] || null;
+    const qEnc = encodeURIComponent(s.name + ' 백패킹');
+    const naverMapUrl = `https://map.naver.com/p/search/${encodeURIComponent(s.trailhead || s.name)}`;
+    const kakaoMapUrl = `https://map.kakao.com/link/search/${encodeURIComponent(s.trailhead || s.name)}`;
+    const windyUrl = `https://www.windy.com/${s.lat}/${s.lng}?${s.lat},${s.lng},12`;
+    const forestCtrlUrl = 'https://www.forest.go.kr/kfsweb/kfs/subIdx/Index.do?mn=NKFS_02_02_01_05';
+    const recs = buildSpotGearMatch(s);
+
+    openModal(s.name, `
+      <div class="meta-row" style="margin-top:0;">
+        <span class="tag ${s.legality === '예약·합법' ? 'tag-emerald' : (s.legality === '단속 주의' ? 'tag-red' : 'tag-amber')}">${esc(s.legality)}</span>
+        <span class="tag">인기 ${'★'.repeat(s.pop)}</span>
+        <span class="tag">${esc(s.area)}</span>
+      </div>
+
+      <div class="kv-grid">
+        <div class="kv-box"><div class="kv-label">${esc(state.settings.originLabel)} 출발</div><div class="kv-val">차 약 ${fmtMins(s.driveMin)} (${s.driveKm}km)</div></div>
+        <div class="kv-box"><div class="kv-label">도보 이동 (편도)</div><div class="kv-val">${esc(s.hikeText)}</div></div>
+        <div class="kv-box"><div class="kv-label">바닥 상태</div><div class="kv-val">${esc(s.ground)}</div></div>
+        <div class="kv-box"><div class="kv-label">수용 규모</div><div class="kv-val">${esc(s.cap)}</div></div>
+        <div class="kv-box"><div class="kv-label">최단 들머리</div><div class="kv-val">${esc(s.trailhead)}</div></div>
+        <div class="kv-box"><div class="kv-label">시설 · 추천 시기</div><div class="kv-val">${esc(s.facility)} / ${esc(s.season)}</div></div>
+      </div>
+
+      <div style="display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px;">
+        <a href="${naverMapUrl}" target="_blank" rel="noopener" class="btn btn-sm btn-primary">네이버 지도 길찾기</a>
+        <a href="${kakaoMapUrl}" target="_blank" rel="noopener" class="btn btn-sm btn-ghost">카카오맵</a>
+        ${s.reserveUrl ? `<a href="${esc(s.reserveUrl)}" target="_blank" rel="noopener" class="btn btn-sm btn-emerald">예약 페이지 ↗</a>` : ''}
+        <a href="${windyUrl}" target="_blank" rel="noopener" class="btn btn-sm btn-ghost">🌬️ Windy 풍속</a>
+        <a href="${forestCtrlUrl}" target="_blank" rel="noopener" class="btn btn-sm btn-ghost">🌲 입산통제</a>
+      </div>
+
+      <p style="font-size:13.5px;color:#E2E8F0;line-height:1.6;margin:0 0 10px;">${esc(s.desc)}</p>
+
+      <div class="why-box" style="border-left-color:var(--red);">
+        <strong>주의할 점:</strong> ${esc(s.caution)}
+      </div>
+
+      <div class="why-box green">
+        <div style="font-weight:800;margin-bottom:4px;">🎒 보유 장비 자동 매칭 추천</div>
+        ${recs.map(r => `<div style="margin-bottom:3px;">${r}</div>`).join('')}
+      </div>
+
+      <div style="margin:12px 0;">
+        <div style="font-size:12px;font-weight:700;color:var(--text-dim);margin-bottom:6px;">후기 · 현장 영상 바로 보기</div>
+        <div style="display:flex;flex-wrap:wrap;gap:6px;">
+          <a href="https://www.youtube.com/results?search_query=${qEnc}" target="_blank" rel="noopener" class="btn btn-xs btn-ghost">유튜브 ↗</a>
+          <a href="https://search.naver.com/search.naver?where=blog&query=${qEnc}" target="_blank" rel="noopener" class="btn btn-xs btn-ghost">네이버 블로그 ↗</a>
+          <a href="https://www.instagram.com/explore/tags/${encodeURIComponent(s.name.split(' ')[0])}/" target="_blank" rel="noopener" class="btn btn-xs btn-ghost">인스타그램 ↗</a>
+          <a href="https://search.dcinside.com/combine/q/${encodeURIComponent(s.name)}" target="_blank" rel="noopener" class="btn btn-xs btn-ghost">디시인사이드 ↗</a>
+        </div>
+      </div>
+
+      <div style="border-top:1px solid var(--border);padding-top:12px;margin-top:12px;">
+        <div style="display:flex;gap:8px;margin-bottom:10px;">
+          <button class="btn btn-sm ${isFav ? 'btn-primary' : 'btn-ghost'}" data-action="spot-toggle-fav" data-id="${esc(s.id)}">${isFav ? '★ 찜 해제' : '☆ 찜하기'}</button>
+          <button class="btn btn-sm ${vis ? 'btn-emerald' : 'btn-ghost'}" data-action="spot-toggle-vis" data-id="${esc(s.id)}">${vis ? '✅ 다녀왔어요 (' + esc(vis.date) + ')' : '○ 다녀왔어요 표시'}</button>
+        </div>
+        <div class="form-field">
+          <label>내 박지 메모 (주차 팁, 식수, 결로, 추천 자리 등)</label>
+          <textarea id="spotMemoInput" rows="3" placeholder="예: 3번 데크가 바람 덜 탐. 들머리 편의점 22시 마감">${esc(vis ? vis.memo : '')}</textarea>
+        </div>
+        <button class="btn btn-primary btn-sm" data-action="spot-save-memo" data-id="${esc(s.id)}">메모 저장</button>
+      </div>
+    `);
+  }
+
+  function openNewsDetail(id) {
+    const n = state.news.items.find(x => x.id === id);
+    if (!n) return;
+    state.news.read[n.id] = true;
+    saveState();
+    const isBm = !!state.news.bookmarks[n.id];
+    openModal(n.title, `
+      <div class="meta-row" style="margin-top:0;">
+        <span class="tag ${n.origin === '해외' ? 'tag-blue' : 'tag-emerald'}">${esc(n.origin)}</span>
+        <span class="tag tag-orange">${esc(n.cat)}</span>
+        <span class="tag">${esc(n.brand)}</span>
+        <span>${esc(n.date)}</span>
+      </div>
+      <p style="font-size:13.5px;color:#E2E8F0;line-height:1.65;margin:10px 0;">${esc(n.summary)}</p>
+      <div class="kv-box" style="margin-bottom:10px;">
+        <div class="kv-label">핵심 제원</div>
+        <div class="kv-val">${esc(n.specs || '-')}</div>
+      </div>
+      <div class="why-box">
+        <strong>왜 화제인가요?</strong><br/>${esc(n.whyHot)}
+      </div>
+      <div class="why-box green">
+        <strong>내 스펙 · 보유 장비 기준 체크 (188cm / 90kg)</strong><br/>${esc(n.specCheck)}
+      </div>
+      <div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:14px;">
+        <a href="${esc(n.sourceUrl)}" target="_blank" rel="noopener" class="btn btn-sm btn-primary">원문 보기 ↗</a>
+        ${n.officialUrl ? `<a href="${esc(n.officialUrl)}" target="_blank" rel="noopener" class="btn btn-sm btn-ghost">공식 페이지 ↗</a>` : ''}
+        <button class="btn btn-sm ${isBm ? 'btn-emerald' : 'btn-ghost'}" data-action="news-toggle-bm" data-id="${esc(n.id)}">${isBm ? '🔖 북마크됨' : '🔖 북마크'}</button>
+      </div>
+      <div style="margin-top:14px;padding-top:14px;border-top:1px solid var(--border);">
+        <div style="font-size:12.5px;font-weight:700;margin-bottom:8px;">🔥 2번 탭 [핫딜 레이더] 찾는 장비로 바로 추가</div>
+        <div class="form-grid">
+          <div class="form-field"><label>장비명</label><input id="nwName" value="${esc(n.wishName || n.title)}" /></div>
+          <div class="form-field"><label>목표가 (${esc(n.wishCurrency || 'KRW')})</label><input id="nwPrice" type="number" value="${esc(n.wishPrice || 0)}" /></div>
+        </div>
+        <button class="btn btn-emerald btn-sm" data-action="news-to-want" data-cat="${esc(n.wishCat || '기타')}" data-cur="${esc(n.wishCurrency || 'KRW')}">+ 핫딜 레이더에 추가</button>
+      </div>
+    `);
+  }
+
+  function openManualDealModal() {
+    openModal('🔍 수동 딜 분석기 (등산아고라·고윈클럽·직구)', `
+      <p style="font-size:12.5px;color:var(--text-dim);margin-top:0;">네이버 카페나 외부 링크에서 본 핫딜 정보를 넣으면 내 보유 장비(40여 종)·사이즈(110/34/290/Long)와 자동 대조해 점수를 계산하고 레이더에 등록합니다.</p>
+      <div class="form-grid">
+        <div class="form-field full"><label>상품명 (브랜드·모델·사이즈 포함)</label><input id="mdTitle" placeholder="예: 몽벨 플라즈마 1000 다운 자켓 L" /></div>
+        <div class="form-field"><label>카테고리</label>
+          <select id="mdCat">
+            <option>의류</option><option>텐트·타프</option><option>배낭·수납</option><option>침낭·매트</option>
+            <option>신발</option><option>동계용품</option><option>랜턴</option><option>취사·식수</option><option>가구·스틱</option>
+          </select>
+        </div>
+        <div class="form-field"><label>통화 (해외는 현지가)</label>
+          <select id="mdCur"><option value="KRW">KRW (원)</option><option value="USD">USD ($)</option><option value="JPY">JPY (¥)</option><option value="EUR">EUR (€)</option></select>
+        </div>
+        <div class="form-field"><label>핫딜 가격</label><input id="mdPrice" type="number" placeholder="예: 185000" /></div>
+        <div class="form-field"><label>시중가 / 정가 (선택)</label><input id="mdOrig" type="number" placeholder="예: 260000" /></div>
+        <div class="form-field"><label>출처 / 판매처</label><input id="mdShop" placeholder="예: 등산아고라 / 네이버" /></div>
+        <div class="form-field"><label>원글 URL (선택)</label><input id="mdUrl" placeholder="https://..." /></div>
+      </div>
+      <div id="mdPreview" style="margin:10px 0;"></div>
+      <div style="display:flex;gap:8px;">
+        <button class="btn btn-ghost" data-action="analyze-manual-deal">점수 분석하기</button>
+        <button class="btn btn-primary" data-action="save-manual-deal">분석 후 레이더에 등록</button>
+      </div>
+    `);
+  }
+
+  function evaluateManualDeal(data) {
+    const titleLow = data.title.toLowerCase();
+    let score = 55;
+    const reasons = [], cons = [];
+
+    // Brand preference
+    const favBrands = ['몽벨', 'montbell', '아크테릭스', 'arcteryx', '파타고니아', 'patagonia', '니모', 'nemo', '더스턴', '더스틴', 'durston', '랩', 'rab', '나이트코어', 'nitecore', '소토', 'soto', '호카', 'hoka', '브린제', '제로그램'];
+    if (favBrands.some(b => titleLow.includes(b))) { score += 12; reasons.push('선호 브랜드 매칭 (+12)'); }
+
+    // Discount rate
+    let verdict = 'new';
+    if (data.origPrice > data.price) {
+      const pct = Math.round(((data.origPrice - data.price) / data.origPrice) * 100);
+      if (pct >= 30) { score += 18; verdict = 'low'; reasons.push(`정가 대비 ${pct}% 대폭 할인 (+18)`); }
+      else if (pct >= 15) { score += 10; verdict = 'near'; reasons.push(`정가 대비 ${pct}% 할인 (+10)`); }
+      else { verdict = 'avg'; }
+    } else {
+      cons.push('시중 참고가 미입력 — 네이버쇼핑 최저가 확인 권장');
+    }
+
+    // Owned duplicate check
+    const dup = state.deals.ownedGear.find(g => {
+      const gToks = g.name.toLowerCase().split(/[\s/()+]+/).filter(t => t.length >= 2);
+      const hits = gToks.filter(t => titleLow.includes(t));
+      return hits.length >= 2;
+    });
+    if (dup) {
+      score -= 28;
+      cons.push(`보유 장비 중복 의심: ${dup.name} (-28)`);
+    }
+
+    // Wants check
+    const wHit = matchWantsTarget({ title: data.title, price: data.price, currency: data.currency });
+    if (wHit.matched) {
+      score += 22;
+      reasons.push(`찾는 장비("${wHit.want.name}") 일치 (+22)`);
+      if (wHit.reached) { score += 8; reasons.push('목표가 이하 도달 (+8)'); }
+    }
+
+    // Size check for apparel/shoes
+    if (data.cat === '의류' || data.cat === '신발') {
+      const hasSize = /(110|us\s?l|\bl\b|34|35|290|us\s?11|xl)/i.test(data.title);
+      if (hasSize) reasons.push('스펙(110/US L·34·290mm) 호환 사이즈 표기');
+      else cons.push('사이즈 재고 확인 필요 (상의 110/US L · 하의 34 · 신발 290mm)');
+    }
+
+    score = Math.max(10, Math.min(99, score));
+    return { score, verdict, reasons: reasons.slice(0, 3), cons: cons.slice(0, 3) };
+  }
+
+  function openOwnedGearModal() {
+    const grouped = {};
+    state.deals.ownedGear.forEach((g, idx) => {
+      if (!grouped[g.cat]) grouped[g.cat] = [];
+      grouped[g.cat].push({ ...g, idx });
+    });
+    openModal(`보유 장비 마스터 DB (${state.deals.ownedGear.length}종)`, `
+      <div class="form-grid" style="margin-bottom:12px;">
+        <div class="form-field"><label>카테고리</label>
+          <select id="ogCat"><option>텐트·타프</option><option>배낭·수납</option><option>침낭·매트</option><option>의류</option><option>신발</option><option>스틱·랜턴</option><option>취사·가구</option><option>동계용품</option></select>
+        </div>
+        <div class="form-field"><label>장비명</label><input id="ogName" placeholder="새 장비 모델명 입력" /></div>
+      </div>
+      <button class="btn btn-primary btn-sm" style="margin-bottom:14px;" data-action="add-owned-gear">+ 보유 장비 추가</button>
+      ${Object.entries(grouped).map(([cat, arr]) => `
+        <div style="margin-bottom:12px;">
+          <div style="font-size:12px;font-weight:800;color:var(--emerald);margin-bottom:6px;">${esc(cat)} (${arr.length})</div>
+          <div style="display:grid;gap:5px;">
+            ${arr.map(g => `
+              <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;background:var(--surface-2);padding:7px 10px;border-radius:8px;font-size:12.5px;">
+                <span>${esc(g.name)}</span>
+                <button class="btn btn-xs btn-danger" data-action="del-owned-gear" data-idx="${g.idx}">삭제</button>
+              </div>
+            `).join('')}
+          </div>
+        </div>
+      `).join('')}
+    `);
+  }
+
+  function openAddWantModal() {
+    openModal('+ 찾는 장비(Wants) 등록', `
+      <div class="form-grid">
+        <div class="form-field full"><label>장비명</label><input id="awName" placeholder="예: 나이트코어 NU25 UL" /></div>
+        <div class="form-field"><label>카테고리</label>
+          <select id="awCat"><option>동계용품</option><option>의류</option><option>신발</option><option>랜턴</option><option>취사·식수</option><option>텐트·타프</option><option>배낭·수납</option><option>침낭·매트</option></select>
+        </div>
+        <div class="form-field"><label>통화</label>
+          <select id="awCur"><option value="KRW">KRW (원)</option><option value="USD">USD ($)</option><option value="JPY">JPY (¥)</option></select>
+        </div>
+        <div class="form-field"><label>목표가</label><input id="awPrice" type="number" placeholder="예: 50000" /></div>
+        <div class="form-field"><label>메모</label><input id="awNote" placeholder="사이즈·옵션 등" /></div>
+      </div>
+      <button class="btn btn-primary" data-action="submit-add-want">찾는 장비 저장</button>
+    `);
+  }
+
+  function openYtProfileModal() {
+    const w = normalizeWeights(state.yt.profile.weights);
+    openModal('🎛️ 유튜브 취향 프로필 편집', `
+      <div style="margin-bottom:14px;">
+        <div style="font-size:12.5px;font-weight:700;margin-bottom:8px;">분야별 가중치 조절 (저장 시 합계 100% 자동 정규화)</div>
+        ${Object.entries(YT_CATS).map(([k, v]) => `
+          <div style="display:grid;grid-template-columns:86px 1fr 44px;gap:8px;align-items:center;margin-bottom:8px;">
+            <span style="font-size:12.5px;">${v.name}</span>
+            <input type="range" min="6" max="35" value="${Math.round(w[k] * 100)}" data-yt-weight="${k}" oninput="this.nextElementSibling.textContent=this.value+'%'" />
+            <span style="font-size:12px;text-align:right;font-weight:700;">${Math.round(w[k] * 100)}%</span>
+          </div>
+        `).join('')}
+      </div>
+      <div class="form-field"><label>선호 채널 (쉼표로 구분)</label><input id="ypLiked" value="${esc(state.yt.profile.likedChannels.join(', '))}" /></div>
+      <div class="form-field"><label>차단 채널 (쉼표로 구분)</label><input id="ypAvoid" value="${esc(state.yt.profile.avoidChannels.join(', '))}" /></div>
+      <div class="form-field"><label>제외 주제 (쉼표로 구분)</label><input id="ypExclude" value="${esc(state.yt.profile.excludeTopics.join(', '))}" /></div>
+      <div class="form-field"><label>취향 메모</label><textarea id="ypNotes" rows="2">${esc(state.yt.profile.notes)}</textarea></div>
+      <button class="btn btn-primary" data-action="save-yt-profile">프로필 저장</button>
+    `);
+  }
+
+  /* ==================== Tab-Aware Update Prompt & JSON Merge ==================== */
+  function buildUpdatePrompt(tabId) {
+    const td = todayISO();
+    if (tabId === 'youtube') {
+      const w = normalizeWeights(state.yt.profile.weights);
+      const wStr = Object.entries(YT_CATS).map(([k, v]) => `${v.name}(${k}) ${Math.round(w[k]*100)}%`).join(', ');
+      const recentVids = state.yt.briefings.slice(0, 14).flatMap(b => b.items.map(i => i.vid)).slice(0, 60);
+      return `[데일리 유튜브 브리핑 업데이트 요청]
+날짜: ${td} (한국시간)
+분야 비중: ${wStr} (총 10편, 분야별 최소 1편, 오디오 위주)
+선호 채널: ${state.yt.profile.likedChannels.join(', ')}
+차단 채널: ${state.yt.profile.avoidChannels.join(', ') || '없음'}
+제외 주제: ${state.yt.profile.excludeTopics.join(', ')}
+최근 추천 제외 vid: ${recentVids.join(', ')}
+실제 검색 검증된 유튜브 영상으로 아래 JSON 형식만 응답해줘:
+{"date":"${td}","label":"${td.slice(5).replace(/^0/,'').replace('-0','/').replace('-','/')}","intro":"오늘 요약 한 줄","items":[{"vid":"유튜브ID","title":"제목","channel":"채널명","cat":"outdoor|tech|science|human|sports|talk|news","dur":"12:30","durMin":13,"pub":"M/D","screenRec":false,"why":"선정 이유"}]}`;
+    }
+    if (tabId === 'deals') {
+      const wantsStr = state.deals.wants.map(w => `${w.name}(목표 ${w.targetPrice}${w.currency})`).join(', ') || '없음';
+      return `[백패킹/등산 핫딜 레이더 업데이트 요청]
+대상 소스: 펨코 핫딜, 어미새, 디시 UL백패킹·유루캠갤, 뽐뿌, 해외(REI·Backcountry·몽벨재팬)
+내 스펙: 188cm/90kg, 상의 110(US L), 하의 34~35, 신발 290mm(US 11), 침낭·매트 Long/LW
+찾는 장비: ${wantsStr}
+해외 직구는 관부가세 제외 현지가(USD/JPY)로 표기. 아래 JSON 형식만 응답해줘:
+{"lastRunAt":"${td} 06:00","items":[{"id":"고유id","title":"상품명","productKey":"brand-model","cat":"의류|텐트·타프|동계용품|랜턴|취사·식수|신발|침낭·매트","price":49000,"origPrice":65000,"prevLow":48000,"currency":"KRW|USD|JPY","isOverseas":false,"shop":"판매처","source":"출처","url":"https://...","postedAt":"M/D HH:MM","verdict":"low|near|avg|high|new","score":82,"status":"live","reasons":["이유1"],"cons":["단점1"],"hist":[65000,55000,49000]}]}`;
+    }
+    if (tabId === 'spots') {
+      const existNames = state.spots.items.map(s => s.name).slice(0, 50).join(', ');
+      return `[주간 국내 백패킹 박지 신규 추가 요청]
+출발 기준: ${state.settings.originLabel} 기준 실제 차량 소요시간(분)·거리(km)
+이미 등록된 박지(중복 제외): ${existNames}
+새롭게 추가할 경상권 또는 전국 인기 박지 5~10곳을 아래 JSON 형식만 응답해줘:
+{"items":[{"id":"s-영문고유id","name":"박지명","region":"경상권|전국 성지","area":"시/군/구","driveMin":60,"driveKm":55,"hikeMin":40,"hikeText":"편도 40분","ground":"데크|흙·풀","cap":"5~10동","legality":"예약·합법|관행적|단속 주의","pop":4,"windRisk":true,"trailhead":"최단 들머리","facility":"시설 여부","season":"추천 시기","addedAt":"${td}","lat":35.5,"lng":129.0,"reserveUrl":"","desc":"설명","caution":"주의사항"}]}`;
+    }
+    return `[주간 백패킹·등산 장비 & 핫이슈 업데이트 요청]
+소스: Reddit(r/Ultralight, r/backpacking), Field Mag, GearJunkie, SectionHiker, 디시 UL백패킹갤, 국내외 신제품
+내 스펙(188cm/90kg, 엑스돔1+·카콰55·뉴트리노600 XL·텐서 올시즌 보유) 기준 코멘트 포함.
+한글 번역·요약 + 원문 링크를 아래 JSON 형식만 응답해줘:
+{"week":{"id":"2026-W51","label":"2026년 12월 3주차","updatedAt":"${td}","summary":"이번 주 한 줄 요약"},"items":[{"id":"n-고유id","weekId":"2026-W51","origin":"해외|국내","cat":"신제품|경량 트렌드|동계|이슈·리콜","brand":"브랜드","title":"제목","date":"${td}","summary":"요약","whyHot":"화제 이유","specCheck":"내 기준 체크","specs":"핵심 제원","sourceName":"출처","sourceUrl":"https://...","officialUrl":"https://...","wishName":"장비명","wishCat":"의류","wishPrice":100,"wishCurrency":"USD"}]}`;
+  }
+
+  function openUpdateModal() {
+    const tabMeta = TABS.find(t => t.id === state.activeTab) || TABS[0];
+    const promptText = buildUpdatePrompt(state.activeTab);
+    openModal(`✨ ${tabMeta.label} 데이터 업데이트`, `
+      <div style="margin-bottom:14px;">
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px;">
+          <strong style="font-size:13px;">1. 제미나이 채팅에 보낼 프롬프트</strong>
+          <button class="btn btn-xs btn-primary" data-action="copy-update-prompt">프롬프트 복사</button>
+        </div>
+        <textarea id="updatePromptBox" rows="6" readonly style="font-size:12px;color:#CBD5E1;">${esc(promptText)}</textarea>
+      </div>
+      <div class="form-field">
+        <label>2. 제미나이 JSON 응답 붙여넣기 (기존 기록·별점·메모는 100% 보존되며 안전하게 병합됩니다)</label>
+        <textarea id="updateJsonInput" rows="7" placeholder='{"date":"...", "items":[...]} 형식의 JSON을 붙여넣으세요'></textarea>
+      </div>
+      <div style="display:flex;gap:8px;justify-content:flex-end;">
+        <button class="btn btn-ghost" data-action="close-modal">취소</button>
+        <button class="btn btn-emerald" data-action="apply-update-json">데이터 병합 반영</button>
+      </div>
+    `);
+  }
+
+  function mergeIncomingData(tabId, data) {
+    if (!data || typeof data !== 'object') throw new Error('올바른 JSON 객체가 아닙니다.');
+    if (tabId === 'youtube') {
+      if (!data.date || !Array.isArray(data.items)) throw new Error('date와 items 배열이 필요합니다.');
+      const idx = state.yt.briefings.findIndex(b => b.date === data.date);
+      if (idx >= 0) state.yt.briefings[idx] = data;
+      else state.yt.briefings.unshift(data);
+      state.yt.briefings.sort((a, b) => String(b.date).localeCompare(String(a.date)));
+      state.yt.selectedDate = data.date;
+      state.yt.onlyWeekend = false;
+      return `브리핑 ${data.date} (${data.items.length}편) 반영 완료`;
+    }
+    if (tabId === 'deals') {
+      const arr = Array.isArray(data) ? data : (data.items || []);
+      if (!Array.isArray(arr) || !arr.length) throw new Error('items 배열이 비어 있습니다.');
+      if (data.lastRunAt) state.deals.lastRunAt = data.lastRunAt;
+      let added = 0;
+      arr.forEach(item => {
+        const idx = state.deals.items.findIndex(x => x.id === item.id);
+        if (idx >= 0) state.deals.items[idx] = { ...state.deals.items[idx], ...item };
+        else { state.deals.items.unshift(item); added++; }
+      });
+      return `핫딜 ${arr.length}건 병합 (신규 ${added}건)`;
+    }
+    if (tabId === 'spots') {
+      const arr = Array.isArray(data) ? data : (data.items || []);
+      if (!Array.isArray(arr) || !arr.length) throw new Error('items 배열이 비어 있습니다.');
+      let added = 0;
+      arr.forEach(sp => {
+        const idx = state.spots.items.findIndex(x => x.id === sp.id || x.name === sp.name);
+        if (idx >= 0) state.spots.items[idx] = { ...state.spots.items[idx], ...sp };
+        else { state.spots.items.push(sp); added++; }
+      });
+      return `박지 ${arr.length}건 병합 (신규 ${added}곳 추가, 내 기록 보존)`;
+    }
+    if (tabId === 'news') {
+      const arr = Array.isArray(data) ? data : (data.items || []);
+      if (data.week && data.week.id) {
+        const wIdx = state.news.weeks.findIndex(w => w.id === data.week.id);
+        if (wIdx >= 0) state.news.weeks[wIdx] = data.week;
+        else state.news.weeks.unshift(data.week);
+        state.news.selectedWeek = data.week.id;
+      }
+      let added = 0;
+      arr.forEach(n => {
+        const idx = state.news.items.findIndex(x => x.id === n.id);
+        if (idx >= 0) state.news.items[idx] = { ...state.news.items[idx], ...n };
+        else { state.news.items.unshift(n); added++; }
+      });
+      return `장비 소식 ${arr.length}건 병합 (신규 ${added}건)`;
+    }
+    return '반영 완료';
+  }
+
+  /* ==================== Settings, Backup & GitHub Auto-Sync ==================== */
+  function openSettingsModal() {
+    openModal('⚙️ 설정 · 백업 · GitHub 완전 자동화 연동', `
+      <div style="margin-bottom:16px;">
+        <div style="font-size:13px;font-weight:800;margin-bottom:8px;">🤖 GitHub Actions 자동 데이터 연동</div>
+        <label style="display:flex;align-items:center;gap:8px;font-size:13px;margin-bottom:10px;cursor:pointer;">
+          <input type="checkbox" id="stAutoLocal" ${state.settings.autoLoadLocalJson ? 'checked' : ''} style="width:auto;" />
+          같은 GitHub 저장소의 <code>./data.json</code> 자동 불러오기
+        </label>
+        <div class="form-field">
+          <label>외부 JSON URL (별도 저장소·Gist·Supabase 연동 시 입력)</label>
+          <input id="stExtUrl" placeholder="https://raw.githubusercontent.com/.../data.json" value="${esc(state.settings.externalDataUrl)}" />
+        </div>
+        <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;">
+          <button class="btn btn-emerald btn-sm" data-action="sync-now">🔄 지금 자동 데이터 동기화</button>
+          <span style="font-size:11.5px;color:var(--text-dim);">최근 동기화: ${esc(state.settings.lastSyncAt || '기록 없음')}</span>
+        </div>
+      </div>
+
+      <div style="border-top:1px solid var(--border);padding-top:14px;margin-bottom:16px;">
+        <div style="font-size:13px;font-weight:800;margin-bottom:8px;">📍 출발 기준 및 텔레그램 알림 기준 (로컬 저장)</div>
+        <div class="form-grid">
+          <div class="form-field"><label>출발 지역 표시명</label><input id="stOriginLabel" value="${esc(state.settings.originLabel)}" /></div>
+          <div class="form-field"><label>텔레그램 핫딜 알림 최소 점수</label><input id="stTgScore" type="number" value="${esc(state.settings.telegramMinScore)}" /></div>
+        </div>
+        <button class="btn btn-primary btn-sm" data-action="save-settings">설정 저장</button>
+      </div>
+
+      <div style="border-top:1px solid var(--border);padding-top:14px;margin-bottom:14px;">
+        <div style="font-size:13px;font-weight:800;margin-bottom:8px;">💾 전체 데이터 백업 / 기기 간 복원</div>
+        <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:10px;">
+          <button class="btn btn-ghost btn-sm" data-action="export-backup">⬇️ 백업 파일(JSON) 다운로드</button>
+          <button class="btn btn-ghost btn-sm" data-action="copy-backup">📋 백업 JSON 복사</button>
+        </div>
+        <div class="form-field">
+          <label>백업 JSON 붙여넣어 복원</label>
+          <textarea id="restoreJsonInput" rows="3" placeholder="백업해 둔 전체 JSON을 붙여넣으세요"></textarea>
+        </div>
+        <div style="display:flex;gap:8px;justify-content:space-between;flex-wrap:wrap;">
+          <button class="btn btn-emerald btn-sm" data-action="restore-backup">복원 적용</button>
+          <button class="btn btn-danger btn-sm" data-action="reset-all">초기 데이터로 리셋</button>
+        </div>
+      </div>
+    `);
+  }
+
+  async function syncExternalJson(silent) {
+    const url = (state.settings.externalDataUrl || '').trim() || (state.settings.autoLoadLocalJson ? './data.json' : '');
+    if (!url) {
+      if (!silent) showToast('연동할 JSON URL이 설정되어 있지 않습니다.');
+      return;
+    }
+    try {
+      const sep = url.includes('?') ? '&' : '?';
+      const res = await fetch(url + sep + 't=' + Date.now(), { cache: 'no-store' });
+      if (!res.ok) throw new Error('HTTP ' + res.status);
+      const payload = await res.json();
+      let updatedParts = [];
+      if (payload.youtube) {
+        const list = Array.isArray(payload.youtube) ? payload.youtube : [payload.youtube];
+        list.forEach(b => { if (b && b.date && Array.isArray(b.items)) mergeIncomingData('youtube', b); });
+        updatedParts.push('브리핑');
+      }
+      if (payload.deals) { mergeIncomingData('deals', payload.deals); updatedParts.push('핫딜'); }
+      if (payload.spots) { mergeIncomingData('spots', payload.spots); updatedParts.push('박지'); }
+      if (payload.news)  { mergeIncomingData('news', payload.news); updatedParts.push('장비·이슈'); }
+      state.settings.lastSyncAt = new Date().toLocaleString('ko-KR');
+      saveState();
+      render();
+      if (!silent) showToast(updatedParts.length ? `동기화 완료: ${updatedParts.join(', ')}` : '최신 상태입니다.');
+    } catch (e) {
+      if (!silent) showToast('data.json이 아직 없거나 불러올 수 없습니다. (3단계 자동화 설정 후 자동 연결됩니다)');
+    }
+  }
+
+  /* ==================== Master Render ==================== */
+  function render() {
+    renderNav();
+    const root = document.getElementById('appContent');
+    if (state.activeTab === 'youtube') root.innerHTML = renderYoutube();
+    else if (state.activeTab === 'deals') root.innerHTML = renderDeals();
+    else if (state.activeTab === 'spots') root.innerHTML = renderSpots();
+    else if (state.activeTab === 'news') root.innerHTML = renderNews();
+  }
+
+  /* ==================== Event Delegation ==================== */
+  document.addEventListener('click', (e) => {
+    const el = e.target.closest('[data-action]');
+    if (!el) return;
+    const act = el.dataset.action;
+
+    if (act === 'close-modal-bg') {
+      if (e.target.id === 'modalBackdrop') closeModal();
+      return;
+    }
+    if (act === 'close-modal') { closeModal(); return; }
+
+    if (act === 'switch-tab') {
+      state.activeTab = el.dataset.tab;
+      saveState();
+      render();
+      window.scrollTo({ top: 0, behavior: 'instant' });
+      return;
+    }
+
+    /* --- YouTube Actions --- */
+    if (act === 'yt-date') { state.yt.selectedDate = el.dataset.date; state.yt.onlyWeekend = false; saveState(); render(); return; }
+    if (act === 'yt-cat') { state.yt.filterCat = el.dataset.cat; render(); return; }
+    if (act === 'yt-toggle-weekend') { state.yt.onlyWeekend = !state.yt.onlyWeekend; render(); return; }
+    if (act === 'yt-done') {
+      const vid = el.dataset.vid;
+      state.yt.listened[vid] = !state.yt.listened[vid];
+      saveState(); render(); return;
+    }
+    if (act === 'yt-save-wk') {
+      const vid = el.dataset.vid;
+      state.yt.weekendSaved[vid] = !state.yt.weekendSaved[vid];
+      saveState(); render();
+      showToast(state.yt.weekendSaved[vid] ? '주말 보관함에 저장했습니다.' : '주말 보관함에서 제외했습니다.');
+      return;
+    }
+    if (act === 'yt-rate') {
+      const { vid, cat, channel } = el.dataset;
+      const score = Number(el.dataset.score);
+      const prev = state.yt.ratings[vid] || 0;
+      const next = prev === score ? 0 : score;
+      state.yt.ratings[vid] = next;
+
+      const deltaMap = { 0: 0, 1: -0.025, 2: 0.005, 3: 0.03 };
+      const diff = (deltaMap[next] || 0) - (deltaMap[prev] || 0);
+      if (cat && state.yt.profile.weights[cat] != null) {
+        state.yt.profile.weights[cat] = Math.max(0.06, Math.min(0.35, state.yt.profile.weights[cat] + diff));
+        state.yt.profile.weights = normalizeWeights(state.yt.profile.weights);
+      }
+      if (channel && next) {
+        if (!state.yt.channelStats[channel]) state.yt.channelStats[channel] = { high: 0, low: 0 };
+        if (next === 3) {
+          state.yt.channelStats[channel].high += 1;
+          if (state.yt.channelStats[channel].high >= 2 && !state.yt.profile.likedChannels.includes(channel)) {
+            state.yt.profile.likedChannels.unshift(channel);
+            state.yt.profile.likedChannels = state.yt.profile.likedChannels.slice(0, 20);
+            showToast(`"${channel}" 선호 채널에 자동 등록됨`);
+          }
+        }
+        if (next === 1) {
+          state.yt.channelStats[channel].low += 1;
+          if (state.yt.channelStats[channel].low >= 2 && !state.yt.profile.avoidChannels.includes(channel)) {
+            state.yt.profile.avoidChannels.push(channel);
+            showToast(`"${channel}" 차단 채널에 자동 등록됨`);
+          }
+        }
+      }
+      saveState(); render(); return;
+    }
+    if (act === 'open-yt-profile') { openYtProfileModal(); return; }
+    if (act === 'save-yt-profile') {
+      const inputs = document.querySelectorAll('[data-yt-weight]');
+      const nw = {};
+      inputs.forEach(inp => { nw[inp.dataset.ytWeight] = Number(inp.value) / 100; });
+      state.yt.profile.weights = normalizeWeights(nw);
+      state.yt.profile.likedChannels = document.getElementById('ypLiked').value.split(',').map(s => s.trim()).filter(Boolean);
+      state.yt.profile.avoidChannels = document.getElementById('ypAvoid').value.split(',').map(s => s.trim()).filter(Boolean);
+      state.yt.profile.excludeTopics = document.getElementById('ypExclude').value.split(',').map(s => s.trim()).filter(Boolean);
+      state.yt.profile.notes = document.getElementById('ypNotes').value.trim();
+      saveState(); closeModal(); render(); showToast('취향 프로필을 저장했습니다.'); return;
+    }
+
+    /* --- Deals Actions --- */
+    if (act === 'deal-mode') { state.deals.filterMode = el.dataset.mode; render(); return; }
+    if (act === 'deal-cat') { state.deals.filterCat = el.dataset.cat; render(); return; }
+    if (act === 'deal-fb') {
+      const { id, type } = el.dataset;
+      state.deals.feedback[id] = state.deals.feedback[id] === type ? '' : type;
+      saveState(); render(); return;
+    }
+    if (act === 'deal-end') {
+      const d = state.deals.items.find(x => x.id === el.dataset.id);
+      if (d) { d.status = 'ended'; saveState(); render(); showToast('종료됨 탭으로 이동했습니다.'); }
+      return;
+    }
+    if (act === 'deal-bought') {
+      const d = state.deals.items.find(x => x.id === el.dataset.id);
+      if (d) {
+        state.deals.ownedGear.unshift({ cat: d.cat, name: d.title });
+        const hit = matchWantsTarget(d);
+        if (hit.matched && hit.want) {
+          state.deals.wants = state.deals.wants.filter(w => w.id !== hit.want.id);
+        }
+        d.status = 'ended';
+        saveState(); render(); showToast('보유 장비 DB에 추가하고 찾는 장비에서 완료 처리했습니다.');
+      }
+      return;
+    }
+    if (act === 'open-manual-deal') { openManualDealModal(); return; }
+    if (act === 'analyze-manual-deal' || act === 'save-manual-deal') {
+      const title = document.getElementById('mdTitle').value.trim();
+      const cat = document.getElementById('mdCat').value;
+      const currency = document.getElementById('mdCur').value;
+      const price = Number(document.getElementById('mdPrice').value);
+      const origPrice = Number(document.getElementById('mdOrig').value) || 0;
+      const shop = document.getElementById('mdShop').value.trim() || '수동 입력';
+      const url = document.getElementById('mdUrl').value.trim() || '#';
+      if (!title || !price) { showToast('상품명과 가격을 입력해 주세요.'); return; }
+      const ev = evaluateManualDeal({ title, cat, currency, price, origPrice });
+      if (act === 'analyze-manual-deal') {
+        document.getElementById('mdPreview').innerHTML = `
+          <div class="why-box green">
+            <strong>예상 취향 점수: ${ev.score}점</strong> (${fmtPrice(price, currency)})<br/>
+            ${ev.reasons.map(r => '• ' + esc(r)).join('<br/>')}
+            ${ev.cons.length ? '<br/><span style="color:#FCA5A5;">' + ev.cons.map(c => '• ' + esc(c)).join('<br/>') + '</span>' : ''}
+          </div>
+        `;
+        return;
+      }
+      state.deals.items.unshift({
+        id: 'manual-' + Date.now(),
+        title, productKey: title.toLowerCase().replace(/[^a-z0-9가-힣]+/g, '-'),
+        cat, price, origPrice, prevLow: origPrice ? Math.round(origPrice * 0.8) : 0,
+        currency, isOverseas: currency !== 'KRW', shop, source: '수동 딜 분석기',
+        url, postedAt: '방금', verdict: ev.verdict, score: ev.score, status: 'live',
+        reasons: ev.reasons, cons: ev.cons, hist: origPrice ? [origPrice, price] : [price]
+      });
+      saveState(); closeModal(); render(); showToast(`레이더에 등록했습니다 (${ev.score}점).`); return;
+    }
+    if (act === 'open-owned-gear') { openOwnedGearModal(); return; }
+    if (act === 'add-owned-gear') {
+      const cat = document.getElementById('ogCat').value;
+      const name = document.getElementById('ogName').value.trim();
+      if (!name) return;
+      state.deals.ownedGear.unshift({ cat, name });
+      saveState(); openOwnedGearModal(); render(); showToast('보유 장비에 추가했습니다.'); return;
+    }
+    if (act === 'del-owned-gear') {
+      state.deals.ownedGear.splice(Number(el.dataset.idx), 1);
+      saveState(); openOwnedGearModal(); render(); return;
+    }
+    if (act === 'open-add-want') { openAddWantModal(); return; }
+    if (act === 'submit-add-want') {
+      const name = document.getElementById('awName').value.trim();
+      if (!name) { showToast('장비명을 입력해 주세요.'); return; }
+      state.deals.wants.unshift({
+        id: 'w-' + Date.now(), name,
+        cat: document.getElementById('awCat').value,
+        currency: document.getElementById('awCur').value,
+        targetPrice: Number(document.getElementById('awPrice').value) || 0,
+        note: document.getElementById('awNote').value.trim()
+      });
+      saveState(); closeModal(); render(); showToast('찾는 장비에 추가했습니다.'); return;
+    }
+    if (act === 'remove-want') {
+      state.deals.wants = state.deals.wants.filter(w => w.id !== el.dataset.id);
+      saveState(); render(); showToast('찾는 장비에서 삭제했습니다.'); return;
+    }
+    if (act === 'quick-add-want') {
+      const g = GAP_SUGGESTIONS[Number(el.dataset.idx)];
+      if (!g) return;
+      if (state.deals.wants.some(w => w.name === g.name)) { showToast('이미 찾는 장비에 등록되어 있습니다.'); return; }
+      state.deals.wants.unshift({ id: 'w-' + Date.now(), ...g });
+      saveState(); render(); showToast(`"${g.name}" 찾는 장비에 추가됨`); return;
+    }
+
+    /* --- Spots Actions --- */
+    if (act === 'spot-subtab') { state.spots.subtab = el.dataset.sub; render(); return; }
+    if (act === 'spot-region') { state.spots.regionFilter = el.dataset.val; render(); return; }
+    if (act === 'spot-extra') {
+      state.spots.extraFilter = state.spots.extraFilter === el.dataset.val ? 'all' : el.dataset.val;
+      render(); return;
+    }
+    if (act === 'open-spot') { openSpotDetail(el.dataset.id); return; }
+    if (act === 'spot-toggle-fav') {
+      const id = el.dataset.id;
+      if (state.spots.favorites[id]) delete state.spots.favorites[id];
+      else state.spots.favorites[id] = true;
+      saveState(); openSpotDetail(id); render(); return;
+    }
+    if (act === 'spot-toggle-vis') {
+      const id = el.dataset.id;
+      if (state.spots.visited[id]) delete state.spots.visited[id];
+      else state.spots.visited[id] = { date: todayISO(), memo: '' };
+      saveState(); openSpotDetail(id); render(); return;
+    }
+    if (act === 'spot-save-memo') {
+      const id = el.dataset.id;
+      const memo = document.getElementById('spotMemoInput').value.trim();
+      if (!state.spots.visited[id]) state.spots.visited[id] = { date: todayISO(), memo };
+      else state.spots.visited[id].memo = memo;
+      saveState(); render(); showToast('박지 메모를 저장했습니다.'); return;
+    }
+
+    /* --- News Actions --- */
+    if (act === 'news-origin') { state.news.originFilter = el.dataset.val; render(); return; }
+    if (act === 'news-cat') { state.news.catFilter = el.dataset.val; render(); return; }
+    if (act === 'open-news') { openNewsDetail(el.dataset.id); return; }
+    if (act === 'news-toggle-bm') {
+      const id = el.dataset.id;
+      if (state.news.bookmarks[id]) delete state.news.bookmarks[id];
+      else state.news.bookmarks[id] = true;
+      saveState(); openNewsDetail(id); render(); return;
+    }
+    if (act === 'news-to-want') {
+      const name = document.getElementById('nwName').value.trim();
+      const targetPrice = Number(document.getElementById('nwPrice').value) || 0;
+      const cat = el.dataset.cat || '기타';
+      const currency = el.dataset.cur || 'KRW';
+      if (!name) return;
+      if (state.deals.wants.some(w => w.name.toLowerCase() === name.toLowerCase())) {
+        showToast('이미 2번 탭 찾는 장비에 등록되어 있습니다.'); return;
+      }
+      state.deals.wants.unshift({ id: 'w-' + Date.now(), name, cat, targetPrice, currency, note: '4번 탭 이슈에서 추가' });
+      saveState(); closeModal();
+      state.activeTab = 'deals';
+      render();
+      showToast(`"${name}" → 핫딜 레이더에 추가했습니다.`);
+      return;
+    }
+
+    /* --- Update & Settings Actions --- */
+    if (act === 'open-update') { openUpdateModal(); return; }
+    if (act === 'copy-update-prompt') {
+      copyText(document.getElementById('updatePromptBox').value, '업데이트 프롬프트를 복사했습니다.'); return;
+    }
+    if (act === 'apply-update-json') {
+      const raw = document.getElementById('updateJsonInput').value.trim();
+      if (!raw) { showToast('JSON을 붙여넣어 주세요.'); return; }
+      try {
+        const cleaned = raw.replace(/^\x60\x60\x60json\s*/i, '').replace(/^\x60\x60\x60\s*/i, '').replace(/\x60\x60\x60\s*$/i, '').trim();
+        const parsed = JSON.parse(cleaned);
+        const msg = mergeIncomingData(state.activeTab, parsed);
+        saveState(); closeModal(); render(); showToast(msg);
+      } catch (err) {
+        showToast('JSON 오류: ' + err.message);
+      }
+      return;
+    }
+    if (act === 'open-settings') { openSettingsModal(); return; }
+    if (act === 'save-settings') {
+      state.settings.autoLoadLocalJson = document.getElementById('stAutoLocal').checked;
+      state.settings.externalDataUrl = document.getElementById('stExtUrl').value.trim();
+      state.settings.originLabel = document.getElementById('stOriginLabel').value.trim() || '울산 남구';
+      state.settings.telegramMinScore = Number(document.getElementById('stTgScore').value) || 70;
+      saveState(); closeModal(); render(); showToast('설정을 저장했습니다.'); return;
+    }
+    if (act === 'sync-now') {
+      state.settings.autoLoadLocalJson = document.getElementById('stAutoLocal').checked;
+      state.settings.externalDataUrl = document.getElementById('stExtUrl').value.trim();
+      saveState();
+      syncExternalJson(false);
+      return;
+    }
+    if (act === 'export-backup') {
+      const blob = new Blob([JSON.stringify(state, null, 2)], { type: 'application/json' });
+      const a = document.createElement('a');
+      a.href = URL.createObjectURL(blob);
+      a.download = `my-dashboard-backup-${todayISO()}.json`;
+      a.click();
+      URL.revokeObjectURL(a.href);
+      showToast('백업 파일을 다운로드했습니다.');
+      return;
+    }
+    if (act === 'copy-backup') {
+      copyText(JSON.stringify(state), '전체 백업 JSON을 복사했습니다.'); return;
+    }
+    if (act === 'restore-backup') {
+      const raw = document.getElementById('restoreJsonInput').value.trim();
+      if (!raw) { showToast('복원할 JSON을 붙여넣어 주세요.'); return; }
+      try {
+        const parsed = JSON.parse(raw);
+        if (!parsed.yt || !parsed.deals || !parsed.spots) throw new Error('대시보드 백업 형식이 아닙니다.');
+        state = parsed;
+        saveState(); closeModal(); render(); showToast('백업 데이터를 복원했습니다.');
+      } catch (err) {
+        showToast('복원 실패: ' + err.message);
+      }
+      return;
+    }
+    if (act === 'reset-all') {
+      if (!confirm('저장된 별점·메모·설정을 모두 초기 상태로 되돌릴까요?')) return;
+      storage.remove(STORAGE_KEY);
+      state = createDefaultState();
+      saveState(); closeModal(); render(); showToast('초기 상태로 리셋했습니다.');
+      return;
+    }
+  });
+
+  document.addEventListener('change', (e) => {
+    const act = e.target.dataset.actionChange;
+    if (!act) return;
+    if (act === 'deal-sort') { state.deals.sortBy = e.target.value; render(); }
+    if (act === 'spot-sort') { state.spots.sortBy = e.target.value; render(); }
+    if (act === 'news-week') { state.news.selectedWeek = e.target.value; render(); }
+  });
+
+  document.addEventListener('input', (e) => {
+    const act = e.target.dataset.actionInput;
+    if (!act) return;
+    if (act === 'spot-search') {
+      state.spots.query = e.target.value;
+      const pos = e.target.selectionStart;
+      render();
+      const inp = document.getElementById('spotSearchInput');
+      if (inp) { inp.focus(); inp.setSelectionRange(pos, pos); }
+    }
+    if (act === 'news-search') {
+      state.news.query = e.target.value;
+      const pos = e.target.selectionStart;
+      render();
+      const inp = document.querySelector('[data-action-input="news-search"]');
+      if (inp) { inp.focus(); inp.setSelectionRange(pos, pos); }
+    }
+  });
+
+  /* ==================== Init ==================== */
+  render();
+  if (state.settings.autoLoadLocalJson || state.settings.externalDataUrl) {
+    syncExternalJson(true);
+  }
+})();
+</script>
+</body>
+</html>
