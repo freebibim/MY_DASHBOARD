@@ -1,0 +1,71 @@
+name: Auto Update Dashboard
+
+on:
+  schedule:
+    # 매일 새벽 05:30 KST (UTC 20:30) - 데일리 유튜브 브리핑
+    - cron: '30 20 * * *'
+    # 2시간마다 - 백패킹/등산 핫딜 레이더
+    - cron: '0 */2 * * *'
+    # 매주 월요일 새벽 05:40 KST (UTC 일요일 20:40) - 주간 박지·장비 이슈
+    - cron: '40 20 * * 0'
+  workflow_dispatch:
+    inputs:
+      task:
+        description: '실행할 업데이트 작업 선택'
+        required: true
+        default: 'all'
+        type: choice
+        options:
+          - all
+          - youtube
+          - deals
+          - weekly
+          - spots
+          - news
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: 저장소 코드 가져오기
+        uses: actions/checkout@v4
+
+      - name: Python 환경 준비
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: 대시보드 데이터 자동 수집 및 업데이트
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          DASHBOARD_URL: ${{ secrets.DASHBOARD_URL }}
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            TASK="${{ github.event.inputs.task }}"
+          elif [ "${{ github.event.schedule }}" = "30 20 * * *" ]; then
+            TASK="youtube"
+          elif [ "${{ github.event.schedule }}" = "40 20 * * 0" ]; then
+            TASK="weekly"
+          else
+            TASK="deals"
+          fi
+          echo "실행 작업: $TASK"
+          python scripts/update_dashboard.py --task "$TASK"
+
+      - name: 변경된 data.json 자동 저장
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data.json
+          if git diff --staged --quiet; then
+            echo "변경된 데이터가 없습니다."
+          else
+            git commit -m "Auto update data.json"
+            git push
+          fi
