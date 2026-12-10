@@ -119,8 +119,37 @@
     }
   ],
   "deals": {
-    "lastRunAt": "2026-12-10 14:37",
+    "lastRunAt": "2026-12-10 22:35",
     "items": [
+      {
+        "id": "ppomppu-755635",
+        "title": "남성 액티브 더미작스 3LAYER 고기능 방수 쉘 자켓 H11D3JR101",
+        "productKey": "hydrogen-duminex3l",
+        "cat": "의류",
+        "price": 100250,
+        "origPrice": 150000,
+        "prevLow": 100250,
+        "currency": "KRW",
+        "isOverseas": false,
+        "shop": "롯데온",
+        "source": "뽐뿌 국내",
+        "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755635",
+        "postedAt": "12/10 13:18",
+        "verdict": "low",
+        "score": 75,
+        "status": "live",
+        "reasons": [
+          "더미작스 3레이어 고기능성 방수 하드쉘",
+          "동계 산행 및 악천후 대비용으로 우수한 스펙"
+        ],
+        "cons": [
+          "유사 스펙의 아웃도어 자켓 보유 시 중복 가능성"
+        ],
+        "hist": [
+          150000,
+          100250
+        ]
+      },
       {
         "id": "ppomppu-755476",
         "title": "[신세계] K2 남여공용 롱다운 벤치카파",
@@ -464,5 +493,5 @@
       }
     ]
   },
-  "updatedAt": "2026-12-10 20:43 KST"
+  "updatedAt": "2026-12-10 22:35 KST"
 }
