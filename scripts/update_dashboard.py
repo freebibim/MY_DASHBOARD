@@ -10,7 +10,7 @@ import urllib.request
 
 KST = datetime.timezone(datetime.timedelta(hours=9))
 DATA_FILE = "data.json"
-GEMINI_MODEL = os.environ.get("GEMINI_MODEL", "gemini-2.5-flash")
+GEMINI_MODEL = os.environ.get("GEMINI_MODEL", "gemini-3.5-flash-lite")
 
 OWNED_GEAR_SUMMARY = (
     "텐트: 더스턴기어 엑스돔 1+ 솔리드, 빅아그네스 카퍼스퍼 HV UL2 롱, 니모 로시 3P, 백컨트리 280 쉘터 / "
