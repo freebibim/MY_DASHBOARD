@@ -1,6 +1,123 @@
 {
   "youtube": [
     {
+      "date": "2026-12-11",
+      "label": "12/11 (금)",
+      "intro": "출근길에 귀를 사로잡을 백패킹 정보, 과학 미스터리, 역사 교양, 트렌드 토크와 최신 뉴스를 엄선했습니다.",
+      "items": [
+        {
+          "vid": "fQjlLn4nBVw",
+          "title": "재킷 한 벌에 145만원, 아크테릭스는 어떻게 이 가격을 받나?",
+          "channel": "세상의계산서",
+          "cat": "outdoor",
+          "dur": "4:52",
+          "durMin": 5,
+          "pub": "2주 전",
+          "screenRec": false,
+          "why": "아웃도어 브랜드의 가격 전략을 흥미롭게 풀어내어 귀로 듣기 좋습니다."
+        },
+        {
+          "vid": "xqRgtJEIwW8",
+          "title": "15년차 백패킹 중독자의 백패킹 동계장비 BIG3",
+          "channel": "등산괴물 권대장",
+          "cat": "outdoor",
+          "dur": "18:29",
+          "durMin": 18,
+          "pub": "3주 전",
+          "screenRec": true,
+          "why": "베테랑의 동계 장비 노하우를 소개하는 영상으로 (주말에 화면으로 보기 좋아요)"
+        },
+        {
+          "vid": "NIqfc50ZOak",
+          "title": "100년간 풀리지 않던 [리만 가설]이 [양자역학]과 만났을 때",
+          "channel": "새벽서고",
+          "cat": "science",
+          "dur": "21:41",
+          "durMin": 22,
+          "pub": "2주 전",
+          "screenRec": false,
+          "why": "천재들의 수학적 미스터리를 몰입감 있게 해설해 주어 출근길 지식을 채우기 좋습니다."
+        },
+        {
+          "vid": "wqpZFnlWGpE",
+          "title": "혼돈의 시대, 리더는 무엇이 다른가 | 안창호에게 배우는 리더의 조건",
+          "channel": "설민석 Seol Min Seok",
+          "cat": "human",
+          "dur": "51:46",
+          "durMin": 52,
+          "pub": "3주 전",
+          "screenRec": false,
+          "why": "역사 속 인물을 통해 시대를 관통하는 리더십의 메시지를 차분하게 전달합니다."
+        },
+        {
+          "vid": "XDRBr9eFTE4",
+          "title": "[경주문화유산해설사 양성교육] 석굴암과 불국사, 신라불국토를 꿈꾸다 | 공성규 경주문화축제위원회 위원장",
+          "channel": "신라문화원TV",
+          "cat": "human",
+          "dur": "1:11:40",
+          "durMin": 72,
+          "pub": "3주 전",
+          "screenRec": true,
+          "why": "전문 해설사의 깊이 있는 문화유산 강연으로 (주말에 화면으로 보기 좋아요)"
+        },
+        {
+          "vid": "WqTp8iDg8mg",
+          "title": "AI 시대에서 살아남기",
+          "channel": "침착맨",
+          "cat": "talk",
+          "dur": "1:30:33",
+          "durMin": 91,
+          "pub": "11일 전",
+          "screenRec": false,
+          "why": "AI 시대를 맞이하는 현대인의 고민을 유쾌하고 깊이 있게 수다로 풀어냅니다."
+        },
+        {
+          "vid": "OXmiO-c4O9I",
+          "title": "‘연봉 60억 스타 강사’에서 ‘극우 내란의 선봉장’으로… 흑화한 역사 렉카, ‘전한길’ - [AK! CAST-EP.47 PART I]",
+          "channel": "뷰티풀너드",
+          "cat": "talk",
+          "dur": "46:18",
+          "durMin": 46,
+          "pub": "2주 전",
+          "screenRec": false,
+          "why": "최근 이슈가 된 인물을 풍자와 함께 날카롭게 다룬 토크 콘텐츠입니다."
+        },
+        {
+          "vid": "lTotfUohQnc",
+          "title": "[EN] “저희 아버지를 아세요..?” 보령의 아들(?)과 함께 헐렁~한 고향 투어｜깡촌캉스2 EP.1 #유재석 #이동욱 #남창희 #이상이",
+          "channel": "뜬뜬 DdeunDdeun",
+          "cat": "talk",
+          "dur": "1:40:40",
+          "durMin": 101,
+          "pub": "2주 전",
+          "screenRec": true,
+          "why": "편안한 입담과 케미가 돋보이는 웹예능으로 (주말에 화면으로 보기 좋아요)"
+        },
+        {
+          "vid": "WuTHaZE3Pfg",
+          "title": "버핏 별세 · 젠슨 황 청문회...독일 반도체 특구 현장까지 (KBS_2회_2026.12.6.방송)",
+          "channel": "KBS 세계는지금",
+          "cat": "news",
+          "dur": "43:22",
+          "durMin": 43,
+          "pub": "4일 전",
+          "screenRec": false,
+          "why": "글로벌 경제와 산업계의 주요 시사 이슈를 객관적으로 정리해 줍니다."
+        },
+        {
+          "vid": "l-OzChaJcls",
+          "title": "젠슨 황, CEO 자리서 사실상 퇴출…미 의회 \"퇴진해도 청문회\" 外 - SBS 8뉴스/ 11/13(금)",
+          "channel": "SBS 뉴스",
+          "cat": "news",
+          "dur": "47:51",
+          "durMin": 48,
+          "pub": "3주 전",
+          "screenRec": false,
+          "why": "출근길에 빠르게 주요 국내외 뉴스 브리핑을 청취할 수 있습니다."
+        }
+      ]
+    },
+    {
       "date": "2026-12-10",
       "label": "12/10 (목)",
       "intro": "출근길에 귀를 사로잡을 백패킹, AI 트렌드, 과학 난제, 시사 토크와 뉴스 모음입니다.",
@@ -493,5 +610,5 @@
       }
     ]
   },
-  "updatedAt": "2026-12-11 06:07 KST"
+  "updatedAt": "2026-12-11 06:43 KST"
 }
