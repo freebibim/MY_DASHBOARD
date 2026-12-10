@@ -118,6 +118,98 @@
       ]
     }
   ],
+  "deals": {
+    "lastRunAt": "2026-12-10 14:37",
+    "items": [
+      {
+        "id": "ppomppu-755476",
+        "title": "[신세계] K2 남여공용 롱다운 벤치카파",
+        "productKey": "k2-longdown",
+        "cat": "의류",
+        "price": 119000,
+        "origPrice": 250000,
+        "prevLow": 120000,
+        "currency": "KRW",
+        "isOverseas": false,
+        "shop": "신세계몰",
+        "source": "뽐뿌 국내",
+        "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755476",
+        "postedAt": "12/10 04:49",
+        "verdict": "low",
+        "score": 75,
+        "status": "live",
+        "reasons": [
+          "겨울철 아웃도어 및 일상용으로 활용하기 좋은 헤비 다운 특가",
+          "신세계몰 타임딜 적용으로 가격 메리트 우수"
+        ],
+        "cons": [
+          "보유 중인 몽벨 다운팬츠 및 기타 방한 의류와 용도가 약간 겹칠 수 있음"
+        ],
+        "hist": [
+          250000,
+          119000
+        ]
+      },
+      {
+        "id": "slickdeals-20506212",
+        "title": "2-Pk ATFIXM AClip Rechargeable 450-Lumen EDC Clip w/ Flashlight",
+        "productKey": "atfixm-aclip-flashlight",
+        "cat": "랜턴",
+        "price": 12.0,
+        "origPrice": 23.99,
+        "prevLow": 12.0,
+        "currency": "USD",
+        "isOverseas": true,
+        "shop": "Amazon",
+        "source": "Slickdeals(해외)",
+        "url": "https://slickdeals.net/f/20506212-2-pk-atfixm-aclip-rechargeable-450-lumen-edc-clip-w-flashlight-12?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+        "postedAt": "12/10 03:13",
+        "verdict": "low",
+        "score": 70,
+        "status": "live",
+        "reasons": [
+          "450루멘 밝기의 충전식 클립 랜턴 2개 구성으로 가성비 훌륭",
+          "백패킹 보조 랜턴이나 비상용으로 휴대하기 간편"
+        ],
+        "cons": [
+          "미국 아마존 직구 상품으로 배대지 이용 필요"
+        ],
+        "hist": [
+          23.99,
+          12.0
+        ]
+      },
+      {
+        "id": "slickdeals-20503677",
+        "title": "REI Past-Season Holiday Sale up to 50% Off",
+        "productKey": "rei-holiday-sale",
+        "cat": "의류",
+        "price": 50.0,
+        "origPrice": 100.0,
+        "prevLow": 60.0,
+        "currency": "USD",
+        "isOverseas": true,
+        "shop": "REI",
+        "source": "Slickdeals(해외)",
+        "url": "https://slickdeals.net/f/20503677-rei-holiday-deals-up-to-50-off-past-season-styles-free-shipping-for-rei-members-or-on-100?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+        "postedAt": "12/09 23:57",
+        "verdict": "low",
+        "score": 72,
+        "status": "live",
+        "reasons": [
+          "지난 시즌 아웃도어 의류 및 장비 최대 50% 할인",
+          "미국 내 다양한 브랜드의 등산·캠핑용품을 저렴하게 직구 가능"
+        ],
+        "cons": [
+          "배대지 필수 이용 및 사이즈 품절 확인 필요"
+        ],
+        "hist": [
+          100.0,
+          50.0
+        ]
+      }
+    ]
+  },
   "spots": {
     "items": [
       {
@@ -372,5 +464,5 @@
       }
     ]
   },
-  "updatedAt": "2026-12-10 12:37 KST"
+  "updatedAt": "2026-12-10 14:37 KST"
 }
