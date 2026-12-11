@@ -236,8 +236,67 @@
     }
   ],
   "deals": {
-    "lastRunAt": "2026-12-10 22:35",
+    "lastRunAt": "2026-12-12 00:29",
     "items": [
+      {
+        "id": "ppomppu-755928",
+        "title": "까스텔바작 자켓/맨투맨/바람막이 등",
+        "productKey": "castelbajac-windbreaker",
+        "cat": "의류",
+        "price": 9730,
+        "origPrice": 20000,
+        "prevLow": 9730,
+        "currency": "KRW",
+        "isOverseas": false,
+        "shop": "11번가",
+        "source": "뽐뿌 국내",
+        "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755928",
+        "postedAt": "12/11 15:08",
+        "verdict": "low",
+        "score": 45,
+        "status": "live",
+        "reasons": [
+          "아웃도어 활동에 활용 가능한 자켓 및 바람막이 포함",
+          "부담 없는 저렴한 가격"
+        ],
+        "cons": [
+          "전문 동계 아웃도어용으로는 성능 검증 필요"
+        ],
+        "hist": [
+          20000,
+          9730
+        ]
+      },
+      {
+        "id": "ppomppu-126988",
+        "title": "아디다스 아디제로 에보 SL (여성용)",
+        "productKey": "adidas-adizero-evosl",
+        "cat": "신발",
+        "price": 52,
+        "origPrice": 104,
+        "prevLow": 52,
+        "currency": "USD",
+        "isOverseas": true,
+        "shop": "Shop simon",
+        "source": "뽐뿌 해외",
+        "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu4&no=126988",
+        "postedAt": "11/30 07:00",
+        "verdict": "low",
+        "score": 30,
+        "status": "live",
+        "reasons": [
+          "러닝 및 트레일용으로 인기 있는 아디제로 에보 SL 50% 할인",
+          "매우 저렴한 현지가격"
+        ],
+        "cons": [
+          "여성용 제품으로 사이즈 290mm 사용자에게는 맞지 않음",
+          "해외 직구 배대지 이용 필요"
+        ],
+        "hist": [
+          104,
+          52
+        ]
+      },
       {
         "id": "ppomppu-755635",
         "title": "남성 액티브 더미작스 3LAYER 고기능 방수 쉘 자켓 H11D3JR101",
@@ -610,5 +669,5 @@
       }
     ]
   },
-  "updatedAt": "2026-12-11 22:23 KST"
+  "updatedAt": "2026-12-12 00:30 KST"
 }
