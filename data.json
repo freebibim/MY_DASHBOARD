@@ -236,8 +236,37 @@
     }
   ],
   "deals": {
-    "lastRunAt": "2026-12-12 22:03",
+    "lastRunAt": "2026-12-12 23:58",
     "items": [
+      {
+        "id": "item-hotpack-01",
+        "title": "[네이버] 칸투칸 핫팩 대형 165g 50개",
+        "productKey": "k2칸투칸-대형핫팩165g",
+        "cat": "동계용품",
+        "price": 19900,
+        "origPrice": 25000,
+        "prevLow": 19900,
+        "currency": "KRW",
+        "isOverseas": false,
+        "shop": "네이버",
+        "source": "뽐뿌 국내",
+        "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756050",
+        "postedAt": "12/12 11:59",
+        "verdict": "low",
+        "score": 85,
+        "status": "live",
+        "reasons": [
+          "동계 백패킹 필수 소모품인 165g 대형 핫팩 가성비 딜",
+          "무료 배송 및 알림 쿠폰 적용가 혜택"
+        ],
+        "cons": [
+          "부피와 무게가 있어 무게 제한이 빡빡한 초경량 백패킹용으로는 신중 선택"
+        ],
+        "hist": [
+          25000,
+          19900
+        ]
+      },
       {
         "id": "src-756041",
         "title": "아이더 라벨르 남성 윈드스토퍼 캐시미어 미들 코트 구스다운자켓",
@@ -758,5 +787,5 @@
       }
     ]
   },
-  "updatedAt": "2026-12-12 22:03 KST"
+  "updatedAt": "2026-12-12 23:58 KST"
 }
