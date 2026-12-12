@@ -353,8 +353,67 @@
     }
   ],
   "deals": {
-    "lastRunAt": "2026-12-13 03:58",
+    "lastRunAt": "2026-12-13 07:57",
     "items": [
+      {
+        "id": "src-756084",
+        "title": "[롯데백화점] 하이드로겐 백패킹 트레킹 하이킹 배낭 엘리먼트35",
+        "productKey": "hydrogen-element35",
+        "cat": "배낭·수납",
+        "price": 60100,
+        "origPrice": 90000,
+        "prevLow": 65000,
+        "currency": "KRW",
+        "isOverseas": false,
+        "shop": "롯데백화점",
+        "source": "뽐뿌 국내",
+        "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756084",
+        "postedAt": "12/12 17:32",
+        "verdict": "low",
+        "score": 75,
+        "status": "live",
+        "reasons": [
+          "경량 원단을 적용한 35L 백패킹 및 트레킹용 배낭 특가",
+          "무료배송 조건으로 가성비 우수"
+        ],
+        "cons": [
+          "당일 장거리용으로는 용량이 다소 작을 수 있음"
+        ],
+        "hist": [
+          90000,
+          65000,
+          60100
+        ]
+      },
+      {
+        "id": "src-20521677",
+        "title": "The North Face Vault 27L Laptop Backpack",
+        "productKey": "thenorthface-vault27",
+        "cat": "배낭·수납",
+        "price": 32.65,
+        "origPrice": 64.16,
+        "prevLow": 35.0,
+        "currency": "USD",
+        "isOverseas": true,
+        "shop": "Amazon",
+        "source": "Slickdeals(해외)",
+        "url": "https://slickdeals.net/f/20521677-27l-the-north-face-vault-laptop-backpack-khaki-stone-tnf-black-32-65-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+        "postedAt": "12/12 19:29",
+        "verdict": "low",
+        "score": 70,
+        "status": "live",
+        "reasons": [
+          "노스페이스 27L 데일리 및 가벼운 하이킹용 백패킹 백팩 반값 할인",
+          "미국 내 무료 배송"
+        ],
+        "cons": [
+          "배대지 이용 필요 및 전문 백패킹용으로는 용량 부족"
+        ],
+        "hist": [
+          64.16,
+          32.65
+        ]
+      },
       {
         "id": "ppomppu-756084",
         "title": "[롯데백화점] 하이드로겐 백패킹 트레킹 하이킹 배낭 엘리먼트35",
@@ -933,5 +992,5 @@
       }
     ]
   },
-  "updatedAt": "2026-12-13 06:35 KST"
+  "updatedAt": "2026-12-13 07:57 KST"
 }
