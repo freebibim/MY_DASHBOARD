@@ -1,6 +1,123 @@
 {
   "youtube": [
     {
+      "date": "2026-12-13",
+      "label": "12/13 (일)",
+      "intro": "다양한 분야의 흥미로운 주제로 출근길을 알차게 채워줄 10편의 오디오 추천 콘텐츠입니다.",
+      "items": [
+        {
+          "vid": "TBrX_-BoNQI",
+          "title": "동계 백패킹 장비 총정리 | 장비부터 의류까지",
+          "channel": "캠핑두목",
+          "cat": "outdoor",
+          "dur": "9:34",
+          "durMin": 10,
+          "pub": "2주 전",
+          "screenRec": true,
+          "why": "겨울철 백패킹 장비 점검 팁을 들을 수 있습니다. (주말에 화면으로 보기 좋아요)"
+        },
+        {
+          "vid": "6SXa6-bO3Fo",
+          "title": "동계 백패킹, 아직도 무조건 가벼운 배낭만 찾으세요? 10년 차의 생각",
+          "channel": "귤섬",
+          "cat": "outdoor",
+          "dur": "10:02",
+          "durMin": 10,
+          "pub": "3주 전",
+          "screenRec": true,
+          "why": "10년 차 백패커의 배낭 선택 노하우를 공유합니다. (주말에 화면으로 보기 좋아요)"
+        },
+        {
+          "vid": "rkgvdFCPwk0",
+          "title": "5분 안에 살펴보는 2027 AI·ICT 10대 이슈 |  [2027 AI·ICT 10대 이슈]",
+          "channel": "[AI·ICT] 정보통신기획평가원",
+          "cat": "tech",
+          "dur": "4:50",
+          "durMin": 5,
+          "pub": "3주 전",
+          "screenRec": false,
+          "why": "가까운 미래의 AI와 ICT 트렌드를 짧고 명확하게 파악할 수 있습니다."
+        },
+        {
+          "vid": "7v4okm8LZCk",
+          "title": "\"5년 치 발전이 단 1년 만에 일어납니다\" AI 연구자들이 경고한 2027년 소름 돋는 변화 5가지",
+          "channel": "부의지도",
+          "cat": "tech",
+          "dur": "8:19",
+          "durMin": 8,
+          "pub": "9일 전",
+          "screenRec": false,
+          "why": "급변하는 AI 기술 환경과 다가올 변화를 흥미롭게 전망해 줍니다."
+        },
+        {
+          "vid": "8UyF23z97RM",
+          "title": "최근 AI가 167년 난제를 풀자, 수학자들이 이제 시작이라고 말하는 이유",
+          "channel": "보다 BODA",
+          "cat": "science",
+          "dur": "23:46",
+          "durMin": 24,
+          "pub": "11일 전",
+          "screenRec": false,
+          "why": "과학과 인공지능의 최신 융합 성과를 깊이 있게 해설해 줍니다."
+        },
+        {
+          "vid": "b45V46R0-4U",
+          "title": "문무 비긴즈, 드라마에서 알려주지 않은 이야기｜설민석의 문무 1부",
+          "channel": "설민석 Seol Min Seok",
+          "cat": "human",
+          "dur": "31:41",
+          "durMin": 32,
+          "pub": "2주 전",
+          "screenRec": false,
+          "why": "몰입감 넘치는 역사 스토리텔링으로 출근길 지루함을 날려줍니다."
+        },
+        {
+          "vid": "6h3JEbi4H18",
+          "title": "이혼하려고 국적까지 바꿨다고? 왈츠의 왕, 요한슈트라우스II의 세 번의 결혼",
+          "channel": "클래식피크닉",
+          "cat": "human",
+          "dur": "8:11",
+          "durMin": 8,
+          "pub": "1일 전",
+          "screenRec": false,
+          "why": "클래식 거장의 흥미진진한 비하인드 인생사를 들려줍니다."
+        },
+        {
+          "vid": "2QRlYi48IxU",
+          "title": "한국인이 챗지피티에 가장 많이 한 질문은?",
+          "channel": "침착맨",
+          "cat": "talk",
+          "dur": "54:47",
+          "durMin": 55,
+          "pub": "3주 전",
+          "screenRec": false,
+          "why": "가볍고 유쾌한 토크로 출근길을 편안하게 웃으며 시작할 수 있습니다."
+        },
+        {
+          "vid": "_ZtBgbgt04s",
+          "title": "하남자가 되어 돌아온 박정민",
+          "channel": "침착맨",
+          "cat": "talk",
+          "dur": "25:37",
+          "durMin": 26,
+          "pub": "2주 전",
+          "screenRec": false,
+          "why": "게스트와 함께하는 편안하고 유머러스한 대화가 돋보입니다."
+        },
+        {
+          "vid": "E7VPLa7gpSY",
+          "title": "인력난에 외국인 빗장 푼 일본의 낯선 풍경 (KBS_477회_2026.12.05.방송)",
+          "channel": "KBS 세계는지금",
+          "cat": "news",
+          "dur": "42:06",
+          "durMin": 42,
+          "pub": "스트리밍 시간: 7일 전",
+          "screenRec": false,
+          "why": "세계적인 이슈와 시사 상식을 균형 있게 전달해 줍니다."
+        }
+      ]
+    },
+    {
       "date": "2026-12-11",
       "label": "12/11 (금)",
       "intro": "출근길에 귀를 사로잡을 백패킹 정보, 과학 미스터리, 역사 교양, 트렌드 토크와 최신 뉴스를 엄선했습니다.",
@@ -816,5 +933,5 @@
       }
     ]
   },
-  "updatedAt": "2026-12-13 05:56 KST"
+  "updatedAt": "2026-12-13 06:35 KST"
 }
