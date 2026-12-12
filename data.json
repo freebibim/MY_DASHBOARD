@@ -236,8 +236,98 @@
     }
   ],
   "deals": {
-    "lastRunAt": "2026-12-12 00:29",
+    "lastRunAt": "2026-12-12 19:58",
     "items": [
+      {
+        "id": "src-756041",
+        "title": "[지마켓] 아이더 라벨르 남성 윈드스토퍼 캐시미어 미들 코트 구스다운자켓",
+        "productKey": "eider-labelle-windstopper-down",
+        "cat": "의류",
+        "price": 174460,
+        "origPrice": 250000,
+        "prevLow": 170000,
+        "currency": "KRW",
+        "isOverseas": false,
+        "shop": "지마켓",
+        "source": "뽐뿌 국내",
+        "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756041",
+        "postedAt": "12/12 10:21",
+        "verdict": "avg",
+        "score": 45,
+        "status": "live",
+        "reasons": [
+          "고어텍스 윈드스토퍼 적용으로 방풍성 우수",
+          "구스다운 충전재 및 캐시미어 혼방 소재"
+        ],
+        "cons": [
+          "블랙 컬러는 100 사이즈만 남아있어 사용자(110/US L)에게 작음",
+          "코트형 디자인으로 전문 백패킹용보다는 일상·방한용에 적합"
+        ],
+        "hist": [
+          250000,
+          174460
+        ]
+      },
+      {
+        "id": "src-756036",
+        "title": "[G마켓] 스케쳐스 슬립인스 럭스폼 방한화",
+        "productKey": "skechers-slip-ins-winter-shoes",
+        "cat": "신발",
+        "price": 89180,
+        "origPrice": 110000,
+        "prevLow": 85000,
+        "currency": "KRW",
+        "isOverseas": false,
+        "shop": "G마켓",
+        "source": "뽐뿌 국내",
+        "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756036",
+        "postedAt": "12/12 10:01",
+        "verdict": "avg",
+        "score": 50,
+        "status": "live",
+        "reasons": [
+          "동계 캠핑 및 일상용으로 신기 좋은 방한화",
+          "슬립인스 구조로 신고 벗기 편리"
+        ],
+        "cons": [
+          "등산이나 백패킹용 전문 등산화가 아님",
+          "사용자 발 사이즈(290mm)에 맞는 대형 사이즈 재고 및 핏 확인 필요"
+        ],
+        "hist": [
+          110000,
+          89180
+        ]
+      },
+      {
+        "id": "src-756028",
+        "title": "[무신사] 헤드 남성 라이트 웜 후드 자켓",
+        "productKey": "head-light-warm-hood-jacket",
+        "cat": "의류",
+        "price": 39000,
+        "origPrice": 60000,
+        "prevLow": 39000,
+        "currency": "KRW",
+        "isOverseas": false,
+        "shop": "무신사",
+        "source": "뽐뿌 국내",
+        "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756028",
+        "postedAt": "12/12 09:06",
+        "verdict": "low",
+        "score": 55,
+        "status": "live",
+        "reasons": [
+          "부담 없는 가격대의 가벼운 방한/보온 후드 자켓",
+          "가볍게 마실 나가거나 전투용으로 활용 가능"
+        ],
+        "cons": [
+          "폴리 100% 소재로 전문 아웃도어 기능성(투습·방수 등) 기대 어려움",
+          "이미 아크테릭스, 몽벨 등의 고기능성 미들레이어를 다수 보유 중"
+        ],
+        "hist": [
+          60000,
+          39000
+        ]
+      },
       {
         "id": "ppomppu-755928",
         "title": "까스텔바작 자켓/맨투맨/바람막이 등",
@@ -669,5 +759,5 @@
       }
     ]
   },
-  "updatedAt": "2026-12-12 18:17 KST"
+  "updatedAt": "2026-12-12 19:58 KST"
 }
