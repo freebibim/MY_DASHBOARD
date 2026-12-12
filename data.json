@@ -236,8 +236,37 @@
     }
   ],
   "deals": {
-    "lastRunAt": "2026-12-12 23:58",
+    "lastRunAt": "2026-12-13 03:58",
     "items": [
+      {
+        "id": "ppomppu-756084",
+        "title": "[롯데백화점] 하이드로겐 백패킹 트레킹 하이킹 배낭 엘리먼트35",
+        "productKey": "hydrogen-element35",
+        "cat": "배낭·수납",
+        "price": 60100,
+        "origPrice": 80000,
+        "prevLow": 60100,
+        "currency": "KRW",
+        "isOverseas": false,
+        "shop": "롯데백화점",
+        "source": "뽐뿌 국내",
+        "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756084",
+        "postedAt": "12/12 17:32",
+        "verdict": "low",
+        "score": 65,
+        "status": "live",
+        "reasons": [
+          "35~40L 용량의 경량 백패킹 및 트레킹용 배낭 특가",
+          "외부 포켓 적용으로 수납성 우수"
+        ],
+        "cons": [
+          "유저가 이미 55L, 100L, 미니2 등 다양한 배낭을 보유 중이라 중복 용도일 수 있음"
+        ],
+        "hist": [
+          80000,
+          60100
+        ]
+      },
       {
         "id": "item-hotpack-01",
         "title": "[네이버] 칸투칸 핫팩 대형 165g 50개",
@@ -787,5 +816,5 @@
       }
     ]
   },
-  "updatedAt": "2026-12-13 02:00 KST"
+  "updatedAt": "2026-12-13 03:58 KST"
 }
