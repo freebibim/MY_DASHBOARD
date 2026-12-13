@@ -353,8 +353,66 @@
     }
   ],
   "deals": {
-    "lastRunAt": "2026-12-13 10:29",
+    "lastRunAt": "2026-12-13 18:41",
     "items": [
+      {
+        "id": "ppomppu-756174",
+        "title": "[29CM] 네파 투부스 다운 자켓",
+        "productKey": "nepa-tubus",
+        "cat": "의류",
+        "price": 55770,
+        "origPrice": 120000,
+        "prevLow": 60000,
+        "currency": "KRW",
+        "isOverseas": false,
+        "shop": "29CM",
+        "source": "뽐뿌 국내",
+        "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756174",
+        "postedAt": "12/13 09:23",
+        "verdict": "low",
+        "score": 65,
+        "status": "live",
+        "reasons": [
+          "구스 다운 충전재 포함 가성비 좋은 가격",
+          "동계 아웃도어 및 방한용으로 활용 가능"
+        ],
+        "cons": [
+          "인기 사이즈 품절 임박"
+        ],
+        "hist": [
+          120000,
+          55770
+        ]
+      },
+      {
+        "id": "slickdeals-20521677",
+        "title": "[Amazon] 27L 노스페이스 볼트 백팩 (카키 스톤/블랙)",
+        "productKey": "thenorthface-vault27",
+        "cat": "배낭·수납",
+        "price": 32.65,
+        "origPrice": 64.16,
+        "prevLow": 35.0,
+        "currency": "USD",
+        "isOverseas": true,
+        "shop": "Amazon",
+        "source": "Slickdeals(해외)",
+        "url": "https://slickdeals.net/f/20521677-27l-the-north-face-vault-laptop-backpack-khaki-stone-tnf-black-32-65-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+        "postedAt": "12/12 19:29",
+        "verdict": "low",
+        "score": 60,
+        "status": "live",
+        "reasons": [
+          "정가 대비 약 50% 할인된 합리적인 가격",
+          "일상 및 가벼운 하이킹용으로 적합한 27L 용량"
+        ],
+        "cons": [
+          "백패킹용 대형 배낭이 아닌 일상·타운용 백팩"
+        ],
+        "hist": [
+          64.16,
+          32.65
+        ]
+      },
       {
         "id": "sd-20521677",
         "title": "[아마존] 노스페이스 볼트 27L 랩탑 백팩 (Khaki Stone/TNF Black)",
@@ -1021,5 +1079,5 @@
       }
     ]
   },
-  "updatedAt": "2026-12-13 16:53 KST"
+  "updatedAt": "2026-12-13 18:41 KST"
 }
