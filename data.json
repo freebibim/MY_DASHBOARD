@@ -353,8 +353,37 @@
     }
   ],
   "deals": {
-    "lastRunAt": "2026-12-13 20:12",
+    "lastRunAt": "2026-12-13 22:06",
     "items": [
+      {
+        "id": "ppomppu-756212",
+        "title": "[롯데온] 네파 남녀 아르테 미드 시그니처 구스다운",
+        "productKey": "nepa-arte-mid-down",
+        "cat": "의류",
+        "price": 183600,
+        "origPrice": 250000,
+        "prevLow": 190000,
+        "currency": "KRW",
+        "isOverseas": false,
+        "shop": "롯데온",
+        "source": "뽐뿌 국내",
+        "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756212",
+        "postedAt": "12/13 12:42",
+        "verdict": "low",
+        "score": 52,
+        "status": "live",
+        "reasons": [
+          "겨울철 아웃도어 및 일상용으로 활용하기 좋은 구스다운 미드 기장 특가",
+          "롯데백화점 판매 상품으로 정품 신뢰도 높음"
+        ],
+        "cons": [
+          "백패킹용으로는 부피와 무게가 다소 나갈 수 있음"
+        ],
+        "hist": [
+          250000,
+          183600
+        ]
+      },
       {
         "id": "ppomppu-756192",
         "title": "[롯데온] 블랙야크 25FW 남녀공용 경량 구스다운 후디 파르밧 다운자켓",
@@ -1137,5 +1166,5 @@
       }
     ]
   },
-  "updatedAt": "2026-12-13 20:12 KST"
+  "updatedAt": "2026-12-13 22:06 KST"
 }
