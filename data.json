@@ -353,8 +353,66 @@
     }
   ],
   "deals": {
-    "lastRunAt": "2026-12-13 18:41",
+    "lastRunAt": "2026-12-13 20:12",
     "items": [
+      {
+        "id": "ppomppu-756192",
+        "title": "[롯데온] 블랙야크 25FW 남녀공용 경량 구스다운 후디 파르밧 다운자켓",
+        "productKey": "blackyak-parvat-down",
+        "cat": "의류",
+        "price": 93130,
+        "origPrice": 150000,
+        "prevLow": 95000,
+        "currency": "KRW",
+        "isOverseas": false,
+        "shop": "롯데온",
+        "source": "뽐뿌 국내",
+        "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756192",
+        "postedAt": "12/13 10:57",
+        "verdict": "low",
+        "score": 85,
+        "status": "live",
+        "reasons": [
+          "겨울철 아웃도어 활동에 유용한 경량 구스다운 후디 특가",
+          "동계 미들레이어 및 가벼운 아우터로 활용도 높음"
+        ],
+        "cons": [
+          "사이즈 재고 유무 확인 필요"
+        ],
+        "hist": [
+          150000,
+          93130
+        ]
+      },
+      {
+        "id": "ppomppu-756188",
+        "title": "[지마켓] 아이더 남여공용 푸퍼 다운자켓",
+        "productKey": "eider-puffer-down",
+        "cat": "의류",
+        "price": 100820,
+        "origPrice": 160000,
+        "prevLow": 110000,
+        "currency": "KRW",
+        "isOverseas": false,
+        "shop": "G마켓",
+        "source": "뽐뿌 국내",
+        "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756188",
+        "postedAt": "12/13 10:37",
+        "verdict": "low",
+        "score": 80,
+        "status": "live",
+        "reasons": [
+          "추운 날씨 보온성을 높여주는 덕다운 푸퍼 자켓",
+          "합리적인 가격대의 겨울 아웃도어 의류"
+        ],
+        "cons": [
+          "덕다운 소재로 구스다운에 비해 무게가 약간 더 나갈 수 있음"
+        ],
+        "hist": [
+          160000,
+          100820
+        ]
+      },
       {
         "id": "ppomppu-756174",
         "title": "[29CM] 네파 투부스 다운 자켓",
@@ -1079,5 +1137,5 @@
       }
     ]
   },
-  "updatedAt": "2026-12-13 18:41 KST"
+  "updatedAt": "2026-12-13 20:12 KST"
 }
