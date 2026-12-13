@@ -353,8 +353,37 @@
     }
   ],
   "deals": {
-    "lastRunAt": "2026-12-13 07:57",
+    "lastRunAt": "2026-12-13 10:29",
     "items": [
+      {
+        "id": "sd-20521677",
+        "title": "[아마존] 노스페이스 볼트 27L 랩탑 백팩 (Khaki Stone/TNF Black)",
+        "productKey": "thenorthface-vault27",
+        "cat": "배낭·수납",
+        "price": 32.65,
+        "origPrice": 64.16,
+        "prevLow": 35.0,
+        "currency": "USD",
+        "isOverseas": true,
+        "shop": "Amazon",
+        "source": "Slickdeals(해외)",
+        "url": "https://slickdeals.net/f/20521677-27l-the-north-face-vault-laptop-backpack-khaki-stone-tnf-black-32-65-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+        "postedAt": "12/12 19:29",
+        "verdict": "low",
+        "score": 65,
+        "status": "live",
+        "reasons": [
+          "정가 대비 약 50% 할인된 역대급 가성비",
+          "가벼운 하이킹 및 데일리 아웃도어용으로 활용 가능"
+        ],
+        "cons": [
+          "본인 보유 배낭과 용도가 겹치거나 본격 백패킹용으로는 작을 수 있음"
+        ],
+        "hist": [
+          64.16,
+          32.65
+        ]
+      },
       {
         "id": "src-756084",
         "title": "[롯데백화점] 하이드로겐 백패킹 트레킹 하이킹 배낭 엘리먼트35",
@@ -992,5 +1021,5 @@
       }
     ]
   },
-  "updatedAt": "2026-12-13 07:57 KST"
+  "updatedAt": "2026-12-13 10:29 KST"
 }
