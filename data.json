@@ -470,8 +470,95 @@
     }
   ],
   "deals": {
-    "lastRunAt": "2026-12-14 17:06",
+    "lastRunAt": "2026-12-14 20:50",
     "items": [
+      {
+        "id": "ppomppu-756472",
+        "title": "[CJ온스타일] 네파 업사이폰 스트레치 튜브 구스다운",
+        "productKey": "nepa-tube-goosedown",
+        "cat": "의류",
+        "price": 139160,
+        "origPrice": 200000,
+        "prevLow": 145000,
+        "currency": "KRW",
+        "isOverseas": false,
+        "shop": "CJ온스타일",
+        "source": "뽐뿌 국내",
+        "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756472",
+        "postedAt": "12/14 11:31",
+        "verdict": "low",
+        "score": 82,
+        "status": "live",
+        "reasons": [
+          "겨울철 아웃도어 및 일상용으로 좋은 구스다운 자켓 특가",
+          "13만원대 무료배송으로 가성비 우수"
+        ],
+        "cons": [
+          "보유 중인 다운 자켓류와 용도가 겹칠 수 있음"
+        ],
+        "hist": [
+          200000,
+          139160
+        ]
+      },
+      {
+        "id": "ppomppu-756469",
+        "title": "cj)네파 트레킹 방한화 부츠",
+        "productKey": "nepa-trekking-winterboots",
+        "cat": "신발",
+        "price": 59290,
+        "origPrice": 90000,
+        "prevLow": 65000,
+        "currency": "KRW",
+        "isOverseas": false,
+        "shop": "CJ온스타일",
+        "source": "뽐뿌 국내",
+        "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756469",
+        "postedAt": "12/14 11:22",
+        "verdict": "low",
+        "score": 75,
+        "status": "live",
+        "reasons": [
+          "동계 아웃도어 활동 시 발을 따뜻하게 보호해주는 트레킹 방한화",
+          "라이브방송 및 카드 즉시할인 적용 시 5만원대 가격 메리트"
+        ],
+        "cons": [
+          "사용자 보유 신발 사이즈(290mm)에 맞는 재고 확인 필요"
+        ],
+        "hist": [
+          90000,
+          59290
+        ]
+      },
+      {
+        "id": "ppomppu-756466",
+        "title": "[29cm] 썬러브투어 플라이 라이트 다운 자켓",
+        "productKey": "sunlovetour-fly-lightdown",
+        "cat": "의류",
+        "price": 160570,
+        "origPrice": 210000,
+        "prevLow": 170000,
+        "currency": "KRW",
+        "isOverseas": false,
+        "shop": "29CM",
+        "source": "뽐뿌 국내",
+        "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756466",
+        "postedAt": "12/14 11:13",
+        "verdict": "near",
+        "score": 68,
+        "status": "live",
+        "reasons": [
+          "필파워 700으로 가벼우면서도 적당한 보온성을 갖춘 경량 다운 자켓",
+          "중복 쿠폰 적용으로 합리적인 구매 가능"
+        ],
+        "cons": [
+          "아웃도어 전문 브랜드가 아닐 수 있어 내구성 확인 필요"
+        ],
+        "hist": [
+          210000,
+          160570
+        ]
+      },
       {
         "id": "ppomppu-756386",
         "title": "[CJ온스타일] 네파 컴포 패딩 슬립온 방한화 7MG7685",
@@ -1697,5 +1784,5 @@
       }
     ]
   },
-  "updatedAt": "2026-12-14 17:06 KST"
+  "updatedAt": "2026-12-14 20:50 KST"
 }
