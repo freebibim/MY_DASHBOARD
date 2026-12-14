@@ -470,8 +470,37 @@
     }
   ],
   "deals": {
-    "lastRunAt": "2026-12-13 23:59",
+    "lastRunAt": "2026-12-14 10:22",
     "items": [
+      {
+        "id": "nepa-family-sale-2026",
+        "title": "[공홈] 네파 시크릿 패밀리세일전 ~90% (다운 아우터 등)",
+        "productKey": "nepa-down-outer",
+        "cat": "의류",
+        "price": 40100,
+        "origPrice": 200000,
+        "prevLow": 45000,
+        "currency": "KRW",
+        "isOverseas": false,
+        "shop": "네파 공홈",
+        "source": "뽐뿌 국내",
+        "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756264",
+        "postedAt": "12/14 01:06",
+        "verdict": "low",
+        "score": 85,
+        "status": "live",
+        "reasons": [
+          "패밀리세일 90% 할인으로 가격 진입 장벽이 매우 낮음",
+          "동계용 다운 아우터류를 저렴하게 확보할 수 있는 기회"
+        ],
+        "cons": [
+          "시크릿 코드 입력(NEPA2026) 필요 및 재고 조기 품절 가능성"
+        ],
+        "hist": [
+          200000,
+          40100
+        ]
+      },
       {
         "id": "ppom-756212",
         "title": "네파 남녀 아르테 미드 시그니처 구스다운",
@@ -1610,5 +1639,5 @@
       }
     ]
   },
-  "updatedAt": "2026-12-14 07:59 KST"
+  "updatedAt": "2026-12-14 10:22 KST"
 }
