@@ -660,8 +660,38 @@
     }
   ],
   "deals": {
-    "lastRunAt": "2026-12-16 19:43",
+    "lastRunAt": "2026-12-17 07:28",
     "items": [
+      {
+        "id": "sd-20541060",
+        "title": "REI 아울렛 회원 대상 추가 20% 할인 (OUTGIFT26)",
+        "productKey": "rei-outlet-extra",
+        "cat": "의류",
+        "price": 0,
+        "origPrice": 0,
+        "prevLow": 0,
+        "currency": "USD",
+        "isOverseas": true,
+        "shop": "REI",
+        "source": "Slickdeals(해외)",
+        "url": "https://slickdeals.net/f/20541060-rei-co-op-members-rei-outlet-extra-savings-on-one-item-20-off-free-s-h",
+        "postedAt": "12/16 20:33",
+        "verdict": "low",
+        "score": 60,
+        "status": "live",
+        "reasons": [
+          "REI 아울렛 품목 추가 20% 할인 혜택",
+          "미국 내 무료 배송 제공"
+        ],
+        "cons": [
+          "REI 코옵 회원 전용 프로모션",
+          "아울렛 재고 한정"
+        ],
+        "hist": [
+          0,
+          0
+        ]
+      },
       {
         "id": "deal-757007",
         "title": "아이더 남성 릿지 푸퍼 후디 다운자켓",
@@ -2003,5 +2033,5 @@
       }
     ]
   },
-  "updatedAt": "2026-12-17 06:03 KST"
+  "updatedAt": "2026-12-17 07:29 KST"
 }
