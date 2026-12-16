@@ -587,8 +587,37 @@
     }
   ],
   "deals": {
-    "lastRunAt": "2026-12-14 20:50",
+    "lastRunAt": "2026-12-16 19:43",
     "items": [
+      {
+        "id": "deal-757007",
+        "title": "아이더 남성 릿지 푸퍼 후디 다운자켓",
+        "productKey": "eider-ridge-puffer-down",
+        "cat": "의류",
+        "price": 153050,
+        "origPrice": 200000,
+        "prevLow": 160000,
+        "currency": "KRW",
+        "isOverseas": false,
+        "shop": "G마켓",
+        "source": "뽐뿌 국내",
+        "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757007",
+        "postedAt": "12/16 09:20",
+        "verdict": "low",
+        "score": 65,
+        "status": "live",
+        "reasons": [
+          "겨울철 아웃도어 활동에 유용한 숏패딩 형태의 다운 자켓 특가",
+          "후드 탈부착 가능하여 활용도 높음"
+        ],
+        "cons": [
+          "동계 백패킹용 고기능성 다운으로는 보온성이 다소 아쉬울 수 있음"
+        ],
+        "hist": [
+          200000,
+          153050
+        ]
+      },
       {
         "id": "ppomppu-756472",
         "title": "[CJ온스타일] 네파 업사이폰 스트레치 튜브 구스다운",
@@ -1901,5 +1930,5 @@
       }
     ]
   },
-  "updatedAt": "2026-12-16 17:50 KST"
+  "updatedAt": "2026-12-16 19:43 KST"
 }
