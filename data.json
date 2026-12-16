@@ -1,6 +1,79 @@
 {
   "youtube": [
     {
+      "date": "2026-12-17",
+      "label": "12/17 (목)",
+      "intro": "출근길에 듣기 좋은 아웃도어, 테크, 인문 교양 콘텐츠 6선입니다.",
+      "items": [
+        {
+          "vid": "d_OJiYqpcT4",
+          "title": "Rab vs Arc'teryx vs Patagonia: 제가 소프트쉘 재킷 5종을 직접 테스트해봤습니다. 여러분은 그럴 필요가 없어요.",
+          "channel": "Review Gizmo",
+          "cat": "outdoor",
+          "dur": "4:49",
+          "durMin": 5,
+          "pub": "3주 전",
+          "screenRec": true,
+          "why": "소프트쉘 재킷 5종 비교 테스트 실물 리뷰 (주말에 화면으로 보기 좋아요)"
+        },
+        {
+          "vid": "pYtvKPaZIH0",
+          "title": "[피클 AI] 피클AI로 월 200만원 버는 방법",
+          "channel": "AI신사",
+          "cat": "tech",
+          "dur": "8:44",
+          "durMin": 9,
+          "pub": "13일 전",
+          "screenRec": false,
+          "why": "AI 활용 부업 트렌드를 오디오로 가볍게 청취하기 좋습니다."
+        },
+        {
+          "vid": "F1PKfbB_e7s",
+          "title": "AI 디자인 1위 정체 밝혀졌다.. 작은 스타트업 신모델 반란.. ㄷㄷ",
+          "channel": "성공지식백과",
+          "cat": "tech",
+          "dur": "6:53",
+          "durMin": 7,
+          "pub": "12일 전",
+          "screenRec": false,
+          "why": "최신 AI 디자인 트렌드와 스타트업 소식을 빠르게 파악할 수 있습니다."
+        },
+        {
+          "vid": "-gjMEpwjPlI",
+          "title": "[경주문화유산해설사 양성교육] 신라의 궁성, 천년 왕경의 역사와 문화 | 손수협 국립경주박물관대학 교수",
+          "channel": "신라문화원TV",
+          "cat": "human",
+          "dur": "1:01:53",
+          "durMin": 62,
+          "pub": "13일 전",
+          "screenRec": false,
+          "why": "신라 역사와 문화에 대한 깊이 있는 해설 강의로 몰입감이 좋습니다."
+        },
+        {
+          "vid": "hDAetuUDYR8",
+          "title": "[감동과 교양의 명작] 자식에게 재산을 물려준 날, 왜 부모의 자리가 사라질까?｜『대지』 에밀 졸라 #대지 #에밀졸라 #명작오디오북",
+          "channel": "지혜와팁",
+          "cat": "human",
+          "dur": "19:27",
+          "durMin": 19,
+          "pub": "9일 전",
+          "screenRec": false,
+          "why": "명작 소설을 바탕으로 한 오디오북으로 출근길 교양을 채우기 좋습니다."
+        },
+        {
+          "vid": "G3nvissuD_8",
+          "title": "他们笑我穿着朴素毫无家底，可谁都猜不到，我每一次看似平常的出手，都在默默埋下财富版图的伏笔",
+          "channel": "失控漫剧社",
+          "cat": "sports",
+          "dur": "7:21:00",
+          "durMin": 441,
+          "pub": "12시간 전",
+          "screenRec": false,
+          "why": "긴 호흡으로 이어지는 오디오 콘텐츠입니다."
+        }
+      ]
+    },
+    {
       "date": "2026-12-16",
       "label": "12/16 (수)",
       "intro": "출근길에 귀를 사로잡을 다채로운 분야의 깊이 있는 오디오 콘텐츠 모음입니다.",
@@ -1930,5 +2003,5 @@
       }
     ]
   },
-  "updatedAt": "2026-12-17 05:33 KST"
+  "updatedAt": "2026-12-17 06:03 KST"
 }
