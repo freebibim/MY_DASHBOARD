@@ -660,8 +660,37 @@
     }
   ],
   "deals": {
-    "lastRunAt": "2026-12-17 07:28",
+    "lastRunAt": "2026-12-17 13:39",
     "items": [
+      {
+        "id": "src-20541060",
+        "title": "REI 아울렛 회원 추가 20% 할인 딜",
+        "productKey": "rei-outlet",
+        "cat": "의류",
+        "price": 0,
+        "origPrice": 0,
+        "prevLow": 0,
+        "currency": "USD",
+        "isOverseas": true,
+        "shop": "REI Outlet",
+        "source": "Slickdeals(해외)",
+        "url": "https://slickdeals.net/f/20541060-rei-co-op-members-rei-outlet-extra-savings-on-one-item-20-off-free-s-h",
+        "postedAt": "12/16 20:33",
+        "verdict": "low",
+        "score": 65,
+        "status": "live",
+        "reasons": [
+          "REI 아울렛 상품 추가 20% 할인 적용",
+          "무료 배송 혜택 포함"
+        ],
+        "cons": [
+          "회원 한정 1개 품목 적용",
+          "재고 및 사이즈 제약 있음"
+        ],
+        "hist": [
+          0
+        ]
+      },
       {
         "id": "sd-20541060",
         "title": "REI 아울렛 회원 대상 추가 20% 할인 (OUTGIFT26)",
@@ -2033,5 +2062,5 @@
       }
     ]
   },
-  "updatedAt": "2026-12-17 11:40 KST"
+  "updatedAt": "2026-12-17 13:39 KST"
 }
