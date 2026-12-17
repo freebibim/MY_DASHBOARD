@@ -660,8 +660,97 @@
     }
   ],
   "deals": {
-    "lastRunAt": "2026-12-17 13:39",
+    "lastRunAt": "2026-12-17 19:37",
     "items": [
+      {
+        "id": "ppomppu-757265",
+        "title": "무신사 베이직 핑거리스 장갑 니트/손모아",
+        "productKey": "musinsa-fingerless-glove",
+        "cat": "동계용품",
+        "price": 5900,
+        "origPrice": 10000,
+        "prevLow": 5900,
+        "currency": "KRW",
+        "isOverseas": false,
+        "shop": "무신사",
+        "source": "뽐뿌 국내",
+        "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757265",
+        "postedAt": "12/17 10:06",
+        "verdict": "low",
+        "score": 75,
+        "status": "live",
+        "reasons": [
+          "겨울철 등산 및 아웃도어 활동 시 손가락 사용이 편리한 핑거리스 장갑 특가",
+          "무료 배송으로 부담 없는 가격"
+        ],
+        "cons": [
+          "혹한기 단독 사용 시 손끝 추위 주의"
+        ],
+        "hist": [
+          10000,
+          5900
+        ]
+      },
+      {
+        "id": "slickdeals-20541060",
+        "title": "REI Co-Op Members REI Outlet Extra Savings on One Item 20% Off",
+        "productKey": "rei-outlet-extra-20",
+        "cat": "동계용품",
+        "price": 0,
+        "origPrice": 0,
+        "prevLow": 0,
+        "currency": "USD",
+        "isOverseas": true,
+        "shop": "REI Outlet",
+        "source": "Slickdeals(해외)",
+        "url": "https://slickdeals.net/f/20541060-rei-co-op-members-rei-outlet-extra-savings-on-one-item-20-off-free-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+        "postedAt": "12/16 20:33",
+        "verdict": "low",
+        "score": 80,
+        "status": "live",
+        "reasons": [
+          "REI 아울렛 상품 추가 20% 할인 코드(OUTGIFT26) 적용 가능",
+          "미국 내 무료 배송 혜택 제공"
+        ],
+        "cons": [
+          "REI 멤버십 회원 한정 프로모션",
+          "배대지 이용 필요"
+        ],
+        "hist": [
+          0,
+          0
+        ]
+      },
+      {
+        "id": "slickdeals-20540667",
+        "title": "Woot! STANLEY & Hydro Flask 32-Oz Hydro Flask Water Bottle",
+        "productKey": "hydroflask-32oz",
+        "cat": "취사·식수",
+        "price": 15.99,
+        "origPrice": 45.0,
+        "prevLow": 18.0,
+        "currency": "USD",
+        "isOverseas": true,
+        "shop": "Woot",
+        "source": "Slickdeals(해외)",
+        "url": "https://slickdeals.net/f/20540667-woot-stanley-hydro-flask-cups-32oz-hydro-flask-bottle-pink-15-99-more-f-s-with-prime?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+        "postedAt": "12/17 05:37",
+        "verdict": "low",
+        "score": 85,
+        "status": "live",
+        "reasons": [
+          "하이드로 플라스크 32온스 대용량 보틀 특가",
+          "아웃도어 및 캠핑용 수스 텀블러로 최적"
+        ],
+        "cons": [
+          "색상(핑크 등) 제한적",
+          "미국 배대지 이용 필요"
+        ],
+        "hist": [
+          45.0,
+          15.99
+        ]
+      },
       {
         "id": "src-20541060",
         "title": "REI 아울렛 회원 추가 20% 할인 딜",
@@ -2062,5 +2151,5 @@
       }
     ]
   },
-  "updatedAt": "2026-12-17 17:45 KST"
+  "updatedAt": "2026-12-17 19:37 KST"
 }
