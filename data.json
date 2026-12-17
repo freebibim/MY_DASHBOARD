@@ -660,8 +660,37 @@
     }
   ],
   "deals": {
-    "lastRunAt": "2026-12-17 21:41",
+    "lastRunAt": "2026-12-18 01:35",
     "items": [
+      {
+        "id": "sd-20545998",
+        "title": "스탠리 올 데이 줄리엔느 미니 쿨러 (피스타치오)",
+        "productKey": "stanley-all-day-julienne-mini-cooler",
+        "cat": "취사·식수",
+        "price": 32.0,
+        "origPrice": 40.0,
+        "prevLow": 32.0,
+        "currency": "USD",
+        "isOverseas": true,
+        "shop": "Stanley",
+        "source": "Slickdeals(해외)",
+        "url": "https://slickdeals.net/f/20545998-10-can-all-day-julienne-mini-cooler-pistachio-32-free-shipping-w-amazon-prime?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+        "postedAt": "12/17 12:37",
+        "verdict": "low",
+        "score": 75,
+        "status": "live",
+        "reasons": [
+          "스탠리 아웃도어 미니 쿨러 할인 딜",
+          "코드 적용 시 역대급 할인가"
+        ],
+        "cons": [
+          "미국 배송대행지 이용 필요"
+        ],
+        "hist": [
+          40.0,
+          32.0
+        ]
+      },
       {
         "id": "src-20545998",
         "title": "스탠리 올데이 줄리엔느 미니 쿨러 (피스타치오)",
@@ -1648,35 +1677,6 @@
           250000,
           119000
         ]
-      },
-      {
-        "id": "slickdeals-20506212",
-        "title": "2-Pk ATFIXM AClip Rechargeable 450-Lumen EDC Clip w/ Flashlight",
-        "productKey": "atfixm-aclip-flashlight",
-        "cat": "랜턴",
-        "price": 12.0,
-        "origPrice": 23.99,
-        "prevLow": 12.0,
-        "currency": "USD",
-        "isOverseas": true,
-        "shop": "Amazon",
-        "source": "Slickdeals(해외)",
-        "url": "https://slickdeals.net/f/20506212-2-pk-atfixm-aclip-rechargeable-450-lumen-edc-clip-w-flashlight-12?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-        "postedAt": "12/10 03:13",
-        "verdict": "low",
-        "score": 70,
-        "status": "live",
-        "reasons": [
-          "450루멘 밝기의 충전식 클립 랜턴 2개 구성으로 가성비 훌륭",
-          "백패킹 보조 랜턴이나 비상용으로 휴대하기 간편"
-        ],
-        "cons": [
-          "미국 아마존 직구 상품으로 배대지 이용 필요"
-        ],
-        "hist": [
-          23.99,
-          12.0
-        ]
       }
     ]
   },
@@ -2174,5 +2174,5 @@
       }
     ]
   },
-  "updatedAt": "2026-12-17 23:42 KST"
+  "updatedAt": "2026-12-18 01:35 KST"
 }
