@@ -660,8 +660,89 @@
     }
   ],
   "deals": {
-    "lastRunAt": "2026-12-17 19:37",
+    "lastRunAt": "2026-12-17 21:41",
     "items": [
+      {
+        "id": "src-20545998",
+        "title": "스탠리 올데이 줄리엔느 미니 쿨러 (피스타치오)",
+        "cat": "동계용품",
+        "price": 32,
+        "origPrice": 40,
+        "prevLow": 40,
+        "currency": "USD",
+        "isOverseas": true,
+        "shop": "Amazon / Stanley",
+        "source": "Slickdeals(해외)",
+        "url": "https://slickdeals.net/f/20545998-10-can-all-day-julienne-mini-cooler-pistachio-32-free-shipping-w-amazon-prime?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+        "postedAt": "12/17 12:37",
+        "verdict": "low",
+        "score": 65,
+        "status": "live",
+        "reasons": [
+          "프로모션 코드 적용 시 20% 할인된 가격",
+          "아웃도어 활동 시 음료 및 간식 보관용 미니 쿨러로 활용성 양호"
+        ],
+        "cons": [
+          "백패킹용으로는 부피와 무게가 다소 부담됨"
+        ],
+        "hist": [
+          40,
+          32
+        ]
+      },
+      {
+        "id": "src-20541060",
+        "title": "REI 아울렛 회원 대상 추가 20% 할인 (아웃도어 장비 및 의류)",
+        "cat": "의류",
+        "price": 0,
+        "origPrice": 0,
+        "prevLow": 0,
+        "currency": "USD",
+        "isOverseas": true,
+        "shop": "REI Outlet",
+        "source": "Slickdeals(해외)",
+        "url": "https://slickdeals.net/f/20541060-rei-co-op-members-rei-outlet-extra-savings-on-one-item-20-off-free-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+        "postedAt": "12/17 20:33",
+        "verdict": "low",
+        "score": 75,
+        "status": "live",
+        "reasons": [
+          "REI 아울렛 품목 중 1개 아이템 추가 20% 할인 적용 가능",
+          "미국내 무료 배송 제공"
+        ],
+        "cons": [
+          "회원 한정 프로모션이며 적용 대상 상품 확인 필요"
+        ],
+        "hist": []
+      },
+      {
+        "id": "src-20540667",
+        "title": "하이드로 플라스크 32oz 물병 외 아웃도어 컵/보틀 특가",
+        "cat": "취사·식수",
+        "price": 16,
+        "origPrice": 25,
+        "prevLow": 20,
+        "currency": "USD",
+        "isOverseas": true,
+        "shop": "Woot",
+        "source": "Slickdeals(해외)",
+        "url": "https://slickdeals.net/f/20540667-woot-stanley-hydro-flask-cups-32oz-hydro-flask-bottle-pink-15-99-more-f-s-with-prime?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+        "postedAt": "12/17 05:37",
+        "verdict": "low",
+        "score": 70,
+        "status": "live",
+        "reasons": [
+          "하이드로 플라스크 32oz 보틀을 15.99달러부터 시작하는 할인가에 구매 가능",
+          "아마존 프라임 연동 시 미국내 무료 배송"
+        ],
+        "cons": [
+          "색상이 특정(핑크 등) 컬러 위주로 한정될 수 있음"
+        ],
+        "hist": [
+          25,
+          16
+        ]
+      },
       {
         "id": "ppomppu-757265",
         "title": "무신사 베이직 핑거리스 장갑 니트/손모아",
@@ -749,35 +830,6 @@
         "hist": [
           45.0,
           15.99
-        ]
-      },
-      {
-        "id": "src-20541060",
-        "title": "REI 아울렛 회원 추가 20% 할인 딜",
-        "productKey": "rei-outlet",
-        "cat": "의류",
-        "price": 0,
-        "origPrice": 0,
-        "prevLow": 0,
-        "currency": "USD",
-        "isOverseas": true,
-        "shop": "REI Outlet",
-        "source": "Slickdeals(해외)",
-        "url": "https://slickdeals.net/f/20541060-rei-co-op-members-rei-outlet-extra-savings-on-one-item-20-off-free-s-h",
-        "postedAt": "12/16 20:33",
-        "verdict": "low",
-        "score": 65,
-        "status": "live",
-        "reasons": [
-          "REI 아울렛 상품 추가 20% 할인 적용",
-          "무료 배송 혜택 포함"
-        ],
-        "cons": [
-          "회원 한정 1개 품목 적용",
-          "재고 및 사이즈 제약 있음"
-        ],
-        "hist": [
-          0
         ]
       },
       {
@@ -1625,35 +1677,6 @@
           23.99,
           12.0
         ]
-      },
-      {
-        "id": "slickdeals-20503677",
-        "title": "REI Past-Season Holiday Sale up to 50% Off",
-        "productKey": "rei-holiday-sale",
-        "cat": "의류",
-        "price": 50.0,
-        "origPrice": 100.0,
-        "prevLow": 60.0,
-        "currency": "USD",
-        "isOverseas": true,
-        "shop": "REI",
-        "source": "Slickdeals(해외)",
-        "url": "https://slickdeals.net/f/20503677-rei-holiday-deals-up-to-50-off-past-season-styles-free-shipping-for-rei-members-or-on-100?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-        "postedAt": "12/09 23:57",
-        "verdict": "low",
-        "score": 72,
-        "status": "live",
-        "reasons": [
-          "지난 시즌 아웃도어 의류 및 장비 최대 50% 할인",
-          "미국 내 다양한 브랜드의 등산·캠핑용품을 저렴하게 직구 가능"
-        ],
-        "cons": [
-          "배대지 필수 이용 및 사이즈 품절 확인 필요"
-        ],
-        "hist": [
-          100.0,
-          50.0
-        ]
       }
     ]
   },
@@ -2151,5 +2174,5 @@
       }
     ]
   },
-  "updatedAt": "2026-12-17 19:37 KST"
+  "updatedAt": "2026-12-17 21:42 KST"
 }
