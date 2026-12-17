@@ -660,8 +660,37 @@
     }
   ],
   "deals": {
-    "lastRunAt": "2026-12-18 01:35",
+    "lastRunAt": "2026-12-18 03:35",
     "items": [
+      {
+        "id": "deal-stanley-cooler-20261217",
+        "title": "스탠리 올데이 줄리엔느 미니 쿨러 피스타치오",
+        "productKey": "stanley-all-day-julienne-mini-cooler",
+        "cat": "취사·식수",
+        "price": 32,
+        "origPrice": 40,
+        "prevLow": 40,
+        "currency": "USD",
+        "isOverseas": true,
+        "shop": "Stanley",
+        "source": "Slickdeals(해외)",
+        "url": "https://slickdeals.net/f/20545998-10-can-all-day-julienne-mini-cooler-pistachio-32-free-shipping-w-amazon-prime?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+        "postedAt": "12/17 12:37",
+        "verdict": "low",
+        "score": 75,
+        "status": "live",
+        "reasons": [
+          "프로모션 코드 적용하여 정가 대비 할인된 가격",
+          "아웃도어 활동 및 캠핑 시 음료 및 보냉 용도로 적합"
+        ],
+        "cons": [
+          "해외 직구 상품으로 배송 기간 소요"
+        ],
+        "hist": [
+          40,
+          32
+        ]
+      },
       {
         "id": "sd-20545998",
         "title": "스탠리 올 데이 줄리엔느 미니 쿨러 (피스타치오)",
@@ -1648,35 +1677,6 @@
           150000,
           100250
         ]
-      },
-      {
-        "id": "ppomppu-755476",
-        "title": "[신세계] K2 남여공용 롱다운 벤치카파",
-        "productKey": "k2-longdown",
-        "cat": "의류",
-        "price": 119000,
-        "origPrice": 250000,
-        "prevLow": 120000,
-        "currency": "KRW",
-        "isOverseas": false,
-        "shop": "신세계몰",
-        "source": "뽐뿌 국내",
-        "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755476",
-        "postedAt": "12/10 04:49",
-        "verdict": "low",
-        "score": 75,
-        "status": "live",
-        "reasons": [
-          "겨울철 아웃도어 및 일상용으로 활용하기 좋은 헤비 다운 특가",
-          "신세계몰 타임딜 적용으로 가격 메리트 우수"
-        ],
-        "cons": [
-          "보유 중인 몽벨 다운팬츠 및 기타 방한 의류와 용도가 약간 겹칠 수 있음"
-        ],
-        "hist": [
-          250000,
-          119000
-        ]
       }
     ]
   },
@@ -2174,5 +2174,5 @@
       }
     ]
   },
-  "updatedAt": "2026-12-18 01:35 KST"
+  "updatedAt": "2026-12-18 03:35 KST"
 }
