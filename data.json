@@ -711,8 +711,66 @@
     }
   ],
   "deals": {
-    "lastRunAt": "2026-12-18 19:37",
+    "lastRunAt": "2026-12-18 21:42",
     "items": [
+      {
+        "id": "item-757518",
+        "title": "블랙야크 공용 벤치 롱다운자켓",
+        "productKey": "blackyak-bench-longdown",
+        "cat": "의류",
+        "price": 139320,
+        "origPrice": 250000,
+        "prevLow": 150000,
+        "currency": "KRW",
+        "isOverseas": false,
+        "shop": "지마켓",
+        "source": "뽐뿌 국내",
+        "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757518",
+        "postedAt": "12/18 12:13",
+        "verdict": "low",
+        "score": 65,
+        "status": "live",
+        "reasons": [
+          "한겨울 동계 아웃도어 활동 및 베이스캠프용 롱다운 특가",
+          "무릎까지 내려오는 기장으로 방한 효과 우수"
+        ],
+        "cons": [
+          "백패킹용으로는 부피와 무게가 다소 부담됨"
+        ],
+        "hist": [
+          250000,
+          139320
+        ]
+      },
+      {
+        "id": "item-20548530",
+        "title": "머렐 맨즈 어질리티 트레일 러닝화",
+        "productKey": "merrell-agility-trail",
+        "cat": "신발",
+        "price": 49.19,
+        "origPrice": 81.99,
+        "prevLow": 50000,
+        "currency": "USD",
+        "isOverseas": true,
+        "shop": "Merrell",
+        "source": "Slickdeals(해외)",
+        "url": "https://slickdeals.net/f/20548530-merrell-men-s-agility-trail-shoe-burlap-or-oolong-49-19-free-shipping-75?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+        "postedAt": "12/18 03:36",
+        "verdict": "low",
+        "score": 75,
+        "status": "live",
+        "reasons": [
+          "유저 신발 사이즈(290mm)에 대응하는 트레일 러닝/하이킹화 특가",
+          "추가 할인 코드 적용으로 가성비 극대화"
+        ],
+        "cons": [
+          "해외 직구 배송 필요"
+        ],
+        "hist": [
+          81.99,
+          49.19
+        ]
+      },
       {
         "id": "sd-20548530",
         "title": "머렐 맨즈 어질리티 트레일 러닝화",
@@ -1670,65 +1728,6 @@
           60000,
           39000
         ]
-      },
-      {
-        "id": "ppomppu-755928",
-        "title": "까스텔바작 자켓/맨투맨/바람막이 등",
-        "productKey": "castelbajac-windbreaker",
-        "cat": "의류",
-        "price": 9730,
-        "origPrice": 20000,
-        "prevLow": 9730,
-        "currency": "KRW",
-        "isOverseas": false,
-        "shop": "11번가",
-        "source": "뽐뿌 국내",
-        "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755928",
-        "postedAt": "12/11 15:08",
-        "verdict": "low",
-        "score": 45,
-        "status": "live",
-        "reasons": [
-          "아웃도어 활동에 활용 가능한 자켓 및 바람막이 포함",
-          "부담 없는 저렴한 가격"
-        ],
-        "cons": [
-          "전문 동계 아웃도어용으로는 성능 검증 필요"
-        ],
-        "hist": [
-          20000,
-          9730
-        ]
-      },
-      {
-        "id": "ppomppu-126988",
-        "title": "아디다스 아디제로 에보 SL (여성용)",
-        "productKey": "adidas-adizero-evosl",
-        "cat": "신발",
-        "price": 52,
-        "origPrice": 104,
-        "prevLow": 52,
-        "currency": "USD",
-        "isOverseas": true,
-        "shop": "Shop simon",
-        "source": "뽐뿌 해외",
-        "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu4&no=126988",
-        "postedAt": "11/30 07:00",
-        "verdict": "low",
-        "score": 30,
-        "status": "live",
-        "reasons": [
-          "러닝 및 트레일용으로 인기 있는 아디제로 에보 SL 50% 할인",
-          "매우 저렴한 현지가격"
-        ],
-        "cons": [
-          "여성용 제품으로 사이즈 290mm 사용자에게는 맞지 않음",
-          "해외 직구 배대지 이용 필요"
-        ],
-        "hist": [
-          104,
-          52
-        ]
       }
     ]
   },
@@ -2226,5 +2225,5 @@
       }
     ]
   },
-  "updatedAt": "2026-12-18 19:37 KST"
+  "updatedAt": "2026-12-18 21:42 KST"
 }
