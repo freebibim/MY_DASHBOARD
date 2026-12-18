@@ -711,8 +711,37 @@
     }
   ],
   "deals": {
-    "lastRunAt": "2026-12-18 03:35",
+    "lastRunAt": "2026-12-18 13:41",
     "items": [
+      {
+        "id": "sd-20548530",
+        "title": "머렐 맨즈 어질리티 트레일 러닝화",
+        "productKey": "merrell-agility-trail",
+        "cat": "신발",
+        "price": 49.19,
+        "origPrice": 81.99,
+        "prevLow": 49.19,
+        "currency": "USD",
+        "isOverseas": true,
+        "shop": "Merrell",
+        "source": "Slickdeals(해외)",
+        "url": "https://slickdeals.net/f/20548530-merrell-men-s-agility-trail-shoe-burlap-or-oolong-49-19-free-shipping-75?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+        "postedAt": "12/18 03:36",
+        "verdict": "low",
+        "score": 85,
+        "status": "live",
+        "reasons": [
+          "코드 적용 시 40% 할인된 49.19불 역대가",
+          "트레일런닝 및 가벼운 등산에 적합"
+        ],
+        "cons": [
+          "미국 내 무료배송 기준(75불 이상) 맞추거나 배대지 비용 발생"
+        ],
+        "hist": [
+          81.99,
+          49.19
+        ]
+      },
       {
         "id": "deal-stanley-cooler-20261217",
         "title": "스탠리 올데이 줄리엔느 미니 쿨러 피스타치오",
@@ -1699,35 +1728,6 @@
           104,
           52
         ]
-      },
-      {
-        "id": "ppomppu-755635",
-        "title": "남성 액티브 더미작스 3LAYER 고기능 방수 쉘 자켓 H11D3JR101",
-        "productKey": "hydrogen-duminex3l",
-        "cat": "의류",
-        "price": 100250,
-        "origPrice": 150000,
-        "prevLow": 100250,
-        "currency": "KRW",
-        "isOverseas": false,
-        "shop": "롯데온",
-        "source": "뽐뿌 국내",
-        "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755635",
-        "postedAt": "12/10 13:18",
-        "verdict": "low",
-        "score": 75,
-        "status": "live",
-        "reasons": [
-          "더미작스 3레이어 고기능성 방수 하드쉘",
-          "동계 산행 및 악천후 대비용으로 우수한 스펙"
-        ],
-        "cons": [
-          "유사 스펙의 아웃도어 자켓 보유 시 중복 가능성"
-        ],
-        "hist": [
-          150000,
-          100250
-        ]
       }
     ]
   },
@@ -2225,5 +2225,5 @@
       }
     ]
   },
-  "updatedAt": "2026-12-18 11:39 KST"
+  "updatedAt": "2026-12-18 13:41 KST"
 }
