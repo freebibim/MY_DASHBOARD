@@ -1,6 +1,68 @@
 {
   "youtube": [
     {
+      "date": "2026-12-19",
+      "label": "12/19 (토)",
+      "intro": "출근길에 가볍게 귀로 듣기 좋은 아웃도어, 기술, 토크 콘텐츠 5편입니다.",
+      "items": [
+        {
+          "vid": "QmXFI-fd_gE",
+          "title": "백패킹 비싼 장비 없어도 괜찮을까? 영하 25도 동계 백패킹 가성비 세팅",
+          "channel": "후리고(Huri_Go)",
+          "cat": "outdoor",
+          "dur": "27:12",
+          "durMin": 27,
+          "pub": "2주 전",
+          "screenRec": true,
+          "why": "가성비 동계 장비 세팅 노하우를 차분히 들을 수 있지만 (주말에 화면으로 보기 좋아요)"
+        },
+        {
+          "vid": "aNGFTLf9DfI",
+          "title": "MONTBELL: Japan's BEST jacket for hiking (VS Arcteryx / Patagonia)",
+          "channel": "The Curated Archives",
+          "cat": "outdoor",
+          "dur": "12:55",
+          "durMin": 13,
+          "pub": "12일 전",
+          "screenRec": true,
+          "why": "유명 등산복 브랜드들의 특징을 비교하는 아웃도어 해설 (주말에 화면으로 보기 좋아요)"
+        },
+        {
+          "vid": "G0NYzW8290E",
+          "title": "AI 시대 가장 핫한 직업 'FDE', 당신도 될 수 있다?",
+          "channel": "배움의 달인 (AI·자동화)",
+          "cat": "tech",
+          "dur": "9:25",
+          "durMin": 9,
+          "pub": "2주 전",
+          "screenRec": false,
+          "why": "AI 시대 주목받는 신흥 직업에 대한 인사이트를 출근길에 가볍게 청취하기 좋습니다"
+        },
+        {
+          "vid": "qJMDM_G2xyA",
+          "title": "[라이브] T지수와 F영석의 '앵그리 지수 ZERO 상담소'",
+          "channel": "채널십오야",
+          "cat": "talk",
+          "dur": "2:13:45",
+          "durMin": 134,
+          "pub": "1개월 전",
+          "screenRec": false,
+          "why": "화면 없이 편안한 대화와 사연 상담을 들으며 출근길 지루함을 달래기 좋습니다"
+        },
+        {
+          "vid": "eiNyGpb-Jkc",
+          "title": "[1부] 부천에서 나고 자란 사람들의 경험을 들어봤습니다 | 슬리피, 김간지, 조훈",
+          "channel": "경험이 이렇게 많은데 얘기할 사람이 없어 및 피식대학Psick Univ",
+          "cat": "talk",
+          "dur": "59:21",
+          "durMin": 59,
+          "pub": "3주 전",
+          "screenRec": false,
+          "why": "출연진들의 유쾌한 입담과 에피소드를 라디오처럼 편하게 들을 수 있습니다"
+        }
+      ]
+    },
+    {
       "date": "2026-12-18",
       "label": "12/18 (금)",
       "intro": "출근길에 귀로 듣기 좋은 인문학, 깊이 있는 대화, 그리고 겨울 백패킹 오디오 콘텐츠입니다.",
@@ -2225,5 +2287,5 @@
       }
     ]
   },
-  "updatedAt": "2026-12-19 05:34 KST"
+  "updatedAt": "2026-12-19 05:59 KST"
 }
