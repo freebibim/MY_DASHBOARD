@@ -773,8 +773,66 @@
     }
   ],
   "deals": {
-    "lastRunAt": "2026-12-20 01:28",
+    "lastRunAt": "2026-12-20 03:29",
     "items": [
+      {
+        "id": "127012-lodge-cast-iron",
+        "title": "롯지 미국 250주년 기념 무쇠팬 10.25인치",
+        "productKey": "lodge-250th-skillet-10.25",
+        "cat": "취사·식수",
+        "price": 14.95,
+        "origPrice": 19.64,
+        "prevLow": 14.95,
+        "currency": "USD",
+        "isOverseas": true,
+        "shop": "아마존",
+        "source": "뽐뿌 해외",
+        "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu4&no=127012",
+        "postedAt": "12/19 15:35",
+        "verdict": "low",
+        "score": 75,
+        "status": "live",
+        "reasons": [
+          "캠핑 및 야외 그리들/무쇠팬으로 인기 있는 롯지 250주년 기념 모델 역대급 할인가",
+          "미국 현지 배송비 포함 부담 없는 가격"
+        ],
+        "cons": [
+          "무쇠팬 특성상 무게가 나가며 시즈닝 등 관리가 필요함"
+        ],
+        "hist": [
+          19.64,
+          14.95
+        ]
+      },
+      {
+        "id": "20552538-victorinox-super-tinker",
+        "title": "빅토리녹스 스위스 아미 슈퍼 틴커 포켓툴",
+        "productKey": "victorinox-super-tinker",
+        "cat": "동계용품",
+        "price": 24.85,
+        "origPrice": 42.87,
+        "prevLow": 24.85,
+        "currency": "USD",
+        "isOverseas": true,
+        "shop": "아마존",
+        "source": "Slickdeals(해외)",
+        "url": "https://slickdeals.net/f/20552538-victorinox-swiss-army-super-tinker-14-tool-pocket-knife-red-24-87-free-shipping-w-prime-or-on-35",
+        "postedAt": "12/18 14:59",
+        "verdict": "low",
+        "score": 82,
+        "status": "live",
+        "reasons": [
+          "아웃도어 및 캠핑 비상용 멀티툴로 유용한 빅토리녹스 베스트셀러 할인",
+          "클립 쿠폰 적용 시 정가 대비 대폭 할인된 가격"
+        ],
+        "cons": [
+          "미국 내 무료배송 상품으로 배대지 이용 필요"
+        ],
+        "hist": [
+          42.87,
+          24.85
+        ]
+      },
       {
         "id": "lod-250-castiron-127012",
         "title": "롯지 미국 250주년 기념 무쇠팬 10.25인치",
@@ -1732,65 +1790,6 @@
           64.16,
           32.65
         ]
-      },
-      {
-        "id": "sd-20521677",
-        "title": "[아마존] 노스페이스 볼트 27L 랩탑 백팩 (Khaki Stone/TNF Black)",
-        "productKey": "thenorthface-vault27",
-        "cat": "배낭·수납",
-        "price": 32.65,
-        "origPrice": 64.16,
-        "prevLow": 35.0,
-        "currency": "USD",
-        "isOverseas": true,
-        "shop": "Amazon",
-        "source": "Slickdeals(해외)",
-        "url": "https://slickdeals.net/f/20521677-27l-the-north-face-vault-laptop-backpack-khaki-stone-tnf-black-32-65-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-        "postedAt": "12/12 19:29",
-        "verdict": "low",
-        "score": 65,
-        "status": "live",
-        "reasons": [
-          "정가 대비 약 50% 할인된 역대급 가성비",
-          "가벼운 하이킹 및 데일리 아웃도어용으로 활용 가능"
-        ],
-        "cons": [
-          "본인 보유 배낭과 용도가 겹치거나 본격 백패킹용으로는 작을 수 있음"
-        ],
-        "hist": [
-          64.16,
-          32.65
-        ]
-      },
-      {
-        "id": "src-756084",
-        "title": "[롯데백화점] 하이드로겐 백패킹 트레킹 하이킹 배낭 엘리먼트35",
-        "productKey": "hydrogen-element35",
-        "cat": "배낭·수납",
-        "price": 60100,
-        "origPrice": 90000,
-        "prevLow": 65000,
-        "currency": "KRW",
-        "isOverseas": false,
-        "shop": "롯데백화점",
-        "source": "뽐뿌 국내",
-        "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756084",
-        "postedAt": "12/12 17:32",
-        "verdict": "low",
-        "score": 75,
-        "status": "live",
-        "reasons": [
-          "경량 원단을 적용한 35L 백패킹 및 트레킹용 배낭 특가",
-          "무료배송 조건으로 가성비 우수"
-        ],
-        "cons": [
-          "당일 장거리용으로는 용량이 다소 작을 수 있음"
-        ],
-        "hist": [
-          90000,
-          65000,
-          60100
-        ]
       }
     ]
   },
@@ -2288,5 +2287,5 @@
       }
     ]
   },
-  "updatedAt": "2026-12-20 01:28 KST"
+  "updatedAt": "2026-12-20 03:30 KST"
 }
