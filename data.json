@@ -773,8 +773,66 @@
     }
   ],
   "deals": {
-    "lastRunAt": "2026-12-20 03:29",
+    "lastRunAt": "2026-12-20 05:27",
     "items": [
+      {
+        "id": "src-20560173",
+        "title": "노스페이스 버클리 필드 백 5L (팀버 탠/TNF 블랙)",
+        "productKey": "thenorthface-berkeleyfieldbag",
+        "cat": "배낭·수납",
+        "price": 23.48,
+        "origPrice": 35.0,
+        "prevLow": 25.0,
+        "currency": "USD",
+        "isOverseas": true,
+        "shop": "Amazon",
+        "source": "Slickdeals(해외)",
+        "url": "https://slickdeals.net/f/20560173-the-north-face-berkeley-field-bag-timber-tan-tnf-black-23-48-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+        "postedAt": "12/19 20:07",
+        "verdict": "low",
+        "score": 75,
+        "status": "live",
+        "reasons": [
+          "노스페이스 5L 컴팩트 필드백 할인 특가",
+          "가볍게 수납하기 좋은 데일리 및 아웃도어 서브 백"
+        ],
+        "cons": [
+          "배낭이나 대형 수납 용도가 아닌 소형 파우치급"
+        ],
+        "hist": [
+          35.0,
+          23.48
+        ]
+      },
+      {
+        "id": "src-20552538",
+        "title": "빅토리녹스 스위스아미 슈퍼 틴커 멀티툴 (레드)",
+        "productKey": "victorinox-supertinker",
+        "cat": "동계용품",
+        "price": 24.87,
+        "origPrice": 42.87,
+        "prevLow": 26.0,
+        "currency": "USD",
+        "isOverseas": true,
+        "shop": "Amazon",
+        "source": "Slickdeals(해외)",
+        "url": "https://slickdeals.net/f/20552538-victorinox-swiss-army-super-tinker-14-tool-pocket-knife-red-24-87-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+        "postedAt": "12/18 14:59",
+        "verdict": "low",
+        "score": 82,
+        "status": "live",
+        "reasons": [
+          "캠핑 및 백패킹 비상용으로 유용한 14가지 툴 포함",
+          "정가 대비 약 40% 이상 할인된 역대급 핫딜 가격"
+        ],
+        "cons": [
+          "기본적인 멀티툴 기능 위주"
+        ],
+        "hist": [
+          42.87,
+          24.87
+        ]
+      },
       {
         "id": "127012-lodge-cast-iron",
         "title": "롯지 미국 250주년 기념 무쇠팬 10.25인치",
@@ -1732,64 +1790,6 @@
           160000,
           100820
         ]
-      },
-      {
-        "id": "ppomppu-756174",
-        "title": "[29CM] 네파 투부스 다운 자켓",
-        "productKey": "nepa-tubus",
-        "cat": "의류",
-        "price": 55770,
-        "origPrice": 120000,
-        "prevLow": 60000,
-        "currency": "KRW",
-        "isOverseas": false,
-        "shop": "29CM",
-        "source": "뽐뿌 국내",
-        "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756174",
-        "postedAt": "12/13 09:23",
-        "verdict": "low",
-        "score": 65,
-        "status": "live",
-        "reasons": [
-          "구스 다운 충전재 포함 가성비 좋은 가격",
-          "동계 아웃도어 및 방한용으로 활용 가능"
-        ],
-        "cons": [
-          "인기 사이즈 품절 임박"
-        ],
-        "hist": [
-          120000,
-          55770
-        ]
-      },
-      {
-        "id": "slickdeals-20521677",
-        "title": "[Amazon] 27L 노스페이스 볼트 백팩 (카키 스톤/블랙)",
-        "productKey": "thenorthface-vault27",
-        "cat": "배낭·수납",
-        "price": 32.65,
-        "origPrice": 64.16,
-        "prevLow": 35.0,
-        "currency": "USD",
-        "isOverseas": true,
-        "shop": "Amazon",
-        "source": "Slickdeals(해외)",
-        "url": "https://slickdeals.net/f/20521677-27l-the-north-face-vault-laptop-backpack-khaki-stone-tnf-black-32-65-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-        "postedAt": "12/12 19:29",
-        "verdict": "low",
-        "score": 60,
-        "status": "live",
-        "reasons": [
-          "정가 대비 약 50% 할인된 합리적인 가격",
-          "일상 및 가벼운 하이킹용으로 적합한 27L 용량"
-        ],
-        "cons": [
-          "백패킹용 대형 배낭이 아닌 일상·타운용 백팩"
-        ],
-        "hist": [
-          64.16,
-          32.65
-        ]
       }
     ]
   },
@@ -2287,5 +2287,5 @@
       }
     ]
   },
-  "updatedAt": "2026-12-20 03:30 KST"
+  "updatedAt": "2026-12-20 05:27 KST"
 }
