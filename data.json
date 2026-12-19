@@ -773,8 +773,66 @@
     }
   ],
   "deals": {
-    "lastRunAt": "2026-12-18 21:42",
+    "lastRunAt": "2026-12-19 09:44",
     "items": [
+      {
+        "id": "ppom-757546",
+        "title": "충전식 손난로 보조배터리 5000mAh",
+        "productKey": "generic-handwarmer-5000",
+        "cat": "동계용품",
+        "price": 7900,
+        "origPrice": 12000,
+        "prevLow": 7900,
+        "currency": "KRW",
+        "isOverseas": false,
+        "shop": "네이버",
+        "source": "뽐뿌 국내",
+        "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757546",
+        "postedAt": "12/18 15:44",
+        "verdict": "low",
+        "score": 65,
+        "status": "live",
+        "reasons": [
+          "동계 백패킹 필수품인 충전식 손난로 겸용 보조배터리 특가",
+          "130g의 가벼운 무게로 휴대성 우수"
+        ],
+        "cons": [
+          "배터리 용량이 5000mAh로 다소 작아 헤비 동계 장기 체류 시 추가 보조배터리 필요"
+        ],
+        "hist": [
+          12000,
+          7900
+        ]
+      },
+      {
+        "id": "ppom4-127003",
+        "title": "빅토리녹스 슈퍼 티커 14툴 포켓 나이프",
+        "productKey": "victorinox-supertinker",
+        "cat": "동계용품",
+        "price": 24.85,
+        "origPrice": 42.87,
+        "prevLow": 24.85,
+        "currency": "USD",
+        "isOverseas": true,
+        "shop": "아마존",
+        "source": "뽐뿌 해외",
+        "url": "https://slickdeals.net/f/20552538-victorinox-swiss-army-super-tinker-14-tool-pocket-knife-red-24-87-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+        "postedAt": "12/18 14:59",
+        "verdict": "low",
+        "score": 70,
+        "status": "live",
+        "reasons": [
+          "캠핑 및 백패킹 다목적 멀티툴로 활용도 높은 빅토리녹스 제품 할인",
+          "관부가세 없는 현지가 직구 특가"
+        ],
+        "cons": [
+          "미국 내 무료배송 상품으로 배대지 이용 필요"
+        ],
+        "hist": [
+          42.87,
+          24.85
+        ]
+      },
       {
         "id": "item-757518",
         "title": "블랙야크 공용 벤치 롱다운자켓",
@@ -1730,66 +1788,6 @@
           250000,
           174460
         ]
-      },
-      {
-        "id": "src-756036",
-        "title": "[G마켓] 스케쳐스 슬립인스 럭스폼 방한화",
-        "productKey": "skechers-slip-ins-winter-shoes",
-        "cat": "신발",
-        "price": 89180,
-        "origPrice": 110000,
-        "prevLow": 85000,
-        "currency": "KRW",
-        "isOverseas": false,
-        "shop": "G마켓",
-        "source": "뽐뿌 국내",
-        "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756036",
-        "postedAt": "12/12 10:01",
-        "verdict": "avg",
-        "score": 50,
-        "status": "live",
-        "reasons": [
-          "동계 캠핑 및 일상용으로 신기 좋은 방한화",
-          "슬립인스 구조로 신고 벗기 편리"
-        ],
-        "cons": [
-          "등산이나 백패킹용 전문 등산화가 아님",
-          "사용자 발 사이즈(290mm)에 맞는 대형 사이즈 재고 및 핏 확인 필요"
-        ],
-        "hist": [
-          110000,
-          89180
-        ]
-      },
-      {
-        "id": "src-756028",
-        "title": "[무신사] 헤드 남성 라이트 웜 후드 자켓",
-        "productKey": "head-light-warm-hood-jacket",
-        "cat": "의류",
-        "price": 39000,
-        "origPrice": 60000,
-        "prevLow": 39000,
-        "currency": "KRW",
-        "isOverseas": false,
-        "shop": "무신사",
-        "source": "뽐뿌 국내",
-        "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756028",
-        "postedAt": "12/12 09:06",
-        "verdict": "low",
-        "score": 55,
-        "status": "live",
-        "reasons": [
-          "부담 없는 가격대의 가벼운 방한/보온 후드 자켓",
-          "가볍게 마실 나가거나 전투용으로 활용 가능"
-        ],
-        "cons": [
-          "폴리 100% 소재로 전문 아웃도어 기능성(투습·방수 등) 기대 어려움",
-          "이미 아크테릭스, 몽벨 등의 고기능성 미들레이어를 다수 보유 중"
-        ],
-        "hist": [
-          60000,
-          39000
-        ]
       }
     ]
   },
@@ -2287,5 +2285,5 @@
       }
     ]
   },
-  "updatedAt": "2026-12-19 07:27 KST"
+  "updatedAt": "2026-12-19 09:44 KST"
 }
