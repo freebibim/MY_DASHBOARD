@@ -773,8 +773,38 @@
     }
   ],
   "deals": {
-    "lastRunAt": "2026-12-19 15:40",
+    "lastRunAt": "2026-12-20 01:28",
     "items": [
+      {
+        "id": "lod-250-castiron-127012",
+        "title": "롯지 미국 250주년 기념 무쇠팬 10.25인치",
+        "productKey": "lodge-250th-skillet",
+        "cat": "취사·식수",
+        "price": 14.95,
+        "origPrice": 19.64,
+        "prevLow": 14.95,
+        "currency": "USD",
+        "isOverseas": true,
+        "shop": "아마존",
+        "source": "뽐뿌 해외",
+        "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu4&no=127012",
+        "postedAt": "12/19 15:35",
+        "verdict": "low",
+        "score": 65,
+        "status": "live",
+        "reasons": [
+          "250주년 기념 한정 디자인 무쇠팬 특가",
+          "캠핑 및 야외 화로대 요리에 최적화된 내구성"
+        ],
+        "cons": [
+          "무쇠 재질 특성상 무게가 무거움",
+          "직구 상품으로 배송 기간 소요"
+        ],
+        "hist": [
+          19.64,
+          14.95
+        ]
+      },
       {
         "id": "ppomppu-757605",
         "title": "아웃도어프로덕츠 코지 후드 넥워머",
@@ -1761,35 +1791,6 @@
           65000,
           60100
         ]
-      },
-      {
-        "id": "src-20521677",
-        "title": "The North Face Vault 27L Laptop Backpack",
-        "productKey": "thenorthface-vault27",
-        "cat": "배낭·수납",
-        "price": 32.65,
-        "origPrice": 64.16,
-        "prevLow": 35.0,
-        "currency": "USD",
-        "isOverseas": true,
-        "shop": "Amazon",
-        "source": "Slickdeals(해외)",
-        "url": "https://slickdeals.net/f/20521677-27l-the-north-face-vault-laptop-backpack-khaki-stone-tnf-black-32-65-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-        "postedAt": "12/12 19:29",
-        "verdict": "low",
-        "score": 70,
-        "status": "live",
-        "reasons": [
-          "노스페이스 27L 데일리 및 가벼운 하이킹용 백패킹 백팩 반값 할인",
-          "미국 내 무료 배송"
-        ],
-        "cons": [
-          "배대지 이용 필요 및 전문 백패킹용으로는 용량 부족"
-        ],
-        "hist": [
-          64.16,
-          32.65
-        ]
       }
     ]
   },
@@ -2287,5 +2288,5 @@
       }
     ]
   },
-  "updatedAt": "2026-12-19 23:26 KST"
+  "updatedAt": "2026-12-20 01:28 KST"
 }
