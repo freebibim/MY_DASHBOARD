@@ -773,8 +773,97 @@
     }
   ],
   "deals": {
-    "lastRunAt": "2026-12-19 09:44",
+    "lastRunAt": "2026-12-19 15:40",
     "items": [
+      {
+        "id": "ppomppu-757605",
+        "title": "아웃도어프로덕츠 코지 후드 넥워머",
+        "productKey": "outdoorproducts-cozy-hood-neckwarmer",
+        "cat": "동계용품",
+        "price": 10900,
+        "origPrice": 15000,
+        "prevLow": 10900,
+        "currency": "KRW",
+        "isOverseas": false,
+        "shop": "애슬러",
+        "source": "뽐뿌 국내",
+        "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757605",
+        "postedAt": "12/19 06:12",
+        "verdict": "low",
+        "score": 65,
+        "status": "live",
+        "reasons": [
+          "동계 야외 활동 및 백패킹 시 찬바람을 막아주는 후드형 넥워머",
+          "무료배송으로 가성비 우수"
+        ],
+        "cons": [
+          "기존 보유 중인 방한 의류와 중복 체온 유지 품목일 수 있음"
+        ],
+        "hist": [
+          15000,
+          10900
+        ]
+      },
+      {
+        "id": "ppomppu-757602",
+        "title": "유러피안 덕 나일론 메탈 다운자켓",
+        "productKey": "generic-european-duck-down",
+        "cat": "의류",
+        "price": 39900,
+        "origPrice": 70000,
+        "prevLow": 39900,
+        "currency": "KRW",
+        "isOverseas": false,
+        "shop": "무신사",
+        "source": "뽐뿌 국내",
+        "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757602",
+        "postedAt": "12/19 06:00",
+        "verdict": "low",
+        "score": 50,
+        "status": "live",
+        "reasons": [
+          "4만원 이하의 파격적인 유러피안 덕 다운 자켓 가격",
+          "무료배송 혜택"
+        ],
+        "cons": [
+          "광택감 있는 나일론 원단으로 아웃도어 환경에서 스크래치 주의 필요",
+          "유사한 고기능성 다운 자켓 보유 중으로 활용도 제한적 (-30점 감점 반영)"
+        ],
+        "hist": [
+          70000,
+          39900
+        ]
+      },
+      {
+        "id": "ppomppu-757593",
+        "title": "컨셉원 울라이크 나일론 후드 다운",
+        "productKey": "conceptone-woollike-down",
+        "cat": "의류",
+        "price": 84100,
+        "origPrice": 120000,
+        "prevLow": 84100,
+        "currency": "KRW",
+        "isOverseas": false,
+        "shop": "공식홈페이지",
+        "source": "뽐뿌 국내",
+        "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757593",
+        "postedAt": "12/19 04:53",
+        "verdict": "avg",
+        "score": 45,
+        "status": "live",
+        "reasons": [
+          "기본적인 디자인의 오리털 후드 다운 패딩",
+          "중복 쿠폰 적용으로 합리적인 가격대"
+        ],
+        "cons": [
+          "타운용에 가까운 디자인으로 백패킹용 전문 아웃도어 의류로는 아쉬움",
+          "보유 중인 몽벨 다운팬츠 및 헤비 다운류와 용도가 겹침 (-30점 감점)"
+        ],
+        "hist": [
+          120000,
+          84100
+        ]
+      },
       {
         "id": "ppom-757546",
         "title": "충전식 손난로 보조배터리 5000mAh",
@@ -1701,93 +1790,6 @@
           64.16,
           32.65
         ]
-      },
-      {
-        "id": "ppomppu-756084",
-        "title": "[롯데백화점] 하이드로겐 백패킹 트레킹 하이킹 배낭 엘리먼트35",
-        "productKey": "hydrogen-element35",
-        "cat": "배낭·수납",
-        "price": 60100,
-        "origPrice": 80000,
-        "prevLow": 60100,
-        "currency": "KRW",
-        "isOverseas": false,
-        "shop": "롯데백화점",
-        "source": "뽐뿌 국내",
-        "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756084",
-        "postedAt": "12/12 17:32",
-        "verdict": "low",
-        "score": 65,
-        "status": "live",
-        "reasons": [
-          "35~40L 용량의 경량 백패킹 및 트레킹용 배낭 특가",
-          "외부 포켓 적용으로 수납성 우수"
-        ],
-        "cons": [
-          "유저가 이미 55L, 100L, 미니2 등 다양한 배낭을 보유 중이라 중복 용도일 수 있음"
-        ],
-        "hist": [
-          80000,
-          60100
-        ]
-      },
-      {
-        "id": "item-hotpack-01",
-        "title": "[네이버] 칸투칸 핫팩 대형 165g 50개",
-        "productKey": "k2칸투칸-대형핫팩165g",
-        "cat": "동계용품",
-        "price": 19900,
-        "origPrice": 25000,
-        "prevLow": 19900,
-        "currency": "KRW",
-        "isOverseas": false,
-        "shop": "네이버",
-        "source": "뽐뿌 국내",
-        "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756050",
-        "postedAt": "12/12 11:59",
-        "verdict": "low",
-        "score": 85,
-        "status": "live",
-        "reasons": [
-          "동계 백패킹 필수 소모품인 165g 대형 핫팩 가성비 딜",
-          "무료 배송 및 알림 쿠폰 적용가 혜택"
-        ],
-        "cons": [
-          "부피와 무게가 있어 무게 제한이 빡빡한 초경량 백패킹용으로는 신중 선택"
-        ],
-        "hist": [
-          25000,
-          19900
-        ]
-      },
-      {
-        "id": "src-756041",
-        "title": "아이더 라벨르 남성 윈드스토퍼 캐시미어 미들 코트 구스다운자켓",
-        "productKey": "eider-labelle-down",
-        "cat": "의류",
-        "price": 174460,
-        "origPrice": 250000,
-        "prevLow": 180000,
-        "currency": "KRW",
-        "isOverseas": false,
-        "shop": "지마켓",
-        "source": "뽐뿌 국내",
-        "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756041",
-        "postedAt": "12/12 10:21",
-        "verdict": "low",
-        "score": 65,
-        "status": "live",
-        "reasons": [
-          "고어텍스 윈드스토퍼 적용으로 방풍성 우수",
-          "캐시미어 소재 혼방 및 구스다운 충전재"
-        ],
-        "cons": [
-          "블랙 컬러는 100 사이즈만 남아있어 188cm/90kg 스펙에는 작을 수 있음"
-        ],
-        "hist": [
-          250000,
-          174460
-        ]
       }
     ]
   },
@@ -2285,5 +2287,5 @@
       }
     ]
   },
-  "updatedAt": "2026-12-19 13:33 KST"
+  "updatedAt": "2026-12-19 15:40 KST"
 }
