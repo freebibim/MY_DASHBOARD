@@ -857,8 +857,95 @@
     }
   ],
   "deals": {
-    "lastRunAt": "2026-12-20 05:27",
+    "lastRunAt": "2026-12-20 07:24",
     "items": [
+      {
+        "id": "sd-20558592",
+        "title": "롯지 미국 250주년 기념 무쇠팬 10.25인치",
+        "productKey": "lodge-cast-iron-10.25",
+        "cat": "취사·식수",
+        "price": 14.95,
+        "origPrice": 25.0,
+        "prevLow": 14.95,
+        "currency": "USD",
+        "isOverseas": true,
+        "shop": "아마존",
+        "source": "Slickdeals(해외)",
+        "url": "https://slickdeals.net/f/20558592-lodge-pre-seasoned-cast-iron-skillet-10-25-inches-usa-icons-15-or-12-inches-spacious-skies-16",
+        "postedAt": "12/19 21:50",
+        "verdict": "low",
+        "score": 85,
+        "status": "live",
+        "reasons": [
+          "캠핑 및 화로대 요리에 활용하기 좋은 250주년 기념 한정판 무쇠팬",
+          "역대 최저가 수준인 14.95달러 특가"
+        ],
+        "cons": [
+          "무쇠팬 특성상 무게가 나가며 시즈닝 관리가 필요함"
+        ],
+        "hist": [
+          25.0,
+          14.95
+        ]
+      },
+      {
+        "id": "sd-20560173",
+        "title": "노스페이스 버클리 필드 백",
+        "productKey": "tnf-berkeley-field-bag",
+        "cat": "배낭·수납",
+        "price": 23.5,
+        "origPrice": 39.0,
+        "prevLow": 23.5,
+        "currency": "USD",
+        "isOverseas": true,
+        "shop": "아마존",
+        "source": "Slickdeals(해외)",
+        "url": "https://slickdeals.net/f/20560173-the-north-face-berkeley-field-bag-timber-tan-tnf-black-23-48-free-shipping-w-prime-or-on-35",
+        "postedAt": "12/19 20:07",
+        "verdict": "low",
+        "score": 80,
+        "status": "live",
+        "reasons": [
+          "5L 용량으로 일상 및 가벼운 아웃도어 활동에 유용한 크로스백",
+          "정가 대비 대폭 할인된 23.50달러"
+        ],
+        "cons": [
+          "대형 백팩류가 아니므로 본격적인 등산용으로는 부적합"
+        ],
+        "hist": [
+          39.0,
+          23.5
+        ]
+      },
+      {
+        "id": "sd-20560137",
+        "title": "노스페이스 제스터 크로스바디 슬링 백 2.3L",
+        "productKey": "tnf-jester-crossbody",
+        "cat": "배낭·수납",
+        "price": 17.7,
+        "origPrice": 30.0,
+        "prevLow": 17.7,
+        "currency": "USD",
+        "isOverseas": true,
+        "shop": "아마존",
+        "source": "Slickdeals(해외)",
+        "url": "https://slickdeals.net/f/20560137-the-north-face-jester-2-3l-crossbody-sling-bag-various-colors-from-17-68-free-shipping-w-prime-or-on-35",
+        "postedAt": "12/19 21:37",
+        "verdict": "low",
+        "score": 78,
+        "status": "live",
+        "reasons": [
+          "가볍게 휴대하기 좋은 2.3L 슬링백",
+          "17달러대 우수한 가성비"
+        ],
+        "cons": [
+          "수납 공간이 협소함"
+        ],
+        "hist": [
+          30.0,
+          17.7
+        ]
+      },
       {
         "id": "src-20560173",
         "title": "노스페이스 버클리 필드 백 5L (팀버 탠/TNF 블랙)",
@@ -1787,93 +1874,6 @@
           15000,
           11500
         ]
-      },
-      {
-        "id": "ppomppu-756212",
-        "title": "[롯데온] 네파 남녀 아르테 미드 시그니처 구스다운",
-        "productKey": "nepa-arte-mid-down",
-        "cat": "의류",
-        "price": 183600,
-        "origPrice": 250000,
-        "prevLow": 190000,
-        "currency": "KRW",
-        "isOverseas": false,
-        "shop": "롯데온",
-        "source": "뽐뿌 국내",
-        "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756212",
-        "postedAt": "12/13 12:42",
-        "verdict": "low",
-        "score": 52,
-        "status": "live",
-        "reasons": [
-          "겨울철 아웃도어 및 일상용으로 활용하기 좋은 구스다운 미드 기장 특가",
-          "롯데백화점 판매 상품으로 정품 신뢰도 높음"
-        ],
-        "cons": [
-          "백패킹용으로는 부피와 무게가 다소 나갈 수 있음"
-        ],
-        "hist": [
-          250000,
-          183600
-        ]
-      },
-      {
-        "id": "ppomppu-756192",
-        "title": "[롯데온] 블랙야크 25FW 남녀공용 경량 구스다운 후디 파르밧 다운자켓",
-        "productKey": "blackyak-parvat-down",
-        "cat": "의류",
-        "price": 93130,
-        "origPrice": 150000,
-        "prevLow": 95000,
-        "currency": "KRW",
-        "isOverseas": false,
-        "shop": "롯데온",
-        "source": "뽐뿌 국내",
-        "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756192",
-        "postedAt": "12/13 10:57",
-        "verdict": "low",
-        "score": 85,
-        "status": "live",
-        "reasons": [
-          "겨울철 아웃도어 활동에 유용한 경량 구스다운 후디 특가",
-          "동계 미들레이어 및 가벼운 아우터로 활용도 높음"
-        ],
-        "cons": [
-          "사이즈 재고 유무 확인 필요"
-        ],
-        "hist": [
-          150000,
-          93130
-        ]
-      },
-      {
-        "id": "ppomppu-756188",
-        "title": "[지마켓] 아이더 남여공용 푸퍼 다운자켓",
-        "productKey": "eider-puffer-down",
-        "cat": "의류",
-        "price": 100820,
-        "origPrice": 160000,
-        "prevLow": 110000,
-        "currency": "KRW",
-        "isOverseas": false,
-        "shop": "G마켓",
-        "source": "뽐뿌 국내",
-        "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756188",
-        "postedAt": "12/13 10:37",
-        "verdict": "low",
-        "score": 80,
-        "status": "live",
-        "reasons": [
-          "추운 날씨 보온성을 높여주는 덕다운 푸퍼 자켓",
-          "합리적인 가격대의 겨울 아웃도어 의류"
-        ],
-        "cons": [
-          "덕다운 소재로 구스다운에 비해 무게가 약간 더 나갈 수 있음"
-        ],
-        "hist": [
-          160000,
-          100820
-        ]
       }
     ]
   },
@@ -2371,5 +2371,5 @@
       }
     ]
   },
-  "updatedAt": "2026-12-20 05:55 KST"
+  "updatedAt": "2026-12-20 07:24 KST"
 }
