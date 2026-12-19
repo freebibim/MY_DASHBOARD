@@ -1,6 +1,90 @@
 {
   "youtube": [
     {
+      "date": "2026-12-20",
+      "label": "12/20 (일)",
+      "intro": "출근길에 귀로 듣기 좋은 과학, 테크, 인문 및 토크 콘텐츠 모음입니다.",
+      "items": [
+        {
+          "vid": "dtda_S2AooQ",
+          "title": "AI 거품, 숫자 5개로 보면 다릅니다",
+          "channel": "트렌드 해설소",
+          "cat": "tech",
+          "dur": "3:55",
+          "durMin": 4,
+          "pub": "3일 전",
+          "screenRec": false,
+          "why": "AI 트렌드의 핵심 숫자를 짧고 명확하게 짚어주어 출근길 가볍게 듣기 좋습니다."
+        },
+        {
+          "vid": "gy2qZEafJcc",
+          "title": "100만 분의 1초가 300m 차이를 만드는 이유 | 우리가 쓰는 시간의 비밀 | 안될과학 오리지널 다큐멘터리 | 극한의 과학자들 | 한국표준과학연구원",
+          "channel": "안될과학 Unrealscience",
+          "cat": "science",
+          "dur": "21:04",
+          "durMin": 21,
+          "pub": "2주 전",
+          "screenRec": false,
+          "why": "시간과 측정의 과학적 의미를 깊이 있게 다뤄 몰입감 있게 청취할 수 있습니다."
+        },
+        {
+          "vid": "MDbAM2JNTHQ",
+          "title": "우주에서 길을 잃으면 왜 돌아올 수 없을까? 아무도 예상하지 못한 우주의 무서운 비밀 | 과학상식",
+          "channel": "과학미스터리",
+          "cat": "science",
+          "dur": "28:04",
+          "durMin": 28,
+          "pub": "2주 전",
+          "screenRec": false,
+          "why": "우주 미스터리를 흥미진진한 내레이션으로 풀어내어 귀로 듣기 제격입니다."
+        },
+        {
+          "vid": "wc8IGVn_bBI",
+          "title": "제임스웹과는 또 다른 경이로움! 로먼 우주망원경, 드디어 첫 이미지 공개! NASA 생중계 하이라이트",
+          "channel": "안될과학 Unrealscience",
+          "cat": "science",
+          "dur": "9:07",
+          "durMin": 9,
+          "pub": "11일 전",
+          "screenRec": false,
+          "why": "최신 천문학 이슈를 간결한 설명과 함께 오디오로 즐길 수 있습니다."
+        },
+        {
+          "vid": "fd-U1WUtND4",
+          "title": "외계문명도 넘지 못하는 우주의 벽… 보이는 은하에 영원히 갈 수 없는 이유 | 우주의 비밀",
+          "channel": "미지의 우주",
+          "cat": "science",
+          "dur": "44:09",
+          "durMin": 44,
+          "pub": "3주 전",
+          "screenRec": false,
+          "why": "광활한 우주에 대한 지적 호기심을 자극하는 깊이 있는 과학 다큐멘터리입니다."
+        },
+        {
+          "vid": "xg3lHjFlVCU",
+          "title": "연개소문, 그는 고구려의 영웅인가 역적인가 | 설민석의 문무 2부",
+          "channel": "설민석 Seol Min Seok",
+          "cat": "human",
+          "dur": "29:18",
+          "durMin": 29,
+          "pub": "2주 전",
+          "screenRec": false,
+          "why": "흡입력 있는 역사 스토리텔링으로 출근길 지루할 틈을 주지 않습니다."
+        },
+        {
+          "vid": "0O3iq2h_0VI",
+          "title": "둠스데이 보기 전 최고의 선택",
+          "channel": "침착맨",
+          "cat": "talk",
+          "dur": "3:44:20",
+          "durMin": 224,
+          "pub": "4일 전",
+          "screenRec": false,
+          "why": "편안하고 유쾌한 토크를 긴 시간 동안 여유롭게 들을 수 있는 오디오 콘텐츠입니다."
+        }
+      ]
+    },
+    {
       "date": "2026-12-19",
       "label": "12/19 (토)",
       "intro": "출근길에 가볍게 귀로 듣기 좋은 아웃도어, 기술, 토크 콘텐츠 5편입니다.",
@@ -2287,5 +2371,5 @@
       }
     ]
   },
-  "updatedAt": "2026-12-20 05:27 KST"
+  "updatedAt": "2026-12-20 05:55 KST"
 }
