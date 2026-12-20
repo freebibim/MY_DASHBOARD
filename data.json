@@ -857,8 +857,124 @@
     }
   ],
   "deals": {
-    "lastRunAt": "2026-12-20 07:24",
+    "lastRunAt": "2026-12-20 09:37",
     "items": [
+      {
+        "id": "deal-757671",
+        "title": "[지마켓] ROKA 기모 후리스 집업",
+        "productKey": "roka-fleece-zipup",
+        "cat": "의류",
+        "price": 24610,
+        "origPrice": 35000,
+        "prevLow": 24000,
+        "currency": "KRW",
+        "isOverseas": false,
+        "shop": "G마켓",
+        "source": "뽐뿌 국내",
+        "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757671",
+        "postedAt": "12/19 15:21",
+        "verdict": "near",
+        "score": 45,
+        "status": "live",
+        "reasons": [
+          "겨울철 야외활동용 기모 후리스 가성비 가격",
+          "무료배송 혜택"
+        ],
+        "cons": [
+          "보유 중인 플리스 및 미드레이어 의류와 용도가 겹칠 수 있음"
+        ],
+        "hist": [
+          35000,
+          24610
+        ]
+      },
+      {
+        "id": "deal-127012",
+        "title": "[아마존] 롯지 미국 250주년 기념 무쇠팬 10.25인치",
+        "productKey": "lodge-cast-iron-1025",
+        "cat": "취사·식수",
+        "price": 14.95,
+        "origPrice": 25.0,
+        "prevLow": 14.95,
+        "currency": "USD",
+        "isOverseas": true,
+        "shop": "아마존",
+        "source": "뽐뿌 해외",
+        "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu4&no=127012",
+        "postedAt": "12/19 15:35",
+        "verdict": "low",
+        "score": 60,
+        "status": "live",
+        "reasons": [
+          "미국 250주년 기념 에디션 무쇠팬 역대급 할인가",
+          "캠핑 및 오토캠핑 그리들/팬으로 활용도 높음"
+        ],
+        "cons": [
+          "무쇠팬 특성상 무게가 나가 백패킹용으로는 부적합"
+        ],
+        "hist": [
+          25.0,
+          14.95
+        ]
+      },
+      {
+        "id": "deal-20560173",
+        "title": "[아마존] 5L 노스페이스 버클리 필드 백",
+        "productKey": "tnf-berkeley-field-bag",
+        "cat": "배낭·수납",
+        "price": 23.48,
+        "origPrice": 35.0,
+        "prevLow": 23.48,
+        "currency": "USD",
+        "isOverseas": true,
+        "shop": "아마존",
+        "source": "Slickdeals(해외)",
+        "url": "https://slickdeals.net/f/20560173-the-north-face-berkeley-field-bag-timber-tan-tnf-black-23-48-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+        "postedAt": "12/19 20:07",
+        "verdict": "low",
+        "score": 65,
+        "status": "live",
+        "reasons": [
+          "노스페이스 크로스백/슬링백 인기 모델 할인",
+          "일상 및 가벼운 아웃도어 서브백으로 우수"
+        ],
+        "cons": [
+          "본격적인 등산 및 백패킹 메인 장비로는 활용도 낮음"
+        ],
+        "hist": [
+          35.0,
+          23.48
+        ]
+      },
+      {
+        "id": "deal-20560137",
+        "title": "[아마존] 2.3L 노스페이스 제스터 크로스바디 슬링 백",
+        "productKey": "tnf-jester-sling-bag",
+        "cat": "배낭·수납",
+        "price": 17.68,
+        "origPrice": 30.0,
+        "prevLow": 17.68,
+        "currency": "USD",
+        "isOverseas": true,
+        "shop": "아마존",
+        "source": "Slickdeals(해외)",
+        "url": "https://slickdeals.net/f/20560137-2-3l-the-north-face-jester-crossbody-sling-bag-lemon-mist-pear-17-70-more?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+        "postedAt": "12/19 21:37",
+        "verdict": "low",
+        "score": 60,
+        "status": "live",
+        "reasons": [
+          "노스페이스 소형 슬링백 가성비 좋은 가격대",
+          "가벼운 산책이나 여행용 서브 백으로 적합"
+        ],
+        "cons": [
+          "용량이 작아 아웃도어 본품으로는 제한적"
+        ],
+        "hist": [
+          30.0,
+          17.68
+        ]
+      },
       {
         "id": "sd-20558592",
         "title": "롯지 미국 250주년 기념 무쇠팬 10.25인치",
@@ -1758,122 +1874,6 @@
           50000,
           36270
         ]
-      },
-      {
-        "id": "nepa-family-sale-2026",
-        "title": "[공홈] 네파 시크릿 패밀리세일전 ~90% (다운 아우터 등)",
-        "productKey": "nepa-down-outer",
-        "cat": "의류",
-        "price": 40100,
-        "origPrice": 200000,
-        "prevLow": 45000,
-        "currency": "KRW",
-        "isOverseas": false,
-        "shop": "네파 공홈",
-        "source": "뽐뿌 국내",
-        "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756264",
-        "postedAt": "12/14 01:06",
-        "verdict": "low",
-        "score": 85,
-        "status": "live",
-        "reasons": [
-          "패밀리세일 90% 할인으로 가격 진입 장벽이 매우 낮음",
-          "동계용 다운 아우터류를 저렴하게 확보할 수 있는 기회"
-        ],
-        "cons": [
-          "시크릿 코드 입력(NEPA2026) 필요 및 재고 조기 품절 가능성"
-        ],
-        "hist": [
-          200000,
-          40100
-        ]
-      },
-      {
-        "id": "ppom-756212",
-        "title": "네파 남녀 아르테 미드 시그니처 구스다운",
-        "productKey": "nepa-arte-mid",
-        "cat": "의류",
-        "price": 183600,
-        "origPrice": 350000,
-        "prevLow": 190000,
-        "currency": "KRW",
-        "isOverseas": false,
-        "shop": "롯데온",
-        "source": "뽐뿌 국내",
-        "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756212",
-        "postedAt": "12/13 12:42",
-        "verdict": "low",
-        "score": 85,
-        "status": "live",
-        "reasons": [
-          "겨울철 아웃도어 및 일상용으로 활용하기 좋은 구스다운 딜",
-          "롯데백화점 정품 상품으로 합리적인 가격"
-        ],
-        "cons": [
-          "사이즈 재고 확인 필요"
-        ],
-        "hist": [
-          350000,
-          183600
-        ]
-      },
-      {
-        "id": "ppom-756211",
-        "title": "아디다스 남성 소프트 피치 기모 웜웨어 세트 1+1",
-        "productKey": "adidas-warmware-1plus1",
-        "cat": "의류",
-        "price": 48600,
-        "origPrice": 90000,
-        "prevLow": 50000,
-        "currency": "KRW",
-        "isOverseas": false,
-        "shop": "CJ온스타일",
-        "source": "뽐뿌 국내",
-        "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756211",
-        "postedAt": "12/13 12:28",
-        "verdict": "low",
-        "score": 82,
-        "status": "live",
-        "reasons": [
-          "동계 베이스레이어 및 이너로 활용하기 좋은 기모 웜웨어 1+1 구성",
-          "세트당 2만원대의 뛰어난 가성비"
-        ],
-        "cons": [
-          "보유 중인 기능성 내의와 용도가 겹칠 수 있음"
-        ],
-        "hist": [
-          90000,
-          48600
-        ]
-      },
-      {
-        "id": "ppom-756216",
-        "title": "송병장 대용량 핫팩 150G 30개",
-        "productKey": "songbyungjang-hotpack-150g",
-        "cat": "동계용품",
-        "price": 11500,
-        "origPrice": 15000,
-        "prevLow": 11500,
-        "currency": "KRW",
-        "isOverseas": false,
-        "shop": "지마켓",
-        "source": "뽐뿌 국내",
-        "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756216",
-        "postedAt": "12/13 13:17",
-        "verdict": "low",
-        "score": 88,
-        "status": "live",
-        "reasons": [
-          "동계 백패킹 및 야외 활동 시 필수 소모품인 대용량 핫팩",
-          "개당 383원 수준으로 매우 저렴한 가격"
-        ],
-        "cons": [
-          "무게가 나가는 소모품으로 백패킹 시 수량 조절 필요"
-        ],
-        "hist": [
-          15000,
-          11500
-        ]
       }
     ]
   },
@@ -2371,5 +2371,5 @@
       }
     ]
   },
-  "updatedAt": "2026-12-20 07:24 KST"
+  "updatedAt": "2026-12-20 09:37 KST"
 }
