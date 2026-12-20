@@ -857,8 +857,66 @@
     }
   ],
   "deals": {
-    "lastRunAt": "2026-12-20 17:36",
+    "lastRunAt": "2026-12-20 19:27",
     "items": [
+      {
+        "id": "src-127012",
+        "title": "[아마존] 롯지 미국 250주년 기념 무쇠팬 10.25인치",
+        "productKey": "lodge-250th-skillet-10.25",
+        "cat": "취사·식수",
+        "price": 14.95,
+        "origPrice": 19.64,
+        "prevLow": 14.95,
+        "currency": "USD",
+        "isOverseas": true,
+        "shop": "아마존",
+        "source": "뽐뿌 해외",
+        "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu4&no=127012",
+        "postedAt": "12/19 15:35",
+        "verdict": "low",
+        "score": 65,
+        "status": "live",
+        "reasons": [
+          "캠핑 및 야외 화로대 조리에 유용한 롯지 250주년 기념 무쇠팬 특가",
+          "현지가 $14.95로 역대급 가성비"
+        ],
+        "cons": [
+          "무쇠팬 특성상 무게가 나가며 시즈닝 등 별도 관리가 필요함"
+        ],
+        "hist": [
+          19.64,
+          14.95
+        ]
+      },
+      {
+        "id": "src-20560173",
+        "title": "노스페이스 버클리 필드 백 5L",
+        "productKey": "thenorthface-berkeley-field-bag-5l",
+        "cat": "배낭·수납",
+        "price": 23.48,
+        "origPrice": 35.0,
+        "prevLow": 23.48,
+        "currency": "USD",
+        "isOverseas": true,
+        "shop": "아마존",
+        "source": "Slickdeals(해외)",
+        "url": "https://slickdeals.net/f/20560173-the-north-face-berkeley-field-bag-timber-tan-tnf-black-23-48-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+        "postedAt": "12/19 20:07",
+        "verdict": "low",
+        "score": 72,
+        "status": "live",
+        "reasons": [
+          "가벼운 아웃도어 활동이나 일상용으로 좋은 노스페이스 5L 크로스백",
+          "현지가 $23.48 무배 조건으로 부담 없는 가격"
+        ],
+        "cons": [
+          "배낭이나 대형 백팩이 아닌 소형 크로스/필드 백 용도"
+        ],
+        "hist": [
+          35.0,
+          23.48
+        ]
+      },
       {
         "id": "ppomppu-757751",
         "title": "콜롬비아 인터체인지 3IN1 방수 자켓 WE6198",
@@ -1203,35 +1261,6 @@
         "hist": [
           30.0,
           17.7
-        ]
-      },
-      {
-        "id": "src-20560173",
-        "title": "노스페이스 버클리 필드 백 5L (팀버 탠/TNF 블랙)",
-        "productKey": "thenorthface-berkeleyfieldbag",
-        "cat": "배낭·수납",
-        "price": 23.48,
-        "origPrice": 35.0,
-        "prevLow": 25.0,
-        "currency": "USD",
-        "isOverseas": true,
-        "shop": "Amazon",
-        "source": "Slickdeals(해외)",
-        "url": "https://slickdeals.net/f/20560173-the-north-face-berkeley-field-bag-timber-tan-tnf-black-23-48-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-        "postedAt": "12/19 20:07",
-        "verdict": "low",
-        "score": 75,
-        "status": "live",
-        "reasons": [
-          "노스페이스 5L 컴팩트 필드백 할인 특가",
-          "가볍게 수납하기 좋은 데일리 및 아웃도어 서브 백"
-        ],
-        "cons": [
-          "배낭이나 대형 수납 용도가 아닌 소형 파우치급"
-        ],
-        "hist": [
-          35.0,
-          23.48
         ]
       },
       {
@@ -1843,35 +1872,6 @@
           0,
           0
         ]
-      },
-      {
-        "id": "deal-757007",
-        "title": "아이더 남성 릿지 푸퍼 후디 다운자켓",
-        "productKey": "eider-ridge-puffer-down",
-        "cat": "의류",
-        "price": 153050,
-        "origPrice": 200000,
-        "prevLow": 160000,
-        "currency": "KRW",
-        "isOverseas": false,
-        "shop": "G마켓",
-        "source": "뽐뿌 국내",
-        "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757007",
-        "postedAt": "12/16 09:20",
-        "verdict": "low",
-        "score": 65,
-        "status": "live",
-        "reasons": [
-          "겨울철 아웃도어 활동에 유용한 숏패딩 형태의 다운 자켓 특가",
-          "후드 탈부착 가능하여 활용도 높음"
-        ],
-        "cons": [
-          "동계 백패킹용 고기능성 다운으로는 보온성이 다소 아쉬울 수 있음"
-        ],
-        "hist": [
-          200000,
-          153050
-        ]
       }
     ]
   },
@@ -2369,5 +2369,5 @@
       }
     ]
   },
-  "updatedAt": "2026-12-20 17:36 KST"
+  "updatedAt": "2026-12-20 19:27 KST"
 }
