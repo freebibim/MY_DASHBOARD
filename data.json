@@ -857,8 +857,37 @@
     }
   ],
   "deals": {
-    "lastRunAt": "2026-12-21 21:49",
+    "lastRunAt": "2026-12-22 01:40",
     "items": [
+      {
+        "id": "ppomppu4-127012",
+        "title": "롯지 미국 250주년 기념 무쇠팬 10.25인치",
+        "productKey": "lodge-250th-skillet-10.25",
+        "cat": "취사·식수",
+        "price": 14.95,
+        "origPrice": 19.64,
+        "prevLow": 14.95,
+        "currency": "USD",
+        "isOverseas": true,
+        "shop": "아마존",
+        "source": "뽐뿌 해외",
+        "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu4&no=127012",
+        "postedAt": "12/19 15:35",
+        "verdict": "low",
+        "score": 65,
+        "status": "live",
+        "reasons": [
+          "캠핑용 무쇠 그리들/팬으로 활용하기 좋은 250주년 기념 모델",
+          "역대 최저가 수준의 매력적인 현지가"
+        ],
+        "cons": [
+          "무쇠팬 특성상 무게가 나가며 시즈닝 등 별도 관리가 필요함"
+        ],
+        "hist": [
+          19.64,
+          14.95
+        ]
+      },
       {
         "id": "ppomppu-758054",
         "title": "나이키 ACG 써마 핏 후드 재킷",
@@ -1841,36 +1870,6 @@
           0,
           0
         ]
-      },
-      {
-        "id": "slickdeals-20540667",
-        "title": "Woot! STANLEY & Hydro Flask 32-Oz Hydro Flask Water Bottle",
-        "productKey": "hydroflask-32oz",
-        "cat": "취사·식수",
-        "price": 15.99,
-        "origPrice": 45.0,
-        "prevLow": 18.0,
-        "currency": "USD",
-        "isOverseas": true,
-        "shop": "Woot",
-        "source": "Slickdeals(해외)",
-        "url": "https://slickdeals.net/f/20540667-woot-stanley-hydro-flask-cups-32oz-hydro-flask-bottle-pink-15-99-more-f-s-with-prime?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-        "postedAt": "12/17 05:37",
-        "verdict": "low",
-        "score": 85,
-        "status": "live",
-        "reasons": [
-          "하이드로 플라스크 32온스 대용량 보틀 특가",
-          "아웃도어 및 캠핑용 수스 텀블러로 최적"
-        ],
-        "cons": [
-          "색상(핑크 등) 제한적",
-          "미국 배대지 이용 필요"
-        ],
-        "hist": [
-          45.0,
-          15.99
-        ]
       }
     ]
   },
@@ -2608,5 +2607,5 @@
       }
     ]
   },
-  "updatedAt": "2026-12-21 23:47 KST"
+  "updatedAt": "2026-12-22 01:41 KST"
 }
