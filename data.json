@@ -1,6 +1,57 @@
 {
   "youtube": [
     {
+      "date": "2026-12-23",
+      "label": "12/23 (화)",
+      "intro": "최신 등산 장비 리뷰와 AI 기술 트렌드를 출근길에 가볍게 들어보세요.",
+      "items": [
+        {
+          "vid": "uBGOnOgtihI",
+          "title": "아크테릭스등산화 컨실트렉부츠 / 코오롱스포츠 등산바지 위고팬츠. 실사용리뷰.",
+          "channel": "배부른등산가",
+          "cat": "outdoor",
+          "dur": "6:15",
+          "durMin": 6,
+          "pub": "3주 전",
+          "screenRec": true,
+          "why": "등산 장비 실물 확인이 필요해 (주말에 화면으로 보기 좋아요)"
+        },
+        {
+          "vid": "grjHLFHl_Dw",
+          "title": "아크테릭스 프로톤 vs 아톰 | 당신에게 진짜 필요한 재킷은?",
+          "channel": "Outside.co.uk",
+          "cat": "outdoor",
+          "dur": "13:19",
+          "durMin": 13,
+          "pub": "1일 전",
+          "screenRec": false,
+          "why": "아웃도어 재킷 비교 분석을 귀로 편하게 들을 수 있습니다."
+        },
+        {
+          "vid": "0b8qKdBG1Bw",
+          "title": "[기술 업데이트] 카메라로 보면서 대답한다… 챗GPT 라이브 등장 | 구글 헬륨·메타 글리머까지 같은 날 새 AI 3종 최신화 업데이트",
+          "channel": "TECH PULSE - 기술로 읽는 미래",
+          "cat": "tech",
+          "dur": "6:09",
+          "durMin": 6,
+          "pub": "11시간 전",
+          "screenRec": false,
+          "why": "최신 AI 기술 동향을 빠르게 파악할 수 있는 해설 콘텐츠입니다."
+        },
+        {
+          "vid": "J-clc8ZY6MA",
+          "title": "피클 AI, 이렇게 시키면 절반만 해 옵니다 (따라 치는 꿀팁 10가지)",
+          "channel": "AI신사",
+          "cat": "tech",
+          "dur": "8:52",
+          "durMin": 9,
+          "pub": "10시간 전",
+          "screenRec": false,
+          "why": "AI 활용 팁을 실용적으로 배울 수 있는 강의형 영상입니다."
+        }
+      ]
+    },
+    {
       "date": "2026-12-22",
       "label": "12/22 (화)",
       "intro": "출근길에 귀로 듣기 좋은 아웃도어, 테크, 인문학, 시사 뉴스 등 알찬 7개 분야 추천 목록입니다.",
@@ -2703,5 +2754,5 @@
       }
     ]
   },
-  "updatedAt": "2026-12-23 05:36 KST"
+  "updatedAt": "2026-12-23 06:07 KST"
 }
