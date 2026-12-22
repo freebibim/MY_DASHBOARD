@@ -941,64 +941,67 @@
     }
   ],
   "deals": {
-    "lastRunAt": "2026-12-22 23:44",
+    "lastRunAt": "2026-12-23 03:40",
     "items": [
       {
         "id": "sd-20570535",
-        "title": "아디다스 테렉스 스카이체이서 AX5 여성용 하이킹화",
+        "title": "아디다스 테렉스 스카이체이서 AX5 등산화",
         "productKey": "adidas-terrex-skychaser-ax5",
         "cat": "신발",
         "price": 35.0,
         "origPrice": 50.0,
-        "prevLow": 35.0,
+        "prevLow": 38.0,
         "currency": "USD",
         "isOverseas": true,
         "shop": "adidas",
         "source": "Slickdeals(해외)",
-        "url": "https://slickdeals.net/f/20570535-adidas-terrex-skychaser-ax5-hiking-shoes-beige-grey-two-tent-green-35-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+        "url": "https://slickdeals.net/f/20570535-adidas-terrex-skychaser-ax5-hiking-shoes-beige-grey-two-tent-green-35-free-shipping",
         "postedAt": "12/22 04:35",
         "verdict": "low",
-        "score": 65,
+        "score": 82,
         "status": "live",
         "reasons": [
-          "할인 코드 적용 시 $35 초특가",
-          "무료 배송 혜택 포함"
+          "홀리데이 프로모션 쿠폰 적용으로 35달러 역대급 가성비",
+          "견고한 접지력과 내구성을 갖춘 아웃도어 하이킹 슈즈"
         ],
         "cons": [
-          "여성용 모델 및 제한된 사이즈",
-          "사용자 발 사이즈(290mm)와 맞지 않음"
+          "사이즈 재고가 제한적임",
+          "해외 직구 상품으로 국내 배송 기간 소요"
         ],
         "hist": [
           50.0,
+          38.0,
           35.0
         ]
       },
       {
         "id": "sd-20567232",
-        "title": "코토팍시 남성 레플레토 650 필파워 다운 푸퍼 자켓",
+        "title": "코토박시 레플레토 650 필파워 다운 푸퍼 자켓",
         "productKey": "cotopaxi-repleto-down-jacket",
         "cat": "의류",
         "price": 52.47,
         "origPrice": 120.0,
-        "prevLow": 52.47,
+        "prevLow": 60.0,
         "currency": "USD",
         "isOverseas": true,
         "shop": "Nordstrom Rack",
         "source": "Slickdeals(해외)",
-        "url": "https://slickdeals.net/f/20567232-cotopaxi-men-s-repleto-650-fill-power-down-puffer-jacket-2-colors-size-l-xl-xxl-52-47-free-shipping-on-89?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+        "url": "https://slickdeals.net/f/20567232-cotopaxi-men-s-repleto-650-fill-power-down-puffer-jacket-2-colors-size-l-xl-xxl-52-47-free-shipping-on-89",
         "postedAt": "12/22 00:01",
         "verdict": "low",
         "score": 85,
         "status": "live",
         "reasons": [
-          "650 필파워 다운 자켓 역대급 할인가 $52.47",
-          "사용자 상의 사이즈(110/L)에 부합하는 L 사이즈 재고 있음"
+          "650 필파워 구스다운 자켓을 50달러대 파격 할인",
+          "동계 아웃도어 레이어링 및 일상용으로 활용도 높음"
         ],
         "cons": [
-          "미국내 배송비 절감을 위해 추가 합배송 필요할 수 있음"
+          "L, XL, XXL 등 큰 사이즈 위주로 남음",
+          "배대지 이용 필요"
         ],
         "hist": [
           120.0,
+          60.0,
           52.47
         ]
       },
@@ -2700,5 +2703,5 @@
       }
     ]
   },
-  "updatedAt": "2026-12-23 01:42 KST"
+  "updatedAt": "2026-12-23 03:40 KST"
 }
