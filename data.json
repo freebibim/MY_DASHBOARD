@@ -941,8 +941,99 @@
     }
   ],
   "deals": {
-    "lastRunAt": "2026-12-22 13:44",
+    "lastRunAt": "2026-12-22 15:52",
     "items": [
+      {
+        "id": "ppomppu-758220",
+        "title": "[무신사] 내셔널지오그래픽 쿠온 아웃포켓 구스다운 N244UDW100",
+        "productKey": "nationalgeographic-kuon-goose-down",
+        "cat": "의류",
+        "price": 156410,
+        "origPrice": 250000,
+        "prevLow": 160000,
+        "currency": "KRW",
+        "isOverseas": false,
+        "shop": "무신사",
+        "source": "뽐뿌 국내",
+        "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758220",
+        "postedAt": "12/22 06:25",
+        "verdict": "low",
+        "score": 75,
+        "status": "live",
+        "reasons": [
+          "동계 아웃도어 및 일상용으로 활용하기 좋은 구스다운 재킷 특가",
+          "페이코 즉시 할인 및 적립금 중복 활용 가능"
+        ],
+        "cons": [
+          "동계 백패킹용 전문 헤비다운으로는 무게감이 다소 있음"
+        ],
+        "hist": [
+          250000,
+          160000,
+          156410
+        ]
+      },
+      {
+        "id": "slickdeals-20570535",
+        "title": "[아디다스] 테렉스 스카이체이서 AX5 여성용 하이킹화",
+        "productKey": "adidas-terrex-skychaser-ax5",
+        "cat": "신발",
+        "price": 35,
+        "origPrice": 50,
+        "prevLow": 45,
+        "currency": "USD",
+        "isOverseas": true,
+        "shop": "아디다스",
+        "source": "Slickdeals(해외)",
+        "url": "https://slickdeals.net/f/20570535-adidas-terrex-skychaser-ax5-hiking-shoes-beige-grey-two-tent-green-35-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+        "postedAt": "12/22 04:35",
+        "verdict": "low",
+        "score": 65,
+        "status": "live",
+        "reasons": [
+          "아디다스 테렉스 라인 하이킹화 특가 ($35)",
+          "무료 배송 혜택 포함"
+        ],
+        "cons": [
+          "여성용 모델 및 제한된 사이즈만 할인 적용",
+          "보유 중인 신발 사이즈(290mm)와 무관한 여성용 제품"
+        ],
+        "hist": [
+          50,
+          45,
+          35
+        ]
+      },
+      {
+        "id": "slickdeals-20567232",
+        "title": "[노드스트롬랙] 코토팍시 멘즈 레플레토 650 필파워 다운 푸퍼 자켓",
+        "productKey": "cotopaxi-repleto-down-jacket",
+        "cat": "의류",
+        "price": 52.47,
+        "origPrice": 120,
+        "prevLow": 60,
+        "currency": "USD",
+        "isOverseas": true,
+        "shop": "Nordstrom Rack",
+        "source": "Slickdeals(해외)",
+        "url": "https://slickdeals.net/f/20567232-cotopaxi-men-s-repleto-650-fill-power-down-puffer-jacket-2-colors-size-l-xl-xxl-52-47-free-shipping-on-89?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+        "postedAt": "12/22 00:01",
+        "verdict": "low",
+        "score": 82,
+        "status": "live",
+        "reasons": [
+          "650 필파워 다운 자켓을 $50대 파격가에 구매 가능",
+          "사용자 상의 스펙(110/US L)에 맞는 L~XXL 사이즈 재고 존재"
+        ],
+        "cons": [
+          "미국내 배송비 무료 조건 맞추기 필요($89 이상)"
+        ],
+        "hist": [
+          120,
+          60,
+          52.47
+        ]
+      },
       {
         "id": "deal-01",
         "title": "[아디다스] 테렉스 스카이체이서 AX5 여성 등산화",
@@ -1871,94 +1962,6 @@
           250000,
           139320
         ]
-      },
-      {
-        "id": "item-20548530",
-        "title": "머렐 맨즈 어질리티 트레일 러닝화",
-        "productKey": "merrell-agility-trail",
-        "cat": "신발",
-        "price": 49.19,
-        "origPrice": 81.99,
-        "prevLow": 50000,
-        "currency": "USD",
-        "isOverseas": true,
-        "shop": "Merrell",
-        "source": "Slickdeals(해외)",
-        "url": "https://slickdeals.net/f/20548530-merrell-men-s-agility-trail-shoe-burlap-or-oolong-49-19-free-shipping-75?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-        "postedAt": "12/18 03:36",
-        "verdict": "low",
-        "score": 75,
-        "status": "live",
-        "reasons": [
-          "유저 신발 사이즈(290mm)에 대응하는 트레일 러닝/하이킹화 특가",
-          "추가 할인 코드 적용으로 가성비 극대화"
-        ],
-        "cons": [
-          "해외 직구 배송 필요"
-        ],
-        "hist": [
-          81.99,
-          49.19
-        ]
-      },
-      {
-        "id": "sd-20548530",
-        "title": "머렐 맨즈 어질리티 트레일 러닝화",
-        "productKey": "merrell-agility-trail",
-        "cat": "신발",
-        "price": 49.19,
-        "origPrice": 81.99,
-        "prevLow": 49.19,
-        "currency": "USD",
-        "isOverseas": true,
-        "shop": "Merrell",
-        "source": "Slickdeals(해외)",
-        "url": "https://slickdeals.net/f/20548530-merrell-men-s-agility-trail-shoe-burlap-or-oolong-49-19-free-shipping-75?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-        "postedAt": "12/18 03:36",
-        "verdict": "low",
-        "score": 65,
-        "status": "live",
-        "reasons": [
-          "코드 적용으로 40% 할인된 합리적인 현지가격",
-          "트레일런닝 및 가벼운 등산에 적합한 아웃도어 신발"
-        ],
-        "cons": [
-          "사이즈(US 11/290mm) 재고 확인 필요",
-          "미국 내 무료배송 조건(75불 이상) 맞추거나 배대지 이용 필요"
-        ],
-        "hist": [
-          81.99,
-          49.19
-        ]
-      },
-      {
-        "id": "deal-stanley-cooler-20261217",
-        "title": "스탠리 올데이 줄리엔느 미니 쿨러 피스타치오",
-        "productKey": "stanley-all-day-julienne-mini-cooler",
-        "cat": "취사·식수",
-        "price": 32,
-        "origPrice": 40,
-        "prevLow": 40,
-        "currency": "USD",
-        "isOverseas": true,
-        "shop": "Stanley",
-        "source": "Slickdeals(해외)",
-        "url": "https://slickdeals.net/f/20545998-10-can-all-day-julienne-mini-cooler-pistachio-32-free-shipping-w-amazon-prime?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-        "postedAt": "12/17 12:37",
-        "verdict": "low",
-        "score": 75,
-        "status": "live",
-        "reasons": [
-          "프로모션 코드 적용하여 정가 대비 할인된 가격",
-          "아웃도어 활동 및 캠핑 시 음료 및 보냉 용도로 적합"
-        ],
-        "cons": [
-          "해외 직구 상품으로 배송 기간 소요"
-        ],
-        "hist": [
-          40,
-          32
-        ]
       }
     ]
   },
@@ -2696,5 +2699,5 @@
       }
     ]
   },
-  "updatedAt": "2026-12-22 13:44 KST"
+  "updatedAt": "2026-12-22 15:53 KST"
 }
