@@ -941,8 +941,67 @@
     }
   ],
   "deals": {
-    "lastRunAt": "2026-12-22 21:46",
+    "lastRunAt": "2026-12-22 23:44",
     "items": [
+      {
+        "id": "sd-20570535",
+        "title": "아디다스 테렉스 스카이체이서 AX5 여성용 하이킹화",
+        "productKey": "adidas-terrex-skychaser-ax5",
+        "cat": "신발",
+        "price": 35.0,
+        "origPrice": 50.0,
+        "prevLow": 35.0,
+        "currency": "USD",
+        "isOverseas": true,
+        "shop": "adidas",
+        "source": "Slickdeals(해외)",
+        "url": "https://slickdeals.net/f/20570535-adidas-terrex-skychaser-ax5-hiking-shoes-beige-grey-two-tent-green-35-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+        "postedAt": "12/22 04:35",
+        "verdict": "low",
+        "score": 65,
+        "status": "live",
+        "reasons": [
+          "할인 코드 적용 시 $35 초특가",
+          "무료 배송 혜택 포함"
+        ],
+        "cons": [
+          "여성용 모델 및 제한된 사이즈",
+          "사용자 발 사이즈(290mm)와 맞지 않음"
+        ],
+        "hist": [
+          50.0,
+          35.0
+        ]
+      },
+      {
+        "id": "sd-20567232",
+        "title": "코토팍시 남성 레플레토 650 필파워 다운 푸퍼 자켓",
+        "productKey": "cotopaxi-repleto-down-jacket",
+        "cat": "의류",
+        "price": 52.47,
+        "origPrice": 120.0,
+        "prevLow": 52.47,
+        "currency": "USD",
+        "isOverseas": true,
+        "shop": "Nordstrom Rack",
+        "source": "Slickdeals(해외)",
+        "url": "https://slickdeals.net/f/20567232-cotopaxi-men-s-repleto-650-fill-power-down-puffer-jacket-2-colors-size-l-xl-xxl-52-47-free-shipping-on-89?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+        "postedAt": "12/22 00:01",
+        "verdict": "low",
+        "score": 85,
+        "status": "live",
+        "reasons": [
+          "650 필파워 다운 자켓 역대급 할인가 $52.47",
+          "사용자 상의 사이즈(110/L)에 부합하는 L 사이즈 재고 있음"
+        ],
+        "cons": [
+          "미국내 배송비 절감을 위해 추가 합배송 필요할 수 있음"
+        ],
+        "hist": [
+          120.0,
+          52.47
+        ]
+      },
       {
         "id": "ppomppu-758349",
         "title": "산야로 국산 액출 강염 버너 6480kal",
@@ -999,65 +1058,6 @@
         "hist": [
           350000,
           161838
-        ]
-      },
-      {
-        "id": "sd-20570535",
-        "title": "아디다스 테렉스 스카이체이서 AX5 등산화",
-        "productKey": "adidas-terrex-skychaser-ax5",
-        "cat": "신발",
-        "price": 35,
-        "origPrice": 50,
-        "prevLow": 45,
-        "currency": "USD",
-        "isOverseas": true,
-        "shop": "Adidas",
-        "source": "Slickdeals(해외)",
-        "url": "https://slickdeals.net/f/20570535-adidas-terrex-skychaser-ax5-hiking-shoes-beige-grey-two-tent-green-35-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-        "postedAt": "12/22 04:35",
-        "verdict": "low",
-        "score": 82,
-        "status": "live",
-        "reasons": [
-          "홀리데이 할인 코드 적용으로 매우 저렴한 하이킹슈즈",
-          "가벼운 산행 및 트레킹에 적합한 접지력과 디자인"
-        ],
-        "cons": [
-          "유저 보유 사이즈(290mm) 기준 잔여 재고 확인 필요",
-          "해외 직구 상품으로 배송 기간 소요"
-        ],
-        "hist": [
-          50,
-          35
-        ]
-      },
-      {
-        "id": "sd-20567232",
-        "title": "코토팍시 레플레토 650 필파워 다운 푸퍼 자켓",
-        "productKey": "cotopaxi-repleto-down-jacket",
-        "cat": "의류",
-        "price": 52.5,
-        "origPrice": 150,
-        "prevLow": 65,
-        "currency": "USD",
-        "isOverseas": true,
-        "shop": "Nordstrom Rack",
-        "source": "Slickdeals(해외)",
-        "url": "https://slickdeals.net/f/20567232-cotopaxi-men-s-repleto-650-fill-power-down-puffer-jacket-2-colors-size-l-xl-xxl-52-47-free-shipping-on-89?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-        "postedAt": "12/22 00:01",
-        "verdict": "low",
-        "score": 85,
-        "status": "live",
-        "reasons": [
-          "650 필파워 구스다운 자켓을 50불 대에 구매 가능한 엄청난 핫딜",
-          "사용자 스펙(188cm/90kg, 상의 110)에 맞는 L~XXL 사이즈 포함"
-        ],
-        "cons": [
-          "배대지 이용 필요 및 무료 배송 기준 맞추기 필요"
-        ],
-        "hist": [
-          150,
-          52.5
         ]
       },
       {
@@ -2700,5 +2700,5 @@
       }
     ]
   },
-  "updatedAt": "2026-12-22 21:47 KST"
+  "updatedAt": "2026-12-22 23:44 KST"
 }
