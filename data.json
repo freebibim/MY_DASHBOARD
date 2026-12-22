@@ -941,8 +941,125 @@
     }
   ],
   "deals": {
-    "lastRunAt": "2026-12-22 19:41",
+    "lastRunAt": "2026-12-22 21:46",
     "items": [
+      {
+        "id": "ppomppu-758349",
+        "title": "산야로 국산 액출 강염 버너 6480kal",
+        "productKey": "sanyaro-liquid-stove",
+        "cat": "취사·식수",
+        "price": 31920,
+        "origPrice": 45000,
+        "prevLow": 31000,
+        "currency": "KRW",
+        "isOverseas": false,
+        "shop": "롯데온",
+        "source": "뽐뿌 국내",
+        "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758349",
+        "postedAt": "12/22 12:16",
+        "verdict": "low",
+        "score": 65,
+        "status": "live",
+        "reasons": [
+          "동계 캠핑에 유용한 강력한 화력의 국산 액출 강염 버너",
+          "부탄가스 호환 가능하며 가성비 좋은 가격대"
+        ],
+        "cons": [
+          "백패킹용으로는 부피와 무게가 다소 나갈 수 있음"
+        ],
+        "hist": [
+          45000,
+          31920
+        ]
+      },
+      {
+        "id": "ppomppu-758347",
+        "title": "K2 씬에어 롱패딩 헤비다운",
+        "productKey": "k2-thinair-longdown",
+        "cat": "의류",
+        "price": 161838,
+        "origPrice": 350000,
+        "prevLow": 170000,
+        "currency": "KRW",
+        "isOverseas": false,
+        "shop": "신세계",
+        "source": "뽐뿌 국내",
+        "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758347",
+        "postedAt": "12/22 12:09",
+        "verdict": "low",
+        "score": 75,
+        "status": "live",
+        "reasons": [
+          "시즌 한파 대비용으로 우수한 보온성의 헤비 다운",
+          "삼성카드 할인 적용 시 역대급 최저가 수준"
+        ],
+        "cons": [
+          "활동적인 백패킹보다는 동계 베이스캠프나 일상용에 적합"
+        ],
+        "hist": [
+          350000,
+          161838
+        ]
+      },
+      {
+        "id": "sd-20570535",
+        "title": "아디다스 테렉스 스카이체이서 AX5 등산화",
+        "productKey": "adidas-terrex-skychaser-ax5",
+        "cat": "신발",
+        "price": 35,
+        "origPrice": 50,
+        "prevLow": 45,
+        "currency": "USD",
+        "isOverseas": true,
+        "shop": "Adidas",
+        "source": "Slickdeals(해외)",
+        "url": "https://slickdeals.net/f/20570535-adidas-terrex-skychaser-ax5-hiking-shoes-beige-grey-two-tent-green-35-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+        "postedAt": "12/22 04:35",
+        "verdict": "low",
+        "score": 82,
+        "status": "live",
+        "reasons": [
+          "홀리데이 할인 코드 적용으로 매우 저렴한 하이킹슈즈",
+          "가벼운 산행 및 트레킹에 적합한 접지력과 디자인"
+        ],
+        "cons": [
+          "유저 보유 사이즈(290mm) 기준 잔여 재고 확인 필요",
+          "해외 직구 상품으로 배송 기간 소요"
+        ],
+        "hist": [
+          50,
+          35
+        ]
+      },
+      {
+        "id": "sd-20567232",
+        "title": "코토팍시 레플레토 650 필파워 다운 푸퍼 자켓",
+        "productKey": "cotopaxi-repleto-down-jacket",
+        "cat": "의류",
+        "price": 52.5,
+        "origPrice": 150,
+        "prevLow": 65,
+        "currency": "USD",
+        "isOverseas": true,
+        "shop": "Nordstrom Rack",
+        "source": "Slickdeals(해외)",
+        "url": "https://slickdeals.net/f/20567232-cotopaxi-men-s-repleto-650-fill-power-down-puffer-jacket-2-colors-size-l-xl-xxl-52-47-free-shipping-on-89?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+        "postedAt": "12/22 00:01",
+        "verdict": "low",
+        "score": 85,
+        "status": "live",
+        "reasons": [
+          "650 필파워 구스다운 자켓을 50불 대에 구매 가능한 엄청난 핫딜",
+          "사용자 스펙(188cm/90kg, 상의 110)에 맞는 L~XXL 사이즈 포함"
+        ],
+        "cons": [
+          "배대지 이용 필요 및 무료 배송 기준 맞추기 필요"
+        ],
+        "hist": [
+          150,
+          52.5
+        ]
+      },
       {
         "id": "deal-nepa-canneto-01",
         "title": "[지마켓] NEPA 남녀공용 고어텍스 칸네토 트레킹화",
@@ -1208,35 +1325,6 @@
         "hist": [
           16000,
           13900
-        ]
-      },
-      {
-        "id": "sd-20567232",
-        "title": "코토박시 레플레토 650 필파워 다운 패딩 자켓",
-        "productKey": "cotopaxi-repleto-down-jacket",
-        "cat": "의류",
-        "price": 52.47,
-        "origPrice": 120.0,
-        "prevLow": 55.0,
-        "currency": "USD",
-        "isOverseas": true,
-        "shop": "Nordstrom Rack",
-        "source": "Slickdeals(해외)",
-        "url": "https://slickdeals.net/f/20567232-cotopaxi-men-s-repleto-650-fill-power-down-puffer-jacket-2-colors-size-l-xl-xxl-52-47-free-shipping-on-89?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-        "postedAt": "12/22 00:01",
-        "verdict": "low",
-        "score": 82,
-        "status": "live",
-        "reasons": [
-          "650 필파워 동계용 다운 자켓 파격 특가",
-          "사용자 스펙(188cm/90kg, 상의 110/US L)에 맞는 L~XXL 사이즈 재고 존재"
-        ],
-        "cons": [
-          "미국 배대지 이용 필요 및 관부가세 확인 필요"
-        ],
-        "hist": [
-          120.0,
-          52.47
         ]
       },
       {
@@ -1874,95 +1962,6 @@
         "hist": [
           19.64,
           14.95
-        ]
-      },
-      {
-        "id": "ppomppu-757605",
-        "title": "아웃도어프로덕츠 코지 후드 넥워머",
-        "productKey": "outdoorproducts-cozy-hood-neckwarmer",
-        "cat": "동계용품",
-        "price": 10900,
-        "origPrice": 15000,
-        "prevLow": 10900,
-        "currency": "KRW",
-        "isOverseas": false,
-        "shop": "애슬러",
-        "source": "뽐뿌 국내",
-        "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757605",
-        "postedAt": "12/19 06:12",
-        "verdict": "low",
-        "score": 65,
-        "status": "live",
-        "reasons": [
-          "동계 야외 활동 및 백패킹 시 찬바람을 막아주는 후드형 넥워머",
-          "무료배송으로 가성비 우수"
-        ],
-        "cons": [
-          "기존 보유 중인 방한 의류와 중복 체온 유지 품목일 수 있음"
-        ],
-        "hist": [
-          15000,
-          10900
-        ]
-      },
-      {
-        "id": "ppomppu-757602",
-        "title": "유러피안 덕 나일론 메탈 다운자켓",
-        "productKey": "generic-european-duck-down",
-        "cat": "의류",
-        "price": 39900,
-        "origPrice": 70000,
-        "prevLow": 39900,
-        "currency": "KRW",
-        "isOverseas": false,
-        "shop": "무신사",
-        "source": "뽐뿌 국내",
-        "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757602",
-        "postedAt": "12/19 06:00",
-        "verdict": "low",
-        "score": 50,
-        "status": "live",
-        "reasons": [
-          "4만원 이하의 파격적인 유러피안 덕 다운 자켓 가격",
-          "무료배송 혜택"
-        ],
-        "cons": [
-          "광택감 있는 나일론 원단으로 아웃도어 환경에서 스크래치 주의 필요",
-          "유사한 고기능성 다운 자켓 보유 중으로 활용도 제한적 (-30점 감점 반영)"
-        ],
-        "hist": [
-          70000,
-          39900
-        ]
-      },
-      {
-        "id": "ppomppu-757593",
-        "title": "컨셉원 울라이크 나일론 후드 다운",
-        "productKey": "conceptone-woollike-down",
-        "cat": "의류",
-        "price": 84100,
-        "origPrice": 120000,
-        "prevLow": 84100,
-        "currency": "KRW",
-        "isOverseas": false,
-        "shop": "공식홈페이지",
-        "source": "뽐뿌 국내",
-        "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757593",
-        "postedAt": "12/19 04:53",
-        "verdict": "avg",
-        "score": 45,
-        "status": "live",
-        "reasons": [
-          "기본적인 디자인의 오리털 후드 다운 패딩",
-          "중복 쿠폰 적용으로 합리적인 가격대"
-        ],
-        "cons": [
-          "타운용에 가까운 디자인으로 백패킹용 전문 아웃도어 의류로는 아쉬움",
-          "보유 중인 몽벨 다운팬츠 및 헤비 다운류와 용도가 겹침 (-30점 감점)"
-        ],
-        "hist": [
-          120000,
-          84100
         ]
       }
     ]
@@ -2701,5 +2700,5 @@
       }
     ]
   },
-  "updatedAt": "2026-12-22 19:42 KST"
+  "updatedAt": "2026-12-22 21:47 KST"
 }
