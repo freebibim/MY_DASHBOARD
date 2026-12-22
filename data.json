@@ -941,8 +941,66 @@
     }
   ],
   "deals": {
-    "lastRunAt": "2026-12-22 09:45",
+    "lastRunAt": "2026-12-22 13:44",
     "items": [
+      {
+        "id": "deal-01",
+        "title": "[아디다스] 테렉스 스카이체이서 AX5 여성 등산화",
+        "productKey": "adidas-terrex-skychaser-ax5",
+        "cat": "신발",
+        "price": 35,
+        "origPrice": 50,
+        "prevLow": 35,
+        "currency": "USD",
+        "isOverseas": true,
+        "shop": "adidas.com",
+        "source": "Slickdeals(해외)",
+        "url": "https://slickdeals.net/f/20570535-adidas-terrex-skychaser-ax5-hiking-shoes-beige-grey-two-tent-green-35-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+        "postedAt": "12/22 04:35",
+        "verdict": "low",
+        "score": 65,
+        "status": "live",
+        "reasons": [
+          "코드 적용 시 $35 역대급 핫딜",
+          "무료 배송 포함"
+        ],
+        "cons": [
+          "여성용 사이즈 한정, 사용자 사이즈(290mm)와 무관"
+        ],
+        "hist": [
+          50,
+          35
+        ]
+      },
+      {
+        "id": "deal-02",
+        "title": "[코토파시] 렙레토 650 필파워 다운 푸퍼 자켓",
+        "productKey": "cotopaxi-repleto-down-jacket",
+        "cat": "의류",
+        "price": 52.5,
+        "origPrice": 89,
+        "prevLow": 52.5,
+        "currency": "USD",
+        "isOverseas": true,
+        "shop": "Nordstrom Rack",
+        "source": "Slickdeals(해외)",
+        "url": "https://slickdeals.net/f/20567232-cotopaxi-men-s-repleto-650-fill-power-down-puffer-jacket-2-colors-size-l-xl-xxl-52-47-free-shipping-on-89?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+        "postedAt": "12/22 00:01",
+        "verdict": "low",
+        "score": 85,
+        "status": "live",
+        "reasons": [
+          "650 필파워 다운 자켓 $52.50 초특가",
+          "L ~ XXL 빅사이즈 포함으로 110(US L) 스펙에 적합"
+        ],
+        "cons": [
+          "배대지 이용 필요"
+        ],
+        "hist": [
+          89,
+          52.5
+        ]
+      },
       {
         "id": "ppom-758115",
         "title": "듀얼 마그네틱 손난로 6000mAh",
@@ -1901,63 +1959,6 @@
           40,
           32
         ]
-      },
-      {
-        "id": "sd-20545998",
-        "title": "스탠리 올 데이 줄리엔느 미니 쿨러 (피스타치오)",
-        "productKey": "stanley-all-day-julienne-mini-cooler",
-        "cat": "취사·식수",
-        "price": 32.0,
-        "origPrice": 40.0,
-        "prevLow": 32.0,
-        "currency": "USD",
-        "isOverseas": true,
-        "shop": "Stanley",
-        "source": "Slickdeals(해외)",
-        "url": "https://slickdeals.net/f/20545998-10-can-all-day-julienne-mini-cooler-pistachio-32-free-shipping-w-amazon-prime?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-        "postedAt": "12/17 12:37",
-        "verdict": "low",
-        "score": 75,
-        "status": "live",
-        "reasons": [
-          "스탠리 아웃도어 미니 쿨러 할인 딜",
-          "코드 적용 시 역대급 할인가"
-        ],
-        "cons": [
-          "미국 배송대행지 이용 필요"
-        ],
-        "hist": [
-          40.0,
-          32.0
-        ]
-      },
-      {
-        "id": "src-20545998",
-        "title": "스탠리 올데이 줄리엔느 미니 쿨러 (피스타치오)",
-        "cat": "동계용품",
-        "price": 32,
-        "origPrice": 40,
-        "prevLow": 40,
-        "currency": "USD",
-        "isOverseas": true,
-        "shop": "Amazon / Stanley",
-        "source": "Slickdeals(해외)",
-        "url": "https://slickdeals.net/f/20545998-10-can-all-day-julienne-mini-cooler-pistachio-32-free-shipping-w-amazon-prime?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-        "postedAt": "12/17 12:37",
-        "verdict": "low",
-        "score": 65,
-        "status": "live",
-        "reasons": [
-          "프로모션 코드 적용 시 20% 할인된 가격",
-          "아웃도어 활동 시 음료 및 간식 보관용 미니 쿨러로 활용성 양호"
-        ],
-        "cons": [
-          "백패킹용으로는 부피와 무게가 다소 부담됨"
-        ],
-        "hist": [
-          40,
-          32
-        ]
       }
     ]
   },
@@ -2695,5 +2696,5 @@
       }
     ]
   },
-  "updatedAt": "2026-12-22 11:45 KST"
+  "updatedAt": "2026-12-22 13:44 KST"
 }
