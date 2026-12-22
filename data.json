@@ -941,8 +941,97 @@
     }
   ],
   "deals": {
-    "lastRunAt": "2026-12-22 15:52",
+    "lastRunAt": "2026-12-22 19:41",
     "items": [
+      {
+        "id": "deal-nepa-canneto-01",
+        "title": "[지마켓] NEPA 남녀공용 고어텍스 칸네토 트레킹화",
+        "productKey": "nepa-canneto",
+        "cat": "신발",
+        "price": 79870,
+        "origPrice": 120000,
+        "prevLow": 85000,
+        "currency": "KRW",
+        "isOverseas": false,
+        "shop": "지마켓",
+        "source": "뽐뿌 국내",
+        "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758315",
+        "postedAt": "12/22 10:10",
+        "verdict": "low",
+        "score": 65,
+        "status": "live",
+        "reasons": [
+          "비브람 트랙션 아웃솔로 접지력 우수",
+          "고어텍스 방수 기능 탑재된 트레킹화 특가"
+        ],
+        "cons": [
+          "사이즈가 250까지로 제한적이라 사용자(290mm)에게는 맞지 않음"
+        ],
+        "hist": [
+          120000,
+          79870
+        ]
+      },
+      {
+        "id": "deal-adidas-skychaser-02",
+        "title": "[아디다스] Terrex Skychaser AX5 여성용 하이킹화",
+        "productKey": "adidas-skychaser-ax5",
+        "cat": "신발",
+        "price": 35.0,
+        "origPrice": 50.0,
+        "prevLow": 35.0,
+        "currency": "USD",
+        "isOverseas": true,
+        "shop": "Adidas",
+        "source": "Slickdeals(해외)",
+        "url": "https://slickdeals.net/f/20570535-adidas-terrex-skychaser-ax5-hiking-shoes-beige-grey-two-tent-green-35-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+        "postedAt": "12/22 04:35",
+        "verdict": "low",
+        "score": 60,
+        "status": "live",
+        "reasons": [
+          "아디다스 테렉스 라인 하이킹화 특가",
+          "미국 내 무료 배송"
+        ],
+        "cons": [
+          "여성용 제품 및 제한된 사이즈",
+          "해외 직구 상품"
+        ],
+        "hist": [
+          50.0,
+          35.0
+        ]
+      },
+      {
+        "id": "deal-cotopaxi-repleto-03",
+        "title": "[코토팍시] 남성용 Repleto 650 필파워 다운 푸퍼 자켓",
+        "productKey": "cotopaxi-repleto",
+        "cat": "의류",
+        "price": 52.47,
+        "origPrice": 120.0,
+        "prevLow": 60.0,
+        "currency": "USD",
+        "isOverseas": true,
+        "shop": "Nordstrom Rack",
+        "source": "Slickdeals(해외)",
+        "url": "https://slickdeals.net/f/20567232-cotopaxi-men-s-repleto-650-fill-power-down-puffer-jacket-2-colors-size-l-xl-xxl-52-47-free-shipping-on-89?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+        "postedAt": "12/22 00:01",
+        "verdict": "low",
+        "score": 75,
+        "status": "live",
+        "reasons": [
+          "650 필파워 동계용 다운 자켓 파격 특가",
+          "L~XXL 사이즈 포함으로 사용자 체형(188cm/90kg) 착용 가능"
+        ],
+        "cons": [
+          "배송비 면제를 위해 추가 금액 맞춤 필요",
+          "해외 직구 상품"
+        ],
+        "hist": [
+          120.0,
+          52.47
+        ]
+      },
       {
         "id": "ppomppu-758220",
         "title": "[무신사] 내셔널지오그래픽 쿠온 아웃포켓 구스다운 N244UDW100",
@@ -1875,93 +1964,6 @@
           120000,
           84100
         ]
-      },
-      {
-        "id": "ppom-757546",
-        "title": "충전식 손난로 보조배터리 5000mAh",
-        "productKey": "generic-handwarmer-5000",
-        "cat": "동계용품",
-        "price": 7900,
-        "origPrice": 12000,
-        "prevLow": 7900,
-        "currency": "KRW",
-        "isOverseas": false,
-        "shop": "네이버",
-        "source": "뽐뿌 국내",
-        "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757546",
-        "postedAt": "12/18 15:44",
-        "verdict": "low",
-        "score": 65,
-        "status": "live",
-        "reasons": [
-          "동계 백패킹 필수품인 충전식 손난로 겸용 보조배터리 특가",
-          "130g의 가벼운 무게로 휴대성 우수"
-        ],
-        "cons": [
-          "배터리 용량이 5000mAh로 다소 작아 헤비 동계 장기 체류 시 추가 보조배터리 필요"
-        ],
-        "hist": [
-          12000,
-          7900
-        ]
-      },
-      {
-        "id": "ppom4-127003",
-        "title": "빅토리녹스 슈퍼 티커 14툴 포켓 나이프",
-        "productKey": "victorinox-supertinker",
-        "cat": "동계용품",
-        "price": 24.85,
-        "origPrice": 42.87,
-        "prevLow": 24.85,
-        "currency": "USD",
-        "isOverseas": true,
-        "shop": "아마존",
-        "source": "뽐뿌 해외",
-        "url": "https://slickdeals.net/f/20552538-victorinox-swiss-army-super-tinker-14-tool-pocket-knife-red-24-87-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-        "postedAt": "12/18 14:59",
-        "verdict": "low",
-        "score": 70,
-        "status": "live",
-        "reasons": [
-          "캠핑 및 백패킹 다목적 멀티툴로 활용도 높은 빅토리녹스 제품 할인",
-          "관부가세 없는 현지가 직구 특가"
-        ],
-        "cons": [
-          "미국 내 무료배송 상품으로 배대지 이용 필요"
-        ],
-        "hist": [
-          42.87,
-          24.85
-        ]
-      },
-      {
-        "id": "item-757518",
-        "title": "블랙야크 공용 벤치 롱다운자켓",
-        "productKey": "blackyak-bench-longdown",
-        "cat": "의류",
-        "price": 139320,
-        "origPrice": 250000,
-        "prevLow": 150000,
-        "currency": "KRW",
-        "isOverseas": false,
-        "shop": "지마켓",
-        "source": "뽐뿌 국내",
-        "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757518",
-        "postedAt": "12/18 12:13",
-        "verdict": "low",
-        "score": 65,
-        "status": "live",
-        "reasons": [
-          "한겨울 동계 아웃도어 활동 및 베이스캠프용 롱다운 특가",
-          "무릎까지 내려오는 기장으로 방한 효과 우수"
-        ],
-        "cons": [
-          "백패킹용으로는 부피와 무게가 다소 부담됨"
-        ],
-        "hist": [
-          250000,
-          139320
-        ]
       }
     ]
   },
@@ -2699,5 +2701,5 @@
       }
     ]
   },
-  "updatedAt": "2026-12-22 15:53 KST"
+  "updatedAt": "2026-12-22 19:42 KST"
 }
