@@ -992,8 +992,38 @@
     }
   ],
   "deals": {
-    "lastRunAt": "2026-12-23 03:40",
+    "lastRunAt": "2026-12-23 11:43",
     "items": [
+      {
+        "id": "lodg-250th-sk",
+        "title": "[아마존] 롯지 미국 250주년 기념 무쇠팬 10.25인치",
+        "productKey": "lodge-castiron-10.25",
+        "cat": "취사·식수",
+        "price": 14.95,
+        "origPrice": 25.0,
+        "prevLow": 14.95,
+        "currency": "USD",
+        "isOverseas": true,
+        "shop": "아마존",
+        "source": "뽐뿌 해외",
+        "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu4&no=127012",
+        "postedAt": "12/19 15:35",
+        "verdict": "low",
+        "score": 65,
+        "status": "live",
+        "reasons": [
+          "캠핑 그리들·무쇠팬으로 인기 높은 롯지 250주년 기념 에디션",
+          "역대급 저렴한 현지가 $14.95"
+        ],
+        "cons": [
+          "무쇠팬 특성상 무게가 나가며 시즈닝 관리 필요",
+          "직배송비 또는 배대지 비용 고려 필요"
+        ],
+        "hist": [
+          25.0,
+          14.95
+        ]
+      },
       {
         "id": "sd-20570535",
         "title": "아디다스 테렉스 스카이체이서 AX5 등산화",
@@ -1987,36 +2017,6 @@
           42.87,
           24.85
         ]
-      },
-      {
-        "id": "lod-250-castiron-127012",
-        "title": "롯지 미국 250주년 기념 무쇠팬 10.25인치",
-        "productKey": "lodge-250th-skillet",
-        "cat": "취사·식수",
-        "price": 14.95,
-        "origPrice": 19.64,
-        "prevLow": 14.95,
-        "currency": "USD",
-        "isOverseas": true,
-        "shop": "아마존",
-        "source": "뽐뿌 해외",
-        "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu4&no=127012",
-        "postedAt": "12/19 15:35",
-        "verdict": "low",
-        "score": 65,
-        "status": "live",
-        "reasons": [
-          "250주년 기념 한정 디자인 무쇠팬 특가",
-          "캠핑 및 야외 화로대 요리에 최적화된 내구성"
-        ],
-        "cons": [
-          "무쇠 재질 특성상 무게가 무거움",
-          "직구 상품으로 배송 기간 소요"
-        ],
-        "hist": [
-          19.64,
-          14.95
-        ]
       }
     ]
   },
@@ -2754,5 +2754,5 @@
       }
     ]
   },
-  "updatedAt": "2026-12-23 09:46 KST"
+  "updatedAt": "2026-12-23 11:43 KST"
 }
