@@ -992,8 +992,37 @@
     }
   ],
   "deals": {
-    "lastRunAt": "2026-12-23 11:43",
+    "lastRunAt": "2026-12-23 15:52",
     "items": [
+      {
+        "id": "ppomppu-758509",
+        "title": "[G마켓] 네파 칸테토 트랙션 라이트 고어텍스 트레킹화",
+        "productKey": "nepa-canteto-gtx",
+        "cat": "신발",
+        "price": 79870,
+        "origPrice": 120000,
+        "prevLow": 85000,
+        "currency": "KRW",
+        "isOverseas": false,
+        "shop": "G마켓",
+        "source": "뽐뿌 국내",
+        "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758509",
+        "postedAt": "12/23 06:34",
+        "verdict": "low",
+        "score": 65,
+        "status": "live",
+        "reasons": [
+          "비브람 트랙션 및 고어텍스 적용으로 접지력과 방수성 우수",
+          "7만 대 가성비 좋은 트레킹화 가격"
+        ],
+        "cons": [
+          "유저 신발 사이즈(290mm)에 맞는 대형 사이즈 재고가 한정적일 수 있음"
+        ],
+        "hist": [
+          120000,
+          79870
+        ]
+      },
       {
         "id": "lodg-250th-sk",
         "title": "[아마존] 롯지 미국 250주년 기념 무쇠팬 10.25인치",
@@ -1988,35 +2017,6 @@
           19.64,
           14.95
         ]
-      },
-      {
-        "id": "20552538-victorinox-super-tinker",
-        "title": "빅토리녹스 스위스 아미 슈퍼 틴커 포켓툴",
-        "productKey": "victorinox-super-tinker",
-        "cat": "동계용품",
-        "price": 24.85,
-        "origPrice": 42.87,
-        "prevLow": 24.85,
-        "currency": "USD",
-        "isOverseas": true,
-        "shop": "아마존",
-        "source": "Slickdeals(해외)",
-        "url": "https://slickdeals.net/f/20552538-victorinox-swiss-army-super-tinker-14-tool-pocket-knife-red-24-87-free-shipping-w-prime-or-on-35",
-        "postedAt": "12/18 14:59",
-        "verdict": "low",
-        "score": 82,
-        "status": "live",
-        "reasons": [
-          "아웃도어 및 캠핑 비상용 멀티툴로 유용한 빅토리녹스 베스트셀러 할인",
-          "클립 쿠폰 적용 시 정가 대비 대폭 할인된 가격"
-        ],
-        "cons": [
-          "미국 내 무료배송 상품으로 배대지 이용 필요"
-        ],
-        "hist": [
-          42.87,
-          24.85
-        ]
       }
     ]
   },
@@ -2754,5 +2754,5 @@
       }
     ]
   },
-  "updatedAt": "2026-12-23 13:46 KST"
+  "updatedAt": "2026-12-23 15:52 KST"
 }
