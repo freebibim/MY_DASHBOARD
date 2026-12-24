@@ -1076,16 +1076,16 @@
     }
   ],
   "deals": {
-    "lastRunAt": "2026-12-24 11:45",
+    "lastRunAt": "2026-12-24 13:47",
     "items": [
       {
         "id": "sd-20579067",
-        "title": "RockDove 남성 풋라이트 퀼팅 나이튼 인도어/아웃도어 캠프 슬리퍼",
+        "title": "락도브 맨즈 퍼플라이트 퀼티드 캠프 슬리퍼",
         "productKey": "rockdove-pufflite-slipper",
         "cat": "신발",
-        "price": 12.0,
-        "origPrice": 25.0,
-        "prevLow": 12.0,
+        "price": 11.99,
+        "origPrice": 20.0,
+        "prevLow": 11.99,
         "currency": "USD",
         "isOverseas": true,
         "shop": "Amazon",
@@ -1093,46 +1093,46 @@
         "url": "https://slickdeals.net/f/20579067-rockdove-men-s-pufflite-quilted-nylon-indoor-outdoor-camp-slippers-w-memory-foam-collapsible-heel-8-13-various-colors-from-11-99-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
         "postedAt": "12/24 00:05",
         "verdict": "low",
-        "score": 85,
+        "score": 65,
         "status": "live",
         "reasons": [
-          "동계 백패킹 및 캠핑장에서 신기 좋은 퀼팅 나일론 캠프 슬리퍼",
-          "메모리폼 탑재 및 접이식 힐 구조로 편안함 제공"
+          "동계 캠핑 및 백패킹 텐트 안에서 신기 좋은 패딩 슬리퍼",
+          "할인 코드 적용 시 현지가 $11.99로 매우 저렴함"
         ],
         "cons": [
-          "해외 직구 상품으로 배송 기간 소요"
+          "배송대행지 이용 필요"
         ],
         "hist": [
-          25.0,
-          12.0
+          20.0,
+          11.99
         ]
       },
       {
         "id": "sd-20578461",
-        "title": "콜롬비아 남녀공용 로스트 라거 II 비니",
+        "title": "콜롬비아 로스트 라거 II 비니",
         "productKey": "columbia-lost-lager-beanie",
-        "cat": "의류",
+        "cat": "동계용품",
         "price": 8.97,
-        "origPrice": 20.0,
+        "origPrice": 25.0,
         "prevLow": 8.97,
         "currency": "USD",
         "isOverseas": true,
         "shop": "Dick's Sporting Goods",
         "source": "Slickdeals(해외)",
         "url": "https://slickdeals.net/f/20578461-columbia-lost-lager-ii-beanie-everblue-rose-city-8-97-free-shipping-on-49?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-        "postedAt": "12/24 21:56",
+        "postedAt": "12/23 21:56",
         "verdict": "low",
-        "score": 82,
+        "score": 70,
         "status": "live",
         "reasons": [
-          "동계 등산 및 백패킹 필수 방한 용품인 비니 특가",
-          "부담 없는 가격대로 겨울철 아웃도어 활용도 높음"
+          "동계 등산 및 백패킹 필수 방한 용품 비니",
+          "정가 대비 대폭 할인된 가격"
         ],
         "cons": [
           "미국 내 배송비 조건 확인 필요"
         ],
         "hist": [
-          20.0,
+          25.0,
           8.97
         ]
       },
@@ -2837,5 +2837,5 @@
       }
     ]
   },
-  "updatedAt": "2026-12-24 11:45 KST"
+  "updatedAt": "2026-12-24 13:47 KST"
 }
