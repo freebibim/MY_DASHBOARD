@@ -1076,8 +1076,152 @@
     }
   ],
   "deals": {
-    "lastRunAt": "2026-12-24 15:53",
+    "lastRunAt": "2026-12-24 19:47",
     "items": [
+      {
+        "id": "bb-758791",
+        "title": "블랙야크 퀄팅 하이넥 구스다운 자켓",
+        "productKey": "blackyak-quilting-goose-down",
+        "cat": "의류",
+        "price": 64860,
+        "origPrice": 90000,
+        "prevLow": 65000,
+        "currency": "KRW",
+        "isOverseas": false,
+        "shop": "네이버",
+        "source": "뽐뿌 국내",
+        "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758791",
+        "postedAt": "12/24 09:55",
+        "verdict": "low",
+        "score": 75,
+        "status": "live",
+        "reasons": [
+          "구스다운 충전재 가성비 우수",
+          "동계 아웃도어 미들레이어 및 일상복 활용 용이"
+        ],
+        "cons": [
+          "188cm/90kg 기준 110 사이즈 핏 확인 필요"
+        ],
+        "hist": [
+          90000,
+          64860
+        ]
+      },
+      {
+        "id": "bb-758789",
+        "title": "나이키 ACG 라바 플로우 남성 써마 핏 ADV 재킷",
+        "productKey": "nike-acg-lava-flow-therma-fit",
+        "cat": "의류",
+        "price": 157090,
+        "origPrice": 220000,
+        "prevLow": 160000,
+        "currency": "KRW",
+        "isOverseas": false,
+        "shop": "롯데온",
+        "source": "뽐뿌 국내",
+        "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758789",
+        "postedAt": "12/24 09:52",
+        "verdict": "low",
+        "score": 72,
+        "status": "live",
+        "reasons": [
+          "나이키 ACG 라인 동계 아우터 할인",
+          "보온성 및 기능성 우수"
+        ],
+        "cons": [
+          "가격대가 다소 높음"
+        ],
+        "hist": [
+          220000,
+          157090
+        ]
+      },
+      {
+        "id": "sd-20579067",
+        "title": "락도브 남성 퍼플라이트 퀼팅 슬리퍼",
+        "productKey": "rockdove-pufflite-camp-slippers",
+        "cat": "신발",
+        "price": 12,
+        "origPrice": 25,
+        "prevLow": 15,
+        "currency": "USD",
+        "isOverseas": true,
+        "shop": "아마존",
+        "source": "Slickdeals(해외)",
+        "url": "https://slickdeals.net/f/20579067-rockdove-men-s-pufflite-quilted-nylon-indoor-outdoor-camp-slippers-w-memory-foam-collapsible-heel-8-13-various-colors-from-11-99-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+        "postedAt": "12/24 00:05",
+        "verdict": "low",
+        "score": 80,
+        "status": "live",
+        "reasons": [
+          "캠핑 및 백패킹 베이스캠프용 패딩 슬리퍼",
+          "290mm(US 11) 사이즈 선택 가능"
+        ],
+        "cons": [
+          "해외 직구 배송 기간 소요"
+        ],
+        "hist": [
+          25,
+          12
+        ]
+      },
+      {
+        "id": "sd-20578461",
+        "title": "콜롬비아 로스트 Lager II 비니",
+        "productKey": "columbia-lost-lager-beanie",
+        "cat": "의류",
+        "price": 8.95,
+        "origPrice": 20,
+        "prevLow": 10,
+        "currency": "USD",
+        "isOverseas": true,
+        "shop": "Dick's Sporting Goods",
+        "source": "Slickdeals(해외)",
+        "url": "https://slickdeals.net/f/20578461-columbia-lost-lager-ii-beanie-everblue-rose-city-8-97-free-shipping-on-49?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+        "postedAt": "12/23 21:56",
+        "verdict": "low",
+        "score": 78,
+        "status": "live",
+        "reasons": [
+          "동계 백패킹 필수 방한 비니 특가",
+          "가성비 뛰어난 아웃도어 소모품"
+        ],
+        "cons": [
+          "배송비 절감을 위해 합배송 필요"
+        ],
+        "hist": [
+          20,
+          8.95
+        ]
+      },
+      {
+        "id": "sd-20580579",
+        "title": "아웃도어 수도꼭지 동파 방지 커버 4팩",
+        "productKey": "porolir-outdoor-faucet-cover",
+        "cat": "동계용품",
+        "price": 8.5,
+        "origPrice": 16.99,
+        "prevLow": 10,
+        "currency": "USD",
+        "isOverseas": true,
+        "shop": "아마존",
+        "source": "Slickdeals(해외)",
+        "url": "https://slickdeals.net/f/20580579-4-pack-porolir-outdoor-faucet-covers-for-winter-8-5-x-6-1-black-8-49-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+        "postedAt": "12/24 09:36",
+        "verdict": "low",
+        "score": 65,
+        "status": "live",
+        "reasons": [
+          "겨울철 방한 보온 커버 50% 할인"
+        ],
+        "cons": [
+          "백패킹 직접 휴대보다는 캠핑장/가정용 동파 방지용"
+        ],
+        "hist": [
+          16.99,
+          8.5
+        ]
+      },
       {
         "id": "src-758723",
         "title": "블랙야크 겨울 구스충전 NDS 장갑",
@@ -1165,64 +1309,6 @@
         "hist": [
           20.0,
           12.0,
-          8.97
-        ]
-      },
-      {
-        "id": "sd-20579067",
-        "title": "락도브 맨즈 퍼플라이트 퀼티드 캠프 슬리퍼",
-        "productKey": "rockdove-pufflite-slipper",
-        "cat": "신발",
-        "price": 11.99,
-        "origPrice": 20.0,
-        "prevLow": 11.99,
-        "currency": "USD",
-        "isOverseas": true,
-        "shop": "Amazon",
-        "source": "Slickdeals(해외)",
-        "url": "https://slickdeals.net/f/20579067-rockdove-men-s-pufflite-quilted-nylon-indoor-outdoor-camp-slippers-w-memory-foam-collapsible-heel-8-13-various-colors-from-11-99-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-        "postedAt": "12/24 00:05",
-        "verdict": "low",
-        "score": 65,
-        "status": "live",
-        "reasons": [
-          "동계 캠핑 및 백패킹 텐트 안에서 신기 좋은 패딩 슬리퍼",
-          "할인 코드 적용 시 현지가 $11.99로 매우 저렴함"
-        ],
-        "cons": [
-          "배송대행지 이용 필요"
-        ],
-        "hist": [
-          20.0,
-          11.99
-        ]
-      },
-      {
-        "id": "sd-20578461",
-        "title": "콜롬비아 로스트 라거 II 비니",
-        "productKey": "columbia-lost-lager-beanie",
-        "cat": "동계용품",
-        "price": 8.97,
-        "origPrice": 25.0,
-        "prevLow": 8.97,
-        "currency": "USD",
-        "isOverseas": true,
-        "shop": "Dick's Sporting Goods",
-        "source": "Slickdeals(해외)",
-        "url": "https://slickdeals.net/f/20578461-columbia-lost-lager-ii-beanie-everblue-rose-city-8-97-free-shipping-on-49?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-        "postedAt": "12/23 21:56",
-        "verdict": "low",
-        "score": 70,
-        "status": "live",
-        "reasons": [
-          "동계 등산 및 백패킹 필수 방한 용품 비니",
-          "정가 대비 대폭 할인된 가격"
-        ],
-        "cons": [
-          "미국 내 배송비 조건 확인 필요"
-        ],
-        "hist": [
-          25.0,
           8.97
         ]
       },
@@ -2018,91 +2104,6 @@
           35.0,
           23.48
         ]
-      },
-      {
-        "id": "ppomppu-757751",
-        "title": "콜롬비아 인터체인지 3IN1 방수 자켓 WE6198",
-        "productKey": "columbia-interchange-3in1",
-        "cat": "의류",
-        "price": 127300,
-        "origPrice": 180000,
-        "prevLow": 130000,
-        "currency": "KRW",
-        "isOverseas": false,
-        "shop": "롯데백화점",
-        "source": "뽐뿌 국내",
-        "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757751",
-        "postedAt": "12/20 06:49",
-        "verdict": "low",
-        "score": 65,
-        "status": "live",
-        "reasons": [
-          "동계 아웃도어 활동에 유용한 3IN1 방수 자켓 특가"
-        ],
-        "cons": [
-          "실착 후기상 겉장이 약간 크게 나올 수 있음"
-        ],
-        "hist": [
-          180000,
-          127300
-        ]
-      },
-      {
-        "id": "slickdeals-20560173",
-        "title": "노스페이스 버클리 필드 백 5L",
-        "productKey": "tnf-berkeley-field-bag",
-        "cat": "배낭·수납",
-        "price": 23.5,
-        "origPrice": 39.0,
-        "prevLow": 25.0,
-        "currency": "USD",
-        "isOverseas": true,
-        "shop": "아마존",
-        "source": "Slickdeals(해외)",
-        "url": "https://slickdeals.net/f/20560173-the-north-face-berkeley-field-bag-timber-tan-tnf-black-23-48-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-        "postedAt": "12/19 20:07",
-        "verdict": "low",
-        "score": 75,
-        "status": "live",
-        "reasons": [
-          "가벼운 산행이나 일상용으로 좋은 노스페이스 서브 백 할인"
-        ],
-        "cons": [
-          "미국 직구 필요"
-        ],
-        "hist": [
-          39.0,
-          23.5
-        ]
-      },
-      {
-        "id": "deal-lodge-250th-pan",
-        "title": "롯지 미국 250주년 기념 무쇠팬 10.25인치",
-        "productKey": "lodge-250th-skillet-10.25",
-        "cat": "취사·식수",
-        "price": 14.95,
-        "origPrice": 19.64,
-        "prevLow": 14.95,
-        "currency": "USD",
-        "isOverseas": true,
-        "shop": "아마존",
-        "source": "뽐뿌 해외",
-        "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu4&no=127012",
-        "postedAt": "12/19 15:35",
-        "verdict": "low",
-        "score": 75,
-        "status": "live",
-        "reasons": [
-          "250주년 기념 한정판 무쇠팬 특가",
-          "캠핑 및 백패킹 그리들·팬용으로 우수한 내구성"
-        ],
-        "cons": [
-          "무쇠팬 특성상 무게가 나가며 시즈닝 관리가 필요함"
-        ],
-        "hist": [
-          19.64,
-          14.95
-        ]
       }
     ]
   },
@@ -2840,5 +2841,5 @@
       }
     ]
   },
-  "updatedAt": "2026-12-24 17:50 KST"
+  "updatedAt": "2026-12-24 19:47 KST"
 }
