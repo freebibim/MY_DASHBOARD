@@ -1076,8 +1076,181 @@
     }
   ],
   "deals": {
-    "lastRunAt": "2026-12-23 15:52",
+    "lastRunAt": "2026-12-24 09:44",
     "items": [
+      {
+        "id": "item-kolon-winter-sale",
+        "title": "[공홈] 코오롱 윈터세일 헤비다운/경량/플리스 할인전",
+        "productKey": "kolon-winter-outer",
+        "cat": "의류",
+        "price": 150000,
+        "origPrice": 200000,
+        "prevLow": 160000,
+        "currency": "KRW",
+        "isOverseas": false,
+        "shop": "코오롱공식몰",
+        "source": "뽐뿌 국내",
+        "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758659",
+        "postedAt": "12/24 00:34",
+        "verdict": "low",
+        "score": 82,
+        "status": "live",
+        "reasons": [
+          "겨울철 아웃도어 활동에 필수적인 헤비다운 및 플리스 제품군 최대 30% 할인",
+          "사이즈 110(US L) 사용자에게 적합한 상의 물량 확보 가능"
+        ],
+        "cons": [
+          "인기 사이즈 및 색상은 빠르게 품절될 수 있음"
+        ],
+        "hist": [
+          200000,
+          150000
+        ]
+      },
+      {
+        "id": "item-alaska-short-padding",
+        "title": "알래스카 저데니아 후드 덕다운 숏패딩",
+        "productKey": "goodwear-alaska-duckdown",
+        "cat": "의류",
+        "price": 169000,
+        "origPrice": 220000,
+        "prevLow": 180000,
+        "currency": "KRW",
+        "isOverseas": false,
+        "shop": "굿웨어몰",
+        "source": "뽐뿌 국내",
+        "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758658",
+        "postedAt": "12/24 00:30",
+        "verdict": "near",
+        "score": 70,
+        "status": "live",
+        "reasons": [
+          "가벼운 립스탑 소재와 밑단 스트링으로 동계 아웃도어 활동 시 레이어드 용이",
+          "소매 안쪽 밴딩 처리로 찬바람 유입 차단"
+        ],
+        "cons": [
+          "덕다운 충전재로 혹한기 단독 착용 시 추가 미드레이어 필요"
+        ],
+        "hist": [
+          220000,
+          169000
+        ]
+      },
+      {
+        "id": "item-lodge-skillet-250th",
+        "title": "롯지 미국 250주년 기념 무쇠팬 10.25인치",
+        "productKey": "lodge-250th-skillet-10.25",
+        "cat": "취사·식수",
+        "price": 14.95,
+        "origPrice": 25.0,
+        "prevLow": 16.0,
+        "currency": "USD",
+        "isOverseas": true,
+        "shop": "아마존",
+        "source": "뽐뿌 해외",
+        "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu4&no=127012",
+        "postedAt": "12/19 15:35",
+        "verdict": "low",
+        "score": 75,
+        "status": "live",
+        "reasons": [
+          "캠핑 및 오토캠핑 그리디용으로 훌륭한 250주년 기념 한정판 무쇠팬",
+          "직구가 기준 매우 저렴한 특가 가격대"
+        ],
+        "cons": [
+          "무쇠팬 특성상 무게가 나가 백패킹용으로는 부적합"
+        ],
+        "hist": [
+          25.0,
+          14.95
+        ]
+      },
+      {
+        "id": "item-rockdove-camp-slippers",
+        "title": "RockDove 멘즈 퍼플라이트 아웃도어 캠프 슬리퍼",
+        "productKey": "rockdove-pufflite-slipper",
+        "cat": "신발",
+        "price": 12.0,
+        "origPrice": 20.0,
+        "prevLow": 15.0,
+        "currency": "USD",
+        "isOverseas": true,
+        "shop": "아마존",
+        "source": "Slickdeals(해외)",
+        "url": "https://slickdeals.net/f/20579067-rockdove-men-s-pufflite-quilted-nylon-indoor-outdoor-camp-slippers-w-memory-foam-collapsible-heel-8-13-various-colors-from-11-99-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+        "postedAt": "12/24 00:05",
+        "verdict": "low",
+        "score": 78,
+        "status": "live",
+        "reasons": [
+          "동계 캠핑 및 백패킹 베이스캠프에서 텐트 밖을 나설 때 유용한 퀼티드 나일론 슬리퍼",
+          "발 사이즈 290mm에 맞는 큰 사이즈 옵션 선택 가능"
+        ],
+        "cons": [
+          "해외 직구 상품으로 배송 기간 소요"
+        ],
+        "hist": [
+          20.0,
+          12.0
+        ]
+      },
+      {
+        "id": "item-columbia-lost-lager-beanie",
+        "title": "컬럼비아 로스트 라거 II 비니",
+        "productKey": "columbia-lost-lager-beanie",
+        "cat": "동계용품",
+        "price": 8.97,
+        "origPrice": 20.0,
+        "prevLow": 10.0,
+        "currency": "USD",
+        "isOverseas": true,
+        "shop": "Dick's Sporting Goods",
+        "source": "Slickdeals(해외)",
+        "url": "https://slickdeals.net/f/20578461-columbia-lost-lager-ii-beanie-everblue-rose-city-8-97-free-shipping-on-49?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+        "postedAt": "12/23 21:56",
+        "verdict": "low",
+        "score": 80,
+        "status": "live",
+        "reasons": [
+          "동계 등산 및 백패킹 필수 보온 아이템인 방한 비니 특가",
+          "부피가 작고 가벼워 겨울철 체온 유지에 탁월"
+        ],
+        "cons": [
+          "미국내 무료배송 기준 금액 충족 필요"
+        ],
+        "hist": [
+          20.0,
+          8.97
+        ]
+      },
+      {
+        "id": "item-frutpunch-sleeping-pad",
+        "title": "FrutPunch 에어 캠핑 매트 (풋펌프 내장)",
+        "productKey": "frutpunch-inflatable-pad",
+        "cat": "침낭·매트",
+        "price": 11.5,
+        "origPrice": 22.99,
+        "prevLow": 15.0,
+        "currency": "USD",
+        "isOverseas": true,
+        "shop": "아마존",
+        "source": "Slickdeals(해외)",
+        "url": "https://slickdeals.net/f/20577789-frutpunch-inflatable-camping-sleeping-pad-w-built-in-pillow-foot-pump-green-11-49-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+        "postedAt": "12/23 18:02",
+        "verdict": "low",
+        "score": 60,
+        "status": "live",
+        "reasons": [
+          "풋펌프 및 베개가 내장된 가성비 에어매트 50% 할인 특가"
+        ],
+        "cons": [
+          "이미 니모 텐서 올시즌 롱와이드 및 지라이트 솔을 보유하고 있어 스펙상 중복 및 R값 부족으로 실효성 낮음 (-30점 반영)"
+        ],
+        "hist": [
+          22.99,
+          11.5
+        ]
+      },
       {
         "id": "ppomppu-758509",
         "title": "[G마켓] 네파 칸테토 트랙션 라이트 고어텍스 트레킹화",
@@ -1927,180 +2100,6 @@
           35.0,
           23.48
         ]
-      },
-      {
-        "id": "deal-20560137",
-        "title": "[아마존] 2.3L 노스페이스 제스터 크로스바디 슬링 백",
-        "productKey": "tnf-jester-sling-bag",
-        "cat": "배낭·수납",
-        "price": 17.68,
-        "origPrice": 30.0,
-        "prevLow": 17.68,
-        "currency": "USD",
-        "isOverseas": true,
-        "shop": "아마존",
-        "source": "Slickdeals(해외)",
-        "url": "https://slickdeals.net/f/20560137-2-3l-the-north-face-jester-crossbody-sling-bag-lemon-mist-pear-17-70-more?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-        "postedAt": "12/19 21:37",
-        "verdict": "low",
-        "score": 60,
-        "status": "live",
-        "reasons": [
-          "노스페이스 소형 슬링백 가성비 좋은 가격대",
-          "가벼운 산책이나 여행용 서브 백으로 적합"
-        ],
-        "cons": [
-          "용량이 작아 아웃도어 본품으로는 제한적"
-        ],
-        "hist": [
-          30.0,
-          17.68
-        ]
-      },
-      {
-        "id": "sd-20558592",
-        "title": "롯지 미국 250주년 기념 무쇠팬 10.25인치",
-        "productKey": "lodge-cast-iron-10.25",
-        "cat": "취사·식수",
-        "price": 14.95,
-        "origPrice": 25.0,
-        "prevLow": 14.95,
-        "currency": "USD",
-        "isOverseas": true,
-        "shop": "아마존",
-        "source": "Slickdeals(해외)",
-        "url": "https://slickdeals.net/f/20558592-lodge-pre-seasoned-cast-iron-skillet-10-25-inches-usa-icons-15-or-12-inches-spacious-skies-16",
-        "postedAt": "12/19 21:50",
-        "verdict": "low",
-        "score": 85,
-        "status": "live",
-        "reasons": [
-          "캠핑 및 화로대 요리에 활용하기 좋은 250주년 기념 한정판 무쇠팬",
-          "역대 최저가 수준인 14.95달러 특가"
-        ],
-        "cons": [
-          "무쇠팬 특성상 무게가 나가며 시즈닝 관리가 필요함"
-        ],
-        "hist": [
-          25.0,
-          14.95
-        ]
-      },
-      {
-        "id": "sd-20560173",
-        "title": "노스페이스 버클리 필드 백",
-        "productKey": "tnf-berkeley-field-bag",
-        "cat": "배낭·수납",
-        "price": 23.5,
-        "origPrice": 39.0,
-        "prevLow": 23.5,
-        "currency": "USD",
-        "isOverseas": true,
-        "shop": "아마존",
-        "source": "Slickdeals(해외)",
-        "url": "https://slickdeals.net/f/20560173-the-north-face-berkeley-field-bag-timber-tan-tnf-black-23-48-free-shipping-w-prime-or-on-35",
-        "postedAt": "12/19 20:07",
-        "verdict": "low",
-        "score": 80,
-        "status": "live",
-        "reasons": [
-          "5L 용량으로 일상 및 가벼운 아웃도어 활동에 유용한 크로스백",
-          "정가 대비 대폭 할인된 23.50달러"
-        ],
-        "cons": [
-          "대형 백팩류가 아니므로 본격적인 등산용으로는 부적합"
-        ],
-        "hist": [
-          39.0,
-          23.5
-        ]
-      },
-      {
-        "id": "sd-20560137",
-        "title": "노스페이스 제스터 크로스바디 슬링 백 2.3L",
-        "productKey": "tnf-jester-crossbody",
-        "cat": "배낭·수납",
-        "price": 17.7,
-        "origPrice": 30.0,
-        "prevLow": 17.7,
-        "currency": "USD",
-        "isOverseas": true,
-        "shop": "아마존",
-        "source": "Slickdeals(해외)",
-        "url": "https://slickdeals.net/f/20560137-the-north-face-jester-2-3l-crossbody-sling-bag-various-colors-from-17-68-free-shipping-w-prime-or-on-35",
-        "postedAt": "12/19 21:37",
-        "verdict": "low",
-        "score": 78,
-        "status": "live",
-        "reasons": [
-          "가볍게 휴대하기 좋은 2.3L 슬링백",
-          "17달러대 우수한 가성비"
-        ],
-        "cons": [
-          "수납 공간이 협소함"
-        ],
-        "hist": [
-          30.0,
-          17.7
-        ]
-      },
-      {
-        "id": "src-20552538",
-        "title": "빅토리녹스 스위스아미 슈퍼 틴커 멀티툴 (레드)",
-        "productKey": "victorinox-supertinker",
-        "cat": "동계용품",
-        "price": 24.87,
-        "origPrice": 42.87,
-        "prevLow": 26.0,
-        "currency": "USD",
-        "isOverseas": true,
-        "shop": "Amazon",
-        "source": "Slickdeals(해외)",
-        "url": "https://slickdeals.net/f/20552538-victorinox-swiss-army-super-tinker-14-tool-pocket-knife-red-24-87-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-        "postedAt": "12/18 14:59",
-        "verdict": "low",
-        "score": 82,
-        "status": "live",
-        "reasons": [
-          "캠핑 및 백패킹 비상용으로 유용한 14가지 툴 포함",
-          "정가 대비 약 40% 이상 할인된 역대급 핫딜 가격"
-        ],
-        "cons": [
-          "기본적인 멀티툴 기능 위주"
-        ],
-        "hist": [
-          42.87,
-          24.87
-        ]
-      },
-      {
-        "id": "127012-lodge-cast-iron",
-        "title": "롯지 미국 250주년 기념 무쇠팬 10.25인치",
-        "productKey": "lodge-250th-skillet-10.25",
-        "cat": "취사·식수",
-        "price": 14.95,
-        "origPrice": 19.64,
-        "prevLow": 14.95,
-        "currency": "USD",
-        "isOverseas": true,
-        "shop": "아마존",
-        "source": "뽐뿌 해외",
-        "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu4&no=127012",
-        "postedAt": "12/19 15:35",
-        "verdict": "low",
-        "score": 75,
-        "status": "live",
-        "reasons": [
-          "캠핑 및 야외 그리들/무쇠팬으로 인기 있는 롯지 250주년 기념 모델 역대급 할인가",
-          "미국 현지 배송비 포함 부담 없는 가격"
-        ],
-        "cons": [
-          "무쇠팬 특성상 무게가 나가며 시즈닝 등 관리가 필요함"
-        ],
-        "hist": [
-          19.64,
-          14.95
-        ]
       }
     ]
   },
@@ -2838,5 +2837,5 @@
       }
     ]
   },
-  "updatedAt": "2026-12-24 07:33 KST"
+  "updatedAt": "2026-12-24 09:45 KST"
 }
