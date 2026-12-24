@@ -1076,8 +1076,98 @@
     }
   ],
   "deals": {
-    "lastRunAt": "2026-12-24 13:47",
+    "lastRunAt": "2026-12-24 15:53",
     "items": [
+      {
+        "id": "src-758723",
+        "title": "블랙야크 겨울 구스충전 NDS 장갑",
+        "productKey": "blackyak-nds-down-glove",
+        "cat": "동계용품",
+        "price": 60160,
+        "origPrice": 80000,
+        "prevLow": 65000,
+        "currency": "KRW",
+        "isOverseas": false,
+        "shop": "네이버",
+        "source": "뽐뿌 국내",
+        "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758723",
+        "postedAt": "12/24 06:05",
+        "verdict": "low",
+        "score": 75,
+        "status": "live",
+        "reasons": [
+          "구스 충전재로 뛰어난 보온성 제공",
+          "방수 기능 및 미끄럼 방지 처리 적용"
+        ],
+        "cons": [
+          "사이즈 확인 필요"
+        ],
+        "hist": [
+          80000,
+          65000,
+          60160
+        ]
+      },
+      {
+        "id": "src-20579067",
+        "title": "RockDove Men's Pufflite Quilted Camp Slippers",
+        "productKey": "rockdove-pufflite-slippers",
+        "cat": "신발",
+        "price": 12.0,
+        "origPrice": 25.0,
+        "prevLow": 12.0,
+        "currency": "USD",
+        "isOverseas": true,
+        "shop": "아마존",
+        "source": "Slickdeals(해외)",
+        "url": "https://slickdeals.net/f/20579067-rockdove-men-s-pufflite-quilted-nylon-indoor-outdoor-camp-slippers-w-memory-foam-collapsible-heel-8-13-various-colors-from-11-99-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+        "postedAt": "12/24 00:05",
+        "verdict": "low",
+        "score": 70,
+        "status": "live",
+        "reasons": [
+          "캠핑 및 백패킹 베이스캠프용 패딩 슬리퍼로 적합",
+          "접이식 힐 디자인으로 착용 편의성 우수"
+        ],
+        "cons": [
+          "미국 직구 및 배대지 필요"
+        ],
+        "hist": [
+          25.0,
+          15.0,
+          12.0
+        ]
+      },
+      {
+        "id": "src-20578461",
+        "title": "Columbia Lost Lager II Beanie Hat",
+        "productKey": "columbia-lost-lager-beanie",
+        "cat": "의류",
+        "price": 8.97,
+        "origPrice": 20.0,
+        "prevLow": 8.97,
+        "currency": "USD",
+        "isOverseas": true,
+        "shop": "Dick's Sporting Goods",
+        "source": "Slickdeals(해외)",
+        "url": "https://slickdeals.net/f/20578461-columbia-lost-lager-ii-beanie-everblue-rose-city-8-97-free-shipping-on-49?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+        "postedAt": "12/23 21:56",
+        "verdict": "low",
+        "score": 72,
+        "status": "live",
+        "reasons": [
+          "동계 산행 및 백패킹 필수품인 방한 비니 특가",
+          "가성비 좋은 콜롬비아 브랜드"
+        ],
+        "cons": [
+          "미국 배대지 이용 필요 또는 합배송 권장"
+        ],
+        "hist": [
+          20.0,
+          12.0,
+          8.97
+        ]
+      },
       {
         "id": "sd-20579067",
         "title": "락도브 맨즈 퍼플라이트 퀼티드 캠프 슬리퍼",
@@ -2013,93 +2103,6 @@
           19.64,
           14.95
         ]
-      },
-      {
-        "id": "deal-tnf-berkeley-field",
-        "title": "노스페이스 버클리 필드 백 5L",
-        "productKey": "tnf-berkeley-field-bag-5l",
-        "cat": "배낭·수납",
-        "price": 23.48,
-        "origPrice": 35.0,
-        "prevLow": 23.48,
-        "currency": "USD",
-        "isOverseas": true,
-        "shop": "아마존",
-        "source": "Slickdeals(해외)",
-        "url": "https://slickdeals.net/f/20560173-the-north-face-berkeley-field-bag-timber-tan-tnf-black-23-48-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-        "postedAt": "12/19 20:07",
-        "verdict": "low",
-        "score": 72,
-        "status": "live",
-        "reasons": [
-          "노스페이스 5L 용량 실용적인 서브 백",
-          "아웃도어 및 일상용으로 활용도 높음"
-        ],
-        "cons": [
-          "미국 아마존 직구 필요"
-        ],
-        "hist": [
-          35.0,
-          23.48
-        ]
-      },
-      {
-        "id": "deal-tnf-jester-sling",
-        "title": "노스페이스 제스터 크로스바디 슬링 백 2.3L",
-        "productKey": "tnf-jester-crossbody-2.3l",
-        "cat": "배낭·수납",
-        "price": 17.68,
-        "origPrice": 30.0,
-        "prevLow": 17.68,
-        "currency": "USD",
-        "isOverseas": true,
-        "shop": "아마존",
-        "source": "Slickdeals(해외)",
-        "url": "https://slickdeals.net/f/20560137-2-3l-the-north-face-jester-crossbody-sling-bag-lemon-mist-pear-17-70-more?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-        "postedAt": "12/19 21:37",
-        "verdict": "low",
-        "score": 70,
-        "status": "live",
-        "reasons": [
-          "가벼운 등산 및 아웃도어 활동용 슬링백",
-          "부담 없는 가격대"
-        ],
-        "cons": [
-          "소형 용량(2.3L)으로 수납 공간 제한적"
-        ],
-        "hist": [
-          30.0,
-          17.68
-        ]
-      },
-      {
-        "id": "deal-757671",
-        "title": "[지마켓] ROKA 기모 후리스 집업",
-        "productKey": "roka-fleece-zipup",
-        "cat": "의류",
-        "price": 24610,
-        "origPrice": 35000,
-        "prevLow": 24000,
-        "currency": "KRW",
-        "isOverseas": false,
-        "shop": "G마켓",
-        "source": "뽐뿌 국내",
-        "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757671",
-        "postedAt": "12/19 15:21",
-        "verdict": "near",
-        "score": 45,
-        "status": "live",
-        "reasons": [
-          "겨울철 야외활동용 기모 후리스 가성비 가격",
-          "무료배송 혜택"
-        ],
-        "cons": [
-          "보유 중인 플리스 및 미드레이어 의류와 용도가 겹칠 수 있음"
-        ],
-        "hist": [
-          35000,
-          24610
-        ]
       }
     ]
   },
@@ -2837,5 +2840,5 @@
       }
     ]
   },
-  "updatedAt": "2026-12-24 13:47 KST"
+  "updatedAt": "2026-12-24 15:53 KST"
 }
