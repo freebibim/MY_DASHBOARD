@@ -1266,41 +1266,41 @@
     }
   ],
   "deals": {
-    "lastRunAt": "2026-12-26 05:31",
+    "lastRunAt": "2026-12-26 07:34",
     "items": [
       {
         "id": "sd-20585937",
-        "title": "Niorasen 메리노 울 블렌드 양말 3켤레",
+        "title": "Niorasen 메리노울 블렌드 삭스 3켤레",
         "productKey": "niorasen-merino-socks",
         "cat": "의류",
         "price": 12.0,
-        "origPrice": 20.0,
+        "origPrice": 18.0,
         "prevLow": 12.0,
         "currency": "USD",
         "isOverseas": true,
         "shop": "Amazon",
         "source": "Slickdeals(해외)",
-        "url": "https://slickdeals.net/f/20585937-12-amazon-3-pairs-niorasen-merino-wool-socks-for-men-women-thermal-winter-crew-warm-socks?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+        "url": "https://slickdeals.net/f/20585937-12-amazon-3-pairs-niorasen-merino-socks-for-men-women-thermal-winter-crew-warm-socks",
         "postedAt": "12/25 20:10",
         "verdict": "low",
-        "score": 85,
+        "score": 82,
         "status": "live",
         "reasons": [
-          "메리노 울 50% 혼방 동계 방한 양말",
-          "3켤레 구성 가성비 우수"
+          "겨울철 등산·백패킹 필수품인 메리노울 블렌드 양말 3켤레 구성 가성비 우수",
+          "보유 중인 의류 및 방한 장비와 조합하여 동계 산행에 활용도 높음"
         ],
         "cons": [
-          "배대지 이용 필요"
+          "해외 직구 상품으로 배송 기간 소요"
         ],
         "hist": [
-          20.0,
+          18.0,
           12.0
         ]
       },
       {
         "id": "sd-20585211",
-        "title": "CAMEL CROWN 남성 방수 스키 자켓",
-        "productKey": "camelcrown-waterproof-ski-jacket",
+        "title": "CAMEL CROWN 남성 마운틴 방수 스키 자켓",
+        "productKey": "camel-crown-waterproof-ski-jacket",
         "cat": "의류",
         "price": 21.99,
         "origPrice": 45.0,
@@ -1309,18 +1309,17 @@
         "isOverseas": true,
         "shop": "Amazon",
         "source": "Slickdeals(해외)",
-        "url": "https://slickdeals.net/f/20585211-camel-crown-men-s-mountain-waterproof-ski-jacket-w-detachable-hood-3-colors-l-xxl-from-21-99-free-shipping-w-prime-or-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+        "url": "https://slickdeals.net/f/20585211-camel-crown-men-s-mountain-waterproof-ski-jacket-w-detachable-hood-3-colors-l-xxl-from-21-99-free-shipping-w-prime-or-35",
         "postedAt": "12/25 08:36",
         "verdict": "low",
         "score": 75,
         "status": "live",
         "reasons": [
-          "L~XXL 사이즈 포함 스펙(188/90)에 맞는 아우터",
-          "방수 마운틴 자켓 특가"
+          "188cm/90kg 스펙에 맞는 L~XXL 사이즈 선택 가능",
+          "동계 아웃도어 및 방한용 방수 자켓으로 부담 없는 가격"
         ],
         "cons": [
-          "보유 중인 아크테릭스/몽벨 자켓과 용도 중복 가능성 (-30)",
-          "배대지 이용 필요"
+          "이미 다양한 아웃도어 하드쉘 및 자켓류 보유 중"
         ],
         "hist": [
           45.0,
@@ -3031,5 +3030,5 @@
       }
     ]
   },
-  "updatedAt": "2026-12-26 06:00 KST"
+  "updatedAt": "2026-12-26 07:34 KST"
 }
