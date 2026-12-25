@@ -1,6 +1,79 @@
 {
   "youtube": [
     {
+      "date": "2026-12-26",
+      "label": "12/26 (토)",
+      "intro": "출근길에 가볍게 듣기 좋은 최신 기술, 과학, 경제 뉴스 및 토크 추천 목록입니다.",
+      "items": [
+        {
+          "vid": "hkEn0ziBsBA",
+          "title": "13배 비싼 등산 재킷, 산에서 차이 나는 건 딱 여기였습니다",
+          "channel": "등산한끗",
+          "cat": "outdoor",
+          "dur": "4:27",
+          "durMin": 4,
+          "pub": "7일 전",
+          "screenRec": true,
+          "why": "등산 장비의 차이점을 설명하는 영상 (주말에 화면으로 보기 좋아요)"
+        },
+        {
+          "vid": "4k_w23C2NU4",
+          "title": "가트너 2027 기술 트렌드 10가지, 3단계로 총정리 | 에이전틱 AI는 거품일까?",
+          "channel": "인사이트마켓",
+          "cat": "tech",
+          "dur": "6:47",
+          "durMin": 7,
+          "pub": "3주 전",
+          "screenRec": false,
+          "why": "향후 기술 트렌드를 빠르게 훑어볼 수 있는 유익한 해설"
+        },
+        {
+          "vid": "gFOS1tHqqeE",
+          "title": "SAP, AI 전환 가속화하며 1만 명 감원 계획: 또 다른 대규모 기술 기업 해고 물결인가?",
+          "channel": "Mint",
+          "cat": "tech",
+          "dur": "4:06",
+          "durMin": 4,
+          "pub": "4주 전",
+          "screenRec": false,
+          "why": "AI 전환에 따른 글로벌 IT 업계 동향을 오디오로 청취하기 좋음"
+        },
+        {
+          "vid": "dmT90gkv7Fg",
+          "title": "SpaceX 인류 역사를 새로 쓰다! 최초로 1단 2단 더블 캐치 성공! 스타십 16차 발사 귀환 및 회수 하이라이트! [항성의 우주속으로]",
+          "channel": "안될과학 Unrealscience",
+          "cat": "science",
+          "dur": "10:27",
+          "durMin": 10,
+          "pub": "2일 전",
+          "screenRec": false,
+          "why": "우주 탐사의 최신 성과를 몰입감 있는 해설로 즐길 수 있음"
+        },
+        {
+          "vid": "vVC2fVZMf1c",
+          "title": "2026년 12월 17일 잡담: 김간지 초대석",
+          "channel": "긴펄",
+          "cat": "talk",
+          "dur": "3:11:32",
+          "durMin": 192,
+          "pub": "8일 전",
+          "screenRec": false,
+          "why": "출근길 지루함을 달래줄 편안한 게스트 토크 콘텐츠"
+        },
+        {
+          "vid": "cbvX7GRT0fs",
+          "title": "보조금 절반에 경영권 70%, TSMC가 드레스덴 간 이유 | 경제는 지금",
+          "channel": "KBS 세계는지금",
+          "cat": "news",
+          "dur": "4:58",
+          "durMin": 5,
+          "pub": "13일 전",
+          "screenRec": false,
+          "why": "글로벌 반도체 산업의 흐름을 짚어주는 시사 뉴스"
+        }
+      ]
+    },
+    {
       "date": "2026-12-25",
       "label": "12/25 (금)",
       "intro": "다양한 분야의 흥미로운 이야기와 해설로 채운 출근길 오디오 청취 추천 10선입니다.",
@@ -2958,5 +3031,5 @@
       }
     ]
   },
-  "updatedAt": "2026-12-26 05:31 KST"
+  "updatedAt": "2026-12-26 06:00 KST"
 }
