@@ -1193,8 +1193,124 @@
     }
   ],
   "deals": {
-    "lastRunAt": "2026-12-25 15:55",
+    "lastRunAt": "2026-12-25 17:47",
     "items": [
+      {
+        "id": "ppomppu-758901",
+        "title": "노스페이스 무브 라이트 EX 하이브리드 다운 코트",
+        "productKey": "thenorthface-move-light-ex-down-coat",
+        "cat": "의류",
+        "price": 213190,
+        "origPrice": 250000,
+        "prevLow": 210000,
+        "currency": "KRW",
+        "isOverseas": false,
+        "shop": "롯데온",
+        "source": "뽐뿌 국내",
+        "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758901",
+        "postedAt": "12/25 07:44",
+        "verdict": "near",
+        "score": 65,
+        "status": "live",
+        "reasons": [
+          "한파 대비 동계 아우터로 활용 가능한 다운 코트",
+          "XS부터 XXXL까지 폭넓은 사이즈 제공"
+        ],
+        "cons": [
+          "백패킹용으로는 부피와 무게가 다소 부담스러울 수 있음"
+        ],
+        "hist": [
+          250000,
+          213190
+        ]
+      },
+      {
+        "id": "ppomppu4-127012",
+        "title": "롯지 미국 250주년 기념 무쇠팬 10.25인치",
+        "productKey": "lodge-250th-cast-iron-skillet-10.25",
+        "cat": "취사·식수",
+        "price": 14.95,
+        "origPrice": 25.0,
+        "prevLow": 14.95,
+        "currency": "USD",
+        "isOverseas": true,
+        "shop": "아마존",
+        "source": "뽐뿌 해외",
+        "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu4&no=127012",
+        "postedAt": "12/19 15:35",
+        "verdict": "low",
+        "score": 75,
+        "status": "live",
+        "reasons": [
+          "미국 250주년 기념 에디션 무쇠팬 특가",
+          "오토캠핑 및 부싯돌 요리에 적합한 내구성"
+        ],
+        "cons": [
+          "무쇠팬 특성상 무게가 무거워 백패킹 휴대 불가"
+        ],
+        "hist": [
+          25.0,
+          14.95
+        ]
+      },
+      {
+        "id": "slickdeals-20585211",
+        "title": "캠멜크라운 맨즈 마운틴 방수 스키 자켓",
+        "productKey": "camelcrown-mountain-waterproof-ski-jacket",
+        "cat": "의류",
+        "price": 21.99,
+        "origPrice": 50.0,
+        "prevLow": 21.99,
+        "currency": "USD",
+        "isOverseas": true,
+        "shop": "아마존",
+        "source": "Slickdeals(해외)",
+        "url": "https://slickdeals.net/f/20585211-camel-crown-men-s-mountain-waterproof-ski-jacket-w-detachable-hood-3-colors-l-xxl-from-21-99-free-shipping-w-prime-or-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+        "postedAt": "12/25 08:36",
+        "verdict": "low",
+        "score": 70,
+        "status": "live",
+        "reasons": [
+          "방수 기능이 포함된 마운틴 재킷으로 아웃도어 활용 가능",
+          "L~XXL 사이즈 제공으로 신체 스펙에 부합"
+        ],
+        "cons": [
+          "브랜드 인지도 및 고기능성 방수 퍼포먼스는 검증 필요"
+        ],
+        "hist": [
+          50.0,
+          21.99
+        ]
+      },
+      {
+        "id": "slickdeals-20583948",
+        "title": "에디바우어 맨즈 레이니어 팬츠",
+        "productKey": "eddiebauer-mens-rainier-pants",
+        "cat": "의류",
+        "price": 19.99,
+        "origPrice": 65.0,
+        "prevLow": 19.99,
+        "currency": "USD",
+        "isOverseas": true,
+        "shop": "Woot",
+        "source": "Slickdeals(해외)",
+        "url": "https://slickdeals.net/f/20583948-eddie-bauer-men-s-rainier-active-performance-ripstop-pants-various-sizes-30-32-36-38-40-19-99-free-shipping-w-prime-or-6-fee-per-order?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+        "postedAt": "12/25 05:00",
+        "verdict": "low",
+        "score": 82,
+        "status": "live",
+        "reasons": [
+          "등산 및 아웃도어용으로 평이 좋은 립스탑 팬츠",
+          "역대급 할인가 적용"
+        ],
+        "cons": [
+          "허리 사이즈 34가 품절이고 36 등 인접 사이즈 위주로 확인 필요"
+        ],
+        "hist": [
+          65.0,
+          19.99
+        ]
+      },
       {
         "id": "amz-lod-250th-10",
         "title": "[아마존] 롯지 미국 250주년 기념 무쇠팬 10.25인치",
@@ -2106,122 +2222,6 @@
           16000,
           13900
         ]
-      },
-      {
-        "id": "lodge-250th-skillet-10",
-        "title": "롯지 미국 250주년 기념 무쇠팬 10.25인치",
-        "productKey": "lodge-250th-skillet",
-        "cat": "취사·식수",
-        "price": 14.95,
-        "origPrice": 19.64,
-        "prevLow": 14.95,
-        "currency": "USD",
-        "isOverseas": true,
-        "shop": "아마존",
-        "source": "뽐뿌 해외",
-        "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu4&no=127012",
-        "postedAt": "12/19 15:35",
-        "verdict": "low",
-        "score": 85,
-        "status": "live",
-        "reasons": [
-          "캠핑 및 백패킹 그리들/팬으로 활용도가 높은 롯지 무쇠팬 250주년 기념 에디션 특가",
-          "역대 최저가 수준의 매력적인 현지가"
-        ],
-        "cons": [
-          "무쇠팬 특성상 무게가 나가 백패킹보다는 오토캠핑이나 미니멀 캠핑에 적합"
-        ],
-        "hist": [
-          19.64,
-          14.95
-        ]
-      },
-      {
-        "id": "leatherman-bit-kit-21",
-        "title": "레더맨 양방향 드라이버 비트 킷 21종",
-        "productKey": "leatherman-bit-kit",
-        "cat": "동계용품",
-        "price": 20.0,
-        "origPrice": 25.0,
-        "prevLow": 20.0,
-        "currency": "USD",
-        "isOverseas": true,
-        "shop": "아마존",
-        "source": "Slickdeals(해외)",
-        "url": "https://slickdeals.net/f/20565051-21-count-leatherman-bit-kit-20-00?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-        "postedAt": "12/21 05:59",
-        "verdict": "low",
-        "score": 82,
-        "status": "live",
-        "reasons": [
-          "아웃도어 멀티툴 장비 유지보수에 필수적인 레더맨 정품 비트 킷 할인",
-          "다양한 규격 포함으로 캠핑 장비 수리 시 유용"
-        ],
-        "cons": [
-          "미국 배대지 이용 필요"
-        ],
-        "hist": [
-          25.0,
-          20.0
-        ]
-      },
-      {
-        "id": "ppomppu4-127012",
-        "title": "롯지 미국 250주년 기념 무쇠팬 10.25인치",
-        "productKey": "lodge-250th-skillet-10.25",
-        "cat": "취사·식수",
-        "price": 14.95,
-        "origPrice": 19.64,
-        "prevLow": 14.95,
-        "currency": "USD",
-        "isOverseas": true,
-        "shop": "아마존",
-        "source": "뽐뿌 해외",
-        "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu4&no=127012",
-        "postedAt": "12/19 15:35",
-        "verdict": "low",
-        "score": 65,
-        "status": "live",
-        "reasons": [
-          "캠핑용 무쇠 그리들/팬으로 활용하기 좋은 250주년 기념 모델",
-          "역대 최저가 수준의 매력적인 현지가"
-        ],
-        "cons": [
-          "무쇠팬 특성상 무게가 나가며 시즈닝 등 별도 관리가 필요함"
-        ],
-        "hist": [
-          19.64,
-          14.95
-        ]
-      },
-      {
-        "id": "ppomppu-758054",
-        "title": "나이키 ACG 써마 핏 후드 재킷",
-        "productKey": "nike-acg-thermafit-hoodie",
-        "cat": "의류",
-        "price": 167070,
-        "origPrice": 220000,
-        "prevLow": 165000,
-        "currency": "KRW",
-        "isOverseas": false,
-        "shop": "롯데온",
-        "source": "뽐뿌 국내",
-        "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758054",
-        "postedAt": "12/21 11:35",
-        "verdict": "near",
-        "score": 65,
-        "status": "live",
-        "reasons": [
-          "동계 아웃도어 활동에 유용한 나이키 ACG 라인 자켓",
-          "110(US L) 사이즈 포함"
-        ],
-        "cons": [
-          "보유 중인 방풍·방수 아우터와 용도가 일부 겹칠 수 있음"
-        ],
-        "hist": [
-          220000,
-          167070
-        ]
       }
     ]
   },
@@ -2959,5 +2959,5 @@
       }
     ]
   },
-  "updatedAt": "2026-12-25 15:55 KST"
+  "updatedAt": "2026-12-25 17:47 KST"
 }
