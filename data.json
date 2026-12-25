@@ -1193,8 +1193,37 @@
     }
   ],
   "deals": {
-    "lastRunAt": "2026-12-24 19:47",
+    "lastRunAt": "2026-12-25 11:43",
     "items": [
+      {
+        "id": "src-lodge250th",
+        "title": "[아마존] 롯지 미국 250주년 기념 무쇠팬 10.25인치",
+        "productKey": "lodge-250th-skillet",
+        "cat": "취사·식수",
+        "price": 14.95,
+        "origPrice": 25.0,
+        "prevLow": 16.0,
+        "currency": "USD",
+        "isOverseas": true,
+        "shop": "아마존",
+        "source": "뽐뿌 해외",
+        "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu4&no=127012",
+        "postedAt": "12/19 15:35",
+        "verdict": "low",
+        "score": 85,
+        "status": "live",
+        "reasons": [
+          "캠핑 무쇠팬으로 유명한 롯지 250주년 기념 한정판 특가",
+          "10.25인치 범용성 좋은 사이즈"
+        ],
+        "cons": [
+          "무쇠팬 특유의 시즈닝 및 무게 관리 필요"
+        ],
+        "hist": [
+          25.0,
+          14.95
+        ]
+      },
       {
         "id": "bb-758791",
         "title": "블랙야크 퀄팅 하이넥 구스다운 자켓",
@@ -2192,35 +2221,6 @@
           19.64,
           14.95
         ]
-      },
-      {
-        "id": "src-20560173",
-        "title": "노스페이스 버클리 필드 백 5L",
-        "productKey": "thenorthface-berkeley-field-bag-5l",
-        "cat": "배낭·수납",
-        "price": 23.48,
-        "origPrice": 35.0,
-        "prevLow": 23.48,
-        "currency": "USD",
-        "isOverseas": true,
-        "shop": "아마존",
-        "source": "Slickdeals(해외)",
-        "url": "https://slickdeals.net/f/20560173-the-north-face-berkeley-field-bag-timber-tan-tnf-black-23-48-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-        "postedAt": "12/19 20:07",
-        "verdict": "low",
-        "score": 72,
-        "status": "live",
-        "reasons": [
-          "가벼운 아웃도어 활동이나 일상용으로 좋은 노스페이스 5L 크로스백",
-          "현지가 $23.48 무배 조건으로 부담 없는 가격"
-        ],
-        "cons": [
-          "배낭이나 대형 백팩이 아닌 소형 크로스/필드 백 용도"
-        ],
-        "hist": [
-          35.0,
-          23.48
-        ]
       }
     ]
   },
@@ -2958,5 +2958,5 @@
       }
     ]
   },
-  "updatedAt": "2026-12-25 09:45 KST"
+  "updatedAt": "2026-12-25 11:43 KST"
 }
