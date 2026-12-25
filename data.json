@@ -1193,8 +1193,38 @@
     }
   ],
   "deals": {
-    "lastRunAt": "2026-12-25 23:40",
+    "lastRunAt": "2026-12-26 03:38",
     "items": [
+      {
+        "id": "camel-crown-ski-jacket-01",
+        "title": "카멜크라운 남성 마운틴 방수 스키 자켓 (탈부착 후드)",
+        "productKey": "camel-crown-mountain-ski-jacket",
+        "cat": "의류",
+        "price": 21.99,
+        "origPrice": 45.0,
+        "prevLow": 25.0,
+        "currency": "USD",
+        "isOverseas": true,
+        "shop": "아마존",
+        "source": "Slickdeals(해외)",
+        "url": "https://slickdeals.net/f/20585211-camel-crown-men-s-mountain-waterproof-ski-jacket-w-detachable-hood-3-colors-l-xxl-from-21-99-free-shipping-w-prime-or-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+        "postedAt": "12/25 08:36",
+        "verdict": "low",
+        "score": 65,
+        "status": "live",
+        "reasons": [
+          "188cm/90kg 스펙에 맞는 L~XXL 여유 있는 사이즈 제공",
+          "동계 아웃도어 및 방한용으로 활용하기 좋은 방수 자켓 특가"
+        ],
+        "cons": [
+          "미국 배대지 이용 필요",
+          "보유 중인 아크테릭스 및 몽벨 헤비 아우터와 용도가 일부 겹칠 수 있음"
+        ],
+        "hist": [
+          45.0,
+          21.99
+        ]
+      },
       {
         "id": "sd-20585211",
         "title": "카멜크라운 남성 마운틴 방수 스키 자켓",
@@ -2193,36 +2223,6 @@
           120.0,
           52.47
         ]
-      },
-      {
-        "id": "ppomppu-758220",
-        "title": "[무신사] 내셔널지오그래픽 쿠온 아웃포켓 구스다운 N244UDW100",
-        "productKey": "nationalgeographic-kuon-goose-down",
-        "cat": "의류",
-        "price": 156410,
-        "origPrice": 250000,
-        "prevLow": 160000,
-        "currency": "KRW",
-        "isOverseas": false,
-        "shop": "무신사",
-        "source": "뽐뿌 국내",
-        "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758220",
-        "postedAt": "12/22 06:25",
-        "verdict": "low",
-        "score": 75,
-        "status": "live",
-        "reasons": [
-          "동계 아웃도어 및 일상용으로 활용하기 좋은 구스다운 재킷 특가",
-          "페이코 즉시 할인 및 적립금 중복 활용 가능"
-        ],
-        "cons": [
-          "동계 백패킹용 전문 헤비다운으로는 무게감이 다소 있음"
-        ],
-        "hist": [
-          250000,
-          160000,
-          156410
-        ]
       }
     ]
   },
@@ -2960,5 +2960,5 @@
       }
     ]
   },
-  "updatedAt": "2026-12-26 01:37 KST"
+  "updatedAt": "2026-12-26 03:39 KST"
 }
