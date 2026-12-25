@@ -1193,8 +1193,38 @@
     }
   ],
   "deals": {
-    "lastRunAt": "2026-12-25 21:42",
+    "lastRunAt": "2026-12-25 23:40",
     "items": [
+      {
+        "id": "sd-20585211",
+        "title": "카멜크라운 남성 마운틴 방수 스키 자켓",
+        "productKey": "camel-crown-waterproof-ski-jacket",
+        "cat": "의류",
+        "price": 21.99,
+        "origPrice": 35.0,
+        "prevLow": 21.99,
+        "currency": "USD",
+        "isOverseas": true,
+        "shop": "Amazon",
+        "source": "Slickdeals(해외)",
+        "url": "https://slickdeals.net/f/20585211-camel-crown-men-s-mountain-waterproof-ski-jacket-w-detachable-hood-3-colors-l-xxl-from-21-99-free-shipping-w-prime-or-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+        "postedAt": "12/25 08:36",
+        "verdict": "low",
+        "score": 65,
+        "status": "live",
+        "reasons": [
+          "188cm/90kg 스펙에 맞는 L-XXL 사이즈 포함",
+          "동계 아웃도어 및 방한용으로 활용 가능한 방수 자켓 특가"
+        ],
+        "cons": [
+          "미국 직구 상품으로 배대지 이용 필요",
+          "전문 산악용 브랜드 대비 성능은 보급형 수준"
+        ],
+        "hist": [
+          35.0,
+          21.99
+        ]
+      },
       {
         "id": "ppomppu-758919",
         "title": "[SSG] 블랙야크 L퍼카라 롱 다운자켓",
@@ -2193,37 +2223,6 @@
           160000,
           156410
         ]
-      },
-      {
-        "id": "slickdeals-20570535",
-        "title": "[아디다스] 테렉스 스카이체이서 AX5 여성용 하이킹화",
-        "productKey": "adidas-terrex-skychaser-ax5",
-        "cat": "신발",
-        "price": 35,
-        "origPrice": 50,
-        "prevLow": 45,
-        "currency": "USD",
-        "isOverseas": true,
-        "shop": "아디다스",
-        "source": "Slickdeals(해외)",
-        "url": "https://slickdeals.net/f/20570535-adidas-terrex-skychaser-ax5-hiking-shoes-beige-grey-two-tent-green-35-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-        "postedAt": "12/22 04:35",
-        "verdict": "low",
-        "score": 65,
-        "status": "live",
-        "reasons": [
-          "아디다스 테렉스 라인 하이킹화 특가 ($35)",
-          "무료 배송 혜택 포함"
-        ],
-        "cons": [
-          "여성용 모델 및 제한된 사이즈만 할인 적용",
-          "보유 중인 신발 사이즈(290mm)와 무관한 여성용 제품"
-        ],
-        "hist": [
-          50,
-          45,
-          35
-        ]
       }
     ]
   },
@@ -2961,5 +2960,5 @@
       }
     ]
   },
-  "updatedAt": "2026-12-25 21:42 KST"
+  "updatedAt": "2026-12-25 23:41 KST"
 }
