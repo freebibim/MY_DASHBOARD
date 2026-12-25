@@ -1193,8 +1193,98 @@
     }
   ],
   "deals": {
-    "lastRunAt": "2026-12-25 19:40",
+    "lastRunAt": "2026-12-25 21:42",
     "items": [
+      {
+        "id": "ppomppu-758919",
+        "title": "[SSG] 블랙야크 L퍼카라 롱 다운자켓",
+        "productKey": "blackyak-l-fur-kara-long-down",
+        "cat": "의류",
+        "price": 113225,
+        "origPrice": 250000,
+        "prevLow": 120000,
+        "currency": "KRW",
+        "isOverseas": false,
+        "shop": "SSG",
+        "source": "뽐뿌 국내",
+        "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758919",
+        "postedAt": "12/25 11:19",
+        "verdict": "low",
+        "score": 75,
+        "status": "live",
+        "reasons": [
+          "한겨울 야외 활동 및 방한용으로 활용하기 좋은 다운 자켓 특가",
+          "쿠폰 적용 시 역대급 할인가 제공"
+        ],
+        "cons": [
+          "코트형 디자인으로 격렬한 백패킹용보다는 동계 베이스캠프나 일상 겸용으로 적합"
+        ],
+        "hist": [
+          250000,
+          120000,
+          113225
+        ]
+      },
+      {
+        "id": "ppomppu-758915",
+        "title": "[SSG] 네파 공용 프리미아 구스롱 벤치파카",
+        "productKey": "nepa-premia-goose-long-parka",
+        "cat": "의류",
+        "price": 143090,
+        "origPrice": 300000,
+        "prevLow": 150000,
+        "currency": "KRW",
+        "isOverseas": false,
+        "shop": "SSG",
+        "source": "뽐뿌 국내",
+        "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758915",
+        "postedAt": "12/25 10:20",
+        "verdict": "low",
+        "score": 78,
+        "status": "live",
+        "reasons": [
+          "웰딩 방식으로 콜드스팟을 줄여 방한 성능이 우수한 구스 롱다운",
+          "혹한기 동계 아웃도어 및 대기 시 체온 유지에 탁월"
+        ],
+        "cons": [
+          "롱파카 특유의 기장감이 있어 활동적인 산행보다는 정적인 캠핑에 최적"
+        ],
+        "hist": [
+          300000,
+          150000,
+          143090
+        ]
+      },
+      {
+        "id": "slickdeals-20585211",
+        "title": "[Amazon] CAMEL CROWN Men's Mountain Waterproof Ski Jacket",
+        "productKey": "camelcrown-waterproof-ski-jacket",
+        "cat": "의류",
+        "price": 2199,
+        "origPrice": 5000,
+        "prevLow": 2500,
+        "currency": "USD",
+        "isOverseas": true,
+        "shop": "Amazon",
+        "source": "Slickdeals(해외)",
+        "url": "https://slickdeals.net/f/20585211-camel-crown-men-s-mountain-waterproof-ski-jacket-w-detachable-hood-3-colors-l-xxl-from-21-99-free-shipping-w-prime-or-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+        "postedAt": "12/25 08:36",
+        "verdict": "low",
+        "score": 82,
+        "status": "live",
+        "reasons": [
+          "방수 기능이 포함된 마운틴 스키 자켓으로 가성비 뛰어난 가격",
+          "다양한 사이즈(L~XXL) 선택 가능하여 체격이 큰 사용자에게 적합"
+        ],
+        "cons": [
+          "해외 직구 상품으로 배송 기간 소요"
+        ],
+        "hist": [
+          5000,
+          2500,
+          2199
+        ]
+      },
       {
         "id": "src-127012",
         "title": "롯지 미국 250주년 기념 무쇠팬 10.25인치",
@@ -1309,35 +1399,6 @@
         "hist": [
           25.0,
           14.95
-        ]
-      },
-      {
-        "id": "slickdeals-20585211",
-        "title": "캠멜크라운 맨즈 마운틴 방수 스키 자켓",
-        "productKey": "camelcrown-mountain-waterproof-ski-jacket",
-        "cat": "의류",
-        "price": 21.99,
-        "origPrice": 50.0,
-        "prevLow": 21.99,
-        "currency": "USD",
-        "isOverseas": true,
-        "shop": "아마존",
-        "source": "Slickdeals(해외)",
-        "url": "https://slickdeals.net/f/20585211-camel-crown-men-s-mountain-waterproof-ski-jacket-w-detachable-hood-3-colors-l-xxl-from-21-99-free-shipping-w-prime-or-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-        "postedAt": "12/25 08:36",
-        "verdict": "low",
-        "score": 70,
-        "status": "live",
-        "reasons": [
-          "방수 기능이 포함된 마운틴 재킷으로 아웃도어 활용 가능",
-          "L~XXL 사이즈 제공으로 신체 스펙에 부합"
-        ],
-        "cons": [
-          "브랜드 인지도 및 고기능성 방수 퍼포먼스는 검증 필요"
-        ],
-        "hist": [
-          50.0,
-          21.99
         ]
       },
       {
@@ -2163,65 +2224,6 @@
           45,
           35
         ]
-      },
-      {
-        "id": "slickdeals-20567232",
-        "title": "[노드스트롬랙] 코토팍시 멘즈 레플레토 650 필파워 다운 푸퍼 자켓",
-        "productKey": "cotopaxi-repleto-down-jacket",
-        "cat": "의류",
-        "price": 52.47,
-        "origPrice": 120,
-        "prevLow": 60,
-        "currency": "USD",
-        "isOverseas": true,
-        "shop": "Nordstrom Rack",
-        "source": "Slickdeals(해외)",
-        "url": "https://slickdeals.net/f/20567232-cotopaxi-men-s-repleto-650-fill-power-down-puffer-jacket-2-colors-size-l-xl-xxl-52-47-free-shipping-on-89?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-        "postedAt": "12/22 00:01",
-        "verdict": "low",
-        "score": 82,
-        "status": "live",
-        "reasons": [
-          "650 필파워 다운 자켓을 $50대 파격가에 구매 가능",
-          "사용자 상의 스펙(110/US L)에 맞는 L~XXL 사이즈 재고 존재"
-        ],
-        "cons": [
-          "미국내 배송비 무료 조건 맞추기 필요($89 이상)"
-        ],
-        "hist": [
-          120,
-          60,
-          52.47
-        ]
-      },
-      {
-        "id": "deal-01",
-        "title": "[아디다스] 테렉스 스카이체이서 AX5 여성 등산화",
-        "productKey": "adidas-terrex-skychaser-ax5",
-        "cat": "신발",
-        "price": 35,
-        "origPrice": 50,
-        "prevLow": 35,
-        "currency": "USD",
-        "isOverseas": true,
-        "shop": "adidas.com",
-        "source": "Slickdeals(해외)",
-        "url": "https://slickdeals.net/f/20570535-adidas-terrex-skychaser-ax5-hiking-shoes-beige-grey-two-tent-green-35-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-        "postedAt": "12/22 04:35",
-        "verdict": "low",
-        "score": 65,
-        "status": "live",
-        "reasons": [
-          "코드 적용 시 $35 역대급 핫딜",
-          "무료 배송 포함"
-        ],
-        "cons": [
-          "여성용 사이즈 한정, 사용자 사이즈(290mm)와 무관"
-        ],
-        "hist": [
-          50,
-          35
-        ]
       }
     ]
   },
@@ -2959,5 +2961,5 @@
       }
     ]
   },
-  "updatedAt": "2026-12-25 19:40 KST"
+  "updatedAt": "2026-12-25 21:42 KST"
 }
