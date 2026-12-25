@@ -1193,8 +1193,66 @@
     }
   ],
   "deals": {
-    "lastRunAt": "2026-12-25 17:47",
+    "lastRunAt": "2026-12-25 19:40",
     "items": [
+      {
+        "id": "src-127012",
+        "title": "롯지 미국 250주년 기념 무쇠팬 10.25인치",
+        "productKey": "lodge-250th-skillet-10.25",
+        "cat": "취사·식수",
+        "price": 14.95,
+        "origPrice": 19.64,
+        "prevLow": 14.95,
+        "currency": "USD",
+        "isOverseas": true,
+        "shop": "아마존",
+        "source": "뽐뿌 해외",
+        "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu4&no=127012",
+        "postedAt": "12/19 15:35",
+        "verdict": "low",
+        "score": 85,
+        "status": "live",
+        "reasons": [
+          "캠핑용 그리들 및 무쇠팬으로 인기 높은 롯지 250주년 기념 모델",
+          "역대급 할인된 현지가 $14.95로 가성비 극상"
+        ],
+        "cons": [
+          "무쇠 팬 특성상 무게가 무거워 백패킹용으로는 부적합하며 오캠/미니멀용"
+        ],
+        "hist": [
+          19.64,
+          14.95
+        ]
+      },
+      {
+        "id": "src-20585211",
+        "title": "카멜크라운 맨즈 마운틴 방수 스키 자켓",
+        "productKey": "camel-crown-mountain-waterproof-ski-jacket",
+        "cat": "의류",
+        "price": 21.99,
+        "origPrice": 35.0,
+        "prevLow": 21.99,
+        "currency": "USD",
+        "isOverseas": true,
+        "shop": "아마존",
+        "source": "Slickdeals(해외)",
+        "url": "https://slickdeals.net/f/20585211-camel-crown-mountain-waterproof-ski-jacket-w-detachable-hood-3-colors-l-xxl-from-21-99-free-shipping-w-prime-or-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+        "postedAt": "12/25 08:36",
+        "verdict": "low",
+        "score": 65,
+        "status": "live",
+        "reasons": [
+          "188cm/90kg 스펙에 맞는 L~XXL 사이즈 구성 및 방수 아웃도어 자켓 특가",
+          "겨울철 등산 및 방한용으로 부담 없이 입기 좋은 가격"
+        ],
+        "cons": [
+          "보유 중인 하드쉘(몽벨 스톰크루저 등)과 용도가 겹치거나 성능 차이가 있을 수 있음"
+        ],
+        "hist": [
+          35.0,
+          21.99
+        ]
+      },
       {
         "id": "ppomppu-758901",
         "title": "노스페이스 무브 라이트 EX 하이브리드 다운 코트",
@@ -2164,64 +2222,6 @@
           50,
           35
         ]
-      },
-      {
-        "id": "deal-02",
-        "title": "[코토파시] 렙레토 650 필파워 다운 푸퍼 자켓",
-        "productKey": "cotopaxi-repleto-down-jacket",
-        "cat": "의류",
-        "price": 52.5,
-        "origPrice": 89,
-        "prevLow": 52.5,
-        "currency": "USD",
-        "isOverseas": true,
-        "shop": "Nordstrom Rack",
-        "source": "Slickdeals(해외)",
-        "url": "https://slickdeals.net/f/20567232-cotopaxi-men-s-repleto-650-fill-power-down-puffer-jacket-2-colors-size-l-xl-xxl-52-47-free-shipping-on-89?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-        "postedAt": "12/22 00:01",
-        "verdict": "low",
-        "score": 85,
-        "status": "live",
-        "reasons": [
-          "650 필파워 다운 자켓 $52.50 초특가",
-          "L ~ XXL 빅사이즈 포함으로 110(US L) 스펙에 적합"
-        ],
-        "cons": [
-          "배대지 이용 필요"
-        ],
-        "hist": [
-          89,
-          52.5
-        ]
-      },
-      {
-        "id": "ppom-758115",
-        "title": "듀얼 마그네틱 손난로 6000mAh",
-        "productKey": "generic-magnetic-handwarmer-6000",
-        "cat": "동계용품",
-        "price": 13900,
-        "origPrice": 16000,
-        "prevLow": 13900,
-        "currency": "KRW",
-        "isOverseas": false,
-        "shop": "11번가",
-        "source": "뽐뿌 국내",
-        "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758115",
-        "postedAt": "12/22 00:19",
-        "verdict": "low",
-        "score": 75,
-        "status": "live",
-        "reasons": [
-          "동계 백패킹 필수품인 휴대용 손난로 특가",
-          "마그네틱 분리형으로 활용도 높음"
-        ],
-        "cons": [
-          "배터리 용량이 메인 보조배터리 대용으로는 다소 아쉬움"
-        ],
-        "hist": [
-          16000,
-          13900
-        ]
       }
     ]
   },
@@ -2959,5 +2959,5 @@
       }
     ]
   },
-  "updatedAt": "2026-12-25 17:47 KST"
+  "updatedAt": "2026-12-25 19:40 KST"
 }
