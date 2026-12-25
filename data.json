@@ -1193,8 +1193,38 @@
     }
   ],
   "deals": {
-    "lastRunAt": "2026-12-25 11:43",
+    "lastRunAt": "2026-12-25 15:55",
     "items": [
+      {
+        "id": "amz-lod-250th-10",
+        "title": "[아마존] 롯지 미국 250주년 기념 무쇠팬 10.25인치",
+        "productKey": "lodge-250th-skillet-10.25",
+        "cat": "취사·식수",
+        "price": 14.95,
+        "origPrice": 19.64,
+        "prevLow": 14.95,
+        "currency": "USD",
+        "isOverseas": true,
+        "shop": "아마존",
+        "source": "뽐뿌 해외",
+        "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu4&no=127012",
+        "postedAt": "12/19 15:35",
+        "verdict": "low",
+        "score": 65,
+        "status": "live",
+        "reasons": [
+          "250주년 기념 에디션 무쇠팬 역대급 할인가",
+          "캠핑 그리들 및 화로대 조리용으로 적합"
+        ],
+        "cons": [
+          "무쇠팬 특성상 무게가 나가 백패킹용으로는 부적합",
+          "직배송비 또는 배대지 비용 발생"
+        ],
+        "hist": [
+          19.64,
+          14.95
+        ]
+      },
       {
         "id": "src-lodge250th",
         "title": "[아마존] 롯지 미국 250주년 기념 무쇠팬 10.25인치",
@@ -2192,35 +2222,6 @@
           220000,
           167070
         ]
-      },
-      {
-        "id": "src-127012",
-        "title": "[아마존] 롯지 미국 250주년 기념 무쇠팬 10.25인치",
-        "productKey": "lodge-250th-skillet-10.25",
-        "cat": "취사·식수",
-        "price": 14.95,
-        "origPrice": 19.64,
-        "prevLow": 14.95,
-        "currency": "USD",
-        "isOverseas": true,
-        "shop": "아마존",
-        "source": "뽐뿌 해외",
-        "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu4&no=127012",
-        "postedAt": "12/19 15:35",
-        "verdict": "low",
-        "score": 75,
-        "status": "live",
-        "reasons": [
-          "캠핑 및 야외 요리에 활용하기 좋은 롯지 250주년 기념 무쇠팬 특가",
-          "미국 현지가 기준 역대급 할인 가격"
-        ],
-        "cons": [
-          "무쇠팬 특성상 무게가 나가며 시즈닝 관리가 필요함"
-        ],
-        "hist": [
-          19.64,
-          14.95
-        ]
       }
     ]
   },
@@ -2958,5 +2959,5 @@
       }
     ]
   },
-  "updatedAt": "2026-12-25 13:49 KST"
+  "updatedAt": "2026-12-25 15:55 KST"
 }
