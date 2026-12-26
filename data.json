@@ -1266,8 +1266,66 @@
     }
   ],
   "deals": {
-    "lastRunAt": "2026-12-26 09:45",
+    "lastRunAt": "2026-12-26 15:42",
     "items": [
+      {
+        "id": "src-759001",
+        "title": "스노우피크 시티캠퍼 후드 헤비 다운 자켓 코코아",
+        "productKey": "snowpeak-citycamper-heavydown",
+        "cat": "의류",
+        "price": 192100,
+        "origPrice": 250000,
+        "prevLow": 190000,
+        "currency": "KRW",
+        "isOverseas": false,
+        "shop": "29CM",
+        "source": "뽐뿌 국내",
+        "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=759001",
+        "postedAt": "12/26 05:50",
+        "verdict": "near",
+        "score": 60,
+        "status": "live",
+        "reasons": [
+          "한겨울 아우터로 활용하기 좋은 볼륨감 있는 헤비 다운 자켓",
+          "데일리에 착용하기 좋은 코코아 컬러"
+        ],
+        "cons": [
+          "백패킹용으로는 부피와 무게가 다소 부담될 수 있음"
+        ],
+        "hist": [
+          250000,
+          192100
+        ]
+      },
+      {
+        "id": "src-127012",
+        "title": "롯지 미국 250주년 기념 무쇠팬 10.25인치",
+        "productKey": "lodge-250th-skillet-10.25",
+        "cat": "취사·식수",
+        "price": 14.95,
+        "origPrice": 19.64,
+        "prevLow": 14.95,
+        "currency": "USD",
+        "isOverseas": true,
+        "shop": "아마존",
+        "source": "뽐뿌 해외",
+        "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu4&no=127012",
+        "postedAt": "12/19 15:35",
+        "verdict": "low",
+        "score": 65,
+        "status": "live",
+        "reasons": [
+          "캠핑 및 오토캠핑용 그리들/무쇠팬으로 인기 있는 롯지 250주년 기념 모델",
+          "역대급 할인가 적용"
+        ],
+        "cons": [
+          "무쇠팬 특성상 무게가 나가 백패킹용으로는 부적합"
+        ],
+        "hist": [
+          19.64,
+          14.95
+        ]
+      },
       {
         "id": "sd-20585937",
         "title": "니오라센 메리노 울 블렌드 양말 3켤레",
@@ -1473,35 +1531,6 @@
           5000,
           2500,
           2199
-        ]
-      },
-      {
-        "id": "src-127012",
-        "title": "롯지 미국 250주년 기념 무쇠팬 10.25인치",
-        "productKey": "lodge-250th-skillet-10.25",
-        "cat": "취사·식수",
-        "price": 14.95,
-        "origPrice": 19.64,
-        "prevLow": 14.95,
-        "currency": "USD",
-        "isOverseas": true,
-        "shop": "아마존",
-        "source": "뽐뿌 해외",
-        "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu4&no=127012",
-        "postedAt": "12/19 15:35",
-        "verdict": "low",
-        "score": 85,
-        "status": "live",
-        "reasons": [
-          "캠핑용 그리들 및 무쇠팬으로 인기 높은 롯지 250주년 기념 모델",
-          "역대급 할인된 현지가 $14.95로 가성비 극상"
-        ],
-        "cons": [
-          "무쇠 팬 특성상 무게가 무거워 백패킹용으로는 부적합하며 오캠/미니멀용"
-        ],
-        "hist": [
-          19.64,
-          14.95
         ]
       },
       {
@@ -2264,35 +2293,6 @@
           350000,
           161838
         ]
-      },
-      {
-        "id": "deal-nepa-canneto-01",
-        "title": "[지마켓] NEPA 남녀공용 고어텍스 칸네토 트레킹화",
-        "productKey": "nepa-canneto",
-        "cat": "신발",
-        "price": 79870,
-        "origPrice": 120000,
-        "prevLow": 85000,
-        "currency": "KRW",
-        "isOverseas": false,
-        "shop": "지마켓",
-        "source": "뽐뿌 국내",
-        "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758315",
-        "postedAt": "12/22 10:10",
-        "verdict": "low",
-        "score": 65,
-        "status": "live",
-        "reasons": [
-          "비브람 트랙션 아웃솔로 접지력 우수",
-          "고어텍스 방수 기능 탑재된 트레킹화 특가"
-        ],
-        "cons": [
-          "사이즈가 250까지로 제한적이라 사용자(290mm)에게는 맞지 않음"
-        ],
-        "hist": [
-          120000,
-          79870
-        ]
       }
     ]
   },
@@ -3030,5 +3030,5 @@
       }
     ]
   },
-  "updatedAt": "2026-12-26 13:40 KST"
+  "updatedAt": "2026-12-26 15:43 KST"
 }
