@@ -1189,8 +1189,95 @@
     }
   ],
   "deals": {
-    "lastRunAt": "2026-12-27 05:26",
+    "lastRunAt": "2026-12-27 07:27",
     "items": [
+      {
+        "id": "item-01",
+        "title": "GVDV 1200D 접이식 캠핑 야전침대 w/ 2면 매트리스",
+        "productKey": "gvdv-folding-cot",
+        "cat": "가구·스틱",
+        "price": 39.9,
+        "origPrice": 50.0,
+        "prevLow": 39.9,
+        "currency": "USD",
+        "isOverseas": true,
+        "shop": "Walmart",
+        "source": "Slickdeals(해외)",
+        "url": "https://slickdeals.net/f/20591004-39-89-gvdv-folding-camping-cot-with-2-sided-comfort-mattress-75-28-at-walmart-com",
+        "postedAt": "12/26 18:43",
+        "verdict": "low",
+        "score": 65,
+        "status": "live",
+        "reasons": [
+          "75x28인치 규격으로 체격이 큰 사용자도 편안한 수면 가능",
+          "양면 매트리스 포함 구성으로 가성비 뛰어남"
+        ],
+        "cons": [
+          "부피와 무게가 나가 백패킹용으로는 부적합하며 오토캠핑용에 적합"
+        ],
+        "hist": [
+          50.0,
+          39.9
+        ]
+      },
+      {
+        "id": "item-02",
+        "title": "REI 시즌 이월 아웃도어 의류 및 자켓류 최대 50% 할인",
+        "productKey": "rei-past-season-apparel",
+        "cat": "의류",
+        "price": 70.0,
+        "origPrice": 140.0,
+        "prevLow": 70.0,
+        "currency": "USD",
+        "isOverseas": true,
+        "shop": "REI",
+        "source": "Slickdeals(해외)",
+        "url": "https://slickdeals.net/f/20590560-rei-up-to-50-off-past-season-styles-clothing-jackets-cycling-fitness-apparel-more-free-shipping-for-rei-members-or-on-100",
+        "postedAt": "12/26 14:46",
+        "verdict": "low",
+        "score": 75,
+        "status": "live",
+        "reasons": [
+          "유명 아웃도어 편집숍 REI의 지난 시즌 의류 및 자켓류 최대 반값 할인",
+          "동계 산행 및 아웃도어 활동에 필요한 기능성 의류를 합리적인 가격에 구매 가능"
+        ],
+        "cons": [
+          "이월 상품 특성상 인기 사이즈와 컬러가 빠르게 품절될 수 있음"
+        ],
+        "hist": [
+          140.0,
+          70.0
+        ]
+      },
+      {
+        "id": "item-03",
+        "title": "롯지 미국 250주년 기념 무쇠팬 10.25인치",
+        "productKey": "lodge-250th-skillet",
+        "cat": "취사·식수",
+        "price": 14.95,
+        "origPrice": 25.0,
+        "prevLow": 14.95,
+        "currency": "USD",
+        "isOverseas": true,
+        "shop": "Amazon",
+        "source": "뽐뿌 해외",
+        "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu4&no=127012",
+        "postedAt": "12/19 15:35",
+        "verdict": "low",
+        "score": 70,
+        "status": "live",
+        "reasons": [
+          "캠핑용 무쇠팬으로 유명한 롯지의 250주년 기념 모델 할인",
+          "10.25인치 범용성 좋은 사이즈"
+        ],
+        "cons": [
+          "무쇠팬 특유의 무거운 무게로 오토캠핑 및 차량 이동 시에만 활용 가능"
+        ],
+        "hist": [
+          25.0,
+          14.95
+        ]
+      },
       {
         "id": "sd-20591004",
         "title": "GVDV 1200D 휴대용 폴딩 캠핑 야전침대 (75\" x 28\")",
@@ -2124,93 +2211,6 @@
           220000,
           169000
         ]
-      },
-      {
-        "id": "item-lodge-skillet-250th",
-        "title": "롯지 미국 250주년 기념 무쇠팬 10.25인치",
-        "productKey": "lodge-250th-skillet-10.25",
-        "cat": "취사·식수",
-        "price": 14.95,
-        "origPrice": 25.0,
-        "prevLow": 16.0,
-        "currency": "USD",
-        "isOverseas": true,
-        "shop": "아마존",
-        "source": "뽐뿌 해외",
-        "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu4&no=127012",
-        "postedAt": "12/19 15:35",
-        "verdict": "low",
-        "score": 75,
-        "status": "live",
-        "reasons": [
-          "캠핑 및 오토캠핑 그리디용으로 훌륭한 250주년 기념 한정판 무쇠팬",
-          "직구가 기준 매우 저렴한 특가 가격대"
-        ],
-        "cons": [
-          "무쇠팬 특성상 무게가 나가 백패킹용으로는 부적합"
-        ],
-        "hist": [
-          25.0,
-          14.95
-        ]
-      },
-      {
-        "id": "item-rockdove-camp-slippers",
-        "title": "RockDove 멘즈 퍼플라이트 아웃도어 캠프 슬리퍼",
-        "productKey": "rockdove-pufflite-slipper",
-        "cat": "신발",
-        "price": 12.0,
-        "origPrice": 20.0,
-        "prevLow": 15.0,
-        "currency": "USD",
-        "isOverseas": true,
-        "shop": "아마존",
-        "source": "Slickdeals(해외)",
-        "url": "https://slickdeals.net/f/20579067-rockdove-men-s-pufflite-quilted-nylon-indoor-outdoor-camp-slippers-w-memory-foam-collapsible-heel-8-13-various-colors-from-11-99-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-        "postedAt": "12/24 00:05",
-        "verdict": "low",
-        "score": 78,
-        "status": "live",
-        "reasons": [
-          "동계 캠핑 및 백패킹 베이스캠프에서 텐트 밖을 나설 때 유용한 퀼티드 나일론 슬리퍼",
-          "발 사이즈 290mm에 맞는 큰 사이즈 옵션 선택 가능"
-        ],
-        "cons": [
-          "해외 직구 상품으로 배송 기간 소요"
-        ],
-        "hist": [
-          20.0,
-          12.0
-        ]
-      },
-      {
-        "id": "item-columbia-lost-lager-beanie",
-        "title": "컬럼비아 로스트 라거 II 비니",
-        "productKey": "columbia-lost-lager-beanie",
-        "cat": "동계용품",
-        "price": 8.97,
-        "origPrice": 20.0,
-        "prevLow": 10.0,
-        "currency": "USD",
-        "isOverseas": true,
-        "shop": "Dick's Sporting Goods",
-        "source": "Slickdeals(해외)",
-        "url": "https://slickdeals.net/f/20578461-columbia-lost-lager-ii-beanie-everblue-rose-city-8-97-free-shipping-on-49?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-        "postedAt": "12/23 21:56",
-        "verdict": "low",
-        "score": 80,
-        "status": "live",
-        "reasons": [
-          "동계 등산 및 백패킹 필수 보온 아이템인 방한 비니 특가",
-          "부피가 작고 가벼워 겨울철 체온 유지에 탁월"
-        ],
-        "cons": [
-          "미국내 무료배송 기준 금액 충족 필요"
-        ],
-        "hist": [
-          20.0,
-          8.97
-        ]
       }
     ]
   },
@@ -2948,5 +2948,5 @@
       }
     ]
   },
-  "updatedAt": "2026-12-27 05:57 KST"
+  "updatedAt": "2026-12-27 07:27 KST"
 }
