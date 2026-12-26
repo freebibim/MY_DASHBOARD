@@ -1266,8 +1266,96 @@
     }
   ],
   "deals": {
-    "lastRunAt": "2026-12-26 17:36",
+    "lastRunAt": "2026-12-26 19:28",
     "items": [
+      {
+        "id": "ppom-759031",
+        "title": "노스페이스 남성 히말라얀 파카 RDS 다운",
+        "productKey": "thenorthface-himalayan-parka",
+        "cat": "의류",
+        "price": 589200,
+        "origPrice": 650000,
+        "prevLow": 600000,
+        "currency": "KRW",
+        "isOverseas": false,
+        "shop": "롯데백화점",
+        "source": "뽐뿌 국내",
+        "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=759031",
+        "postedAt": "12/26 10:00",
+        "verdict": "low",
+        "score": 65,
+        "status": "live",
+        "reasons": [
+          "한겨울 한파 및 야외활동에 적합한 대장급 다운 패딩",
+          "RDS 인증 구스다운 충전재 사용"
+        ],
+        "cons": [
+          "고가의 가격대",
+          "격렬한 백패킹 보다는 동계 베이스캠프 및 혹한기용"
+        ],
+        "hist": [
+          650000,
+          589200
+        ]
+      },
+      {
+        "id": "ppom-759029",
+        "title": "아이더 26년 신상 남여공용 롱다운자켓",
+        "productKey": "eider-long-down",
+        "cat": "의류",
+        "price": 151560,
+        "origPrice": 200000,
+        "prevLow": 160000,
+        "currency": "KRW",
+        "isOverseas": false,
+        "shop": "옥션",
+        "source": "뽐뿌 국내",
+        "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=759029",
+        "postedAt": "12/26 09:41",
+        "verdict": "avg",
+        "score": 50,
+        "status": "live",
+        "reasons": [
+          "무릎 아래까지 내려오는 긴 기장으로 방한 효과 우수",
+          "26년 신상 모델 할인"
+        ],
+        "cons": [
+          "활동성이 중요한 등산 및 백패킹용으로는 부적합"
+        ],
+        "hist": [
+          200000,
+          151560
+        ]
+      },
+      {
+        "id": "ppom-759025",
+        "title": "아이더 남성 라벨르 캐시미어 미들 코트 다운",
+        "productKey": "eider-labelle-middle-down",
+        "cat": "의류",
+        "price": 161430,
+        "origPrice": 180000,
+        "prevLow": 180000,
+        "currency": "KRW",
+        "isOverseas": false,
+        "shop": "G마켓",
+        "source": "뽐뿌 국내",
+        "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=759025",
+        "postedAt": "12/26 08:57",
+        "verdict": "low",
+        "score": 60,
+        "status": "live",
+        "reasons": [
+          "윈드스토퍼 원단 적용으로 방풍 기능 우수",
+          "허벅지까지 내려오는 기장감"
+        ],
+        "cons": [
+          "아웃도어 전문 헤비다운에 비해 무게감 존재"
+        ],
+        "hist": [
+          180000,
+          161430
+        ]
+      },
       {
         "id": "ppomppu-4-127012",
         "title": "롯지 미국 250주년 기념 무쇠팬 10.25인치",
@@ -2202,98 +2290,6 @@
           120000,
           79870
         ]
-      },
-      {
-        "id": "lodg-250th-sk",
-        "title": "[아마존] 롯지 미국 250주년 기념 무쇠팬 10.25인치",
-        "productKey": "lodge-castiron-10.25",
-        "cat": "취사·식수",
-        "price": 14.95,
-        "origPrice": 25.0,
-        "prevLow": 14.95,
-        "currency": "USD",
-        "isOverseas": true,
-        "shop": "아마존",
-        "source": "뽐뿌 해외",
-        "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu4&no=127012",
-        "postedAt": "12/19 15:35",
-        "verdict": "low",
-        "score": 65,
-        "status": "live",
-        "reasons": [
-          "캠핑 그리들·무쇠팬으로 인기 높은 롯지 250주년 기념 에디션",
-          "역대급 저렴한 현지가 $14.95"
-        ],
-        "cons": [
-          "무쇠팬 특성상 무게가 나가며 시즈닝 관리 필요",
-          "직배송비 또는 배대지 비용 고려 필요"
-        ],
-        "hist": [
-          25.0,
-          14.95
-        ]
-      },
-      {
-        "id": "sd-20570535",
-        "title": "아디다스 테렉스 스카이체이서 AX5 등산화",
-        "productKey": "adidas-terrex-skychaser-ax5",
-        "cat": "신발",
-        "price": 35.0,
-        "origPrice": 50.0,
-        "prevLow": 38.0,
-        "currency": "USD",
-        "isOverseas": true,
-        "shop": "adidas",
-        "source": "Slickdeals(해외)",
-        "url": "https://slickdeals.net/f/20570535-adidas-terrex-skychaser-ax5-hiking-shoes-beige-grey-two-tent-green-35-free-shipping",
-        "postedAt": "12/22 04:35",
-        "verdict": "low",
-        "score": 82,
-        "status": "live",
-        "reasons": [
-          "홀리데이 프로모션 쿠폰 적용으로 35달러 역대급 가성비",
-          "견고한 접지력과 내구성을 갖춘 아웃도어 하이킹 슈즈"
-        ],
-        "cons": [
-          "사이즈 재고가 제한적임",
-          "해외 직구 상품으로 국내 배송 기간 소요"
-        ],
-        "hist": [
-          50.0,
-          38.0,
-          35.0
-        ]
-      },
-      {
-        "id": "sd-20567232",
-        "title": "코토박시 레플레토 650 필파워 다운 푸퍼 자켓",
-        "productKey": "cotopaxi-repleto-down-jacket",
-        "cat": "의류",
-        "price": 52.47,
-        "origPrice": 120.0,
-        "prevLow": 60.0,
-        "currency": "USD",
-        "isOverseas": true,
-        "shop": "Nordstrom Rack",
-        "source": "Slickdeals(해외)",
-        "url": "https://slickdeals.net/f/20567232-cotopaxi-men-s-repleto-650-fill-power-down-puffer-jacket-2-colors-size-l-xl-xxl-52-47-free-shipping-on-89",
-        "postedAt": "12/22 00:01",
-        "verdict": "low",
-        "score": 85,
-        "status": "live",
-        "reasons": [
-          "650 필파워 구스다운 자켓을 50달러대 파격 할인",
-          "동계 아웃도어 레이어링 및 일상용으로 활용도 높음"
-        ],
-        "cons": [
-          "L, XL, XXL 등 큰 사이즈 위주로 남음",
-          "배대지 이용 필요"
-        ],
-        "hist": [
-          120.0,
-          60.0,
-          52.47
-        ]
       }
     ]
   },
@@ -3031,5 +3027,5 @@
       }
     ]
   },
-  "updatedAt": "2026-12-26 17:36 KST"
+  "updatedAt": "2026-12-26 19:28 KST"
 }
