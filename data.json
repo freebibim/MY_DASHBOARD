@@ -1266,8 +1266,63 @@
     }
   ],
   "deals": {
-    "lastRunAt": "2026-12-27 01:28",
+    "lastRunAt": "2026-12-27 05:26",
     "items": [
+      {
+        "id": "sd-20591004",
+        "title": "GVDV 1200D 휴대용 폴딩 캠핑 야전침대 (75\" x 28\")",
+        "productKey": "gvdv-folding-cot",
+        "cat": "가구·스틱",
+        "price": 39.9,
+        "origPrice": 59.0,
+        "prevLow": 39.9,
+        "currency": "USD",
+        "isOverseas": true,
+        "shop": "Walmart",
+        "source": "Slickdeals(해외)",
+        "url": "https://slickdeals.net/f/20591004-39-89-gvdv-folding-camping-cot-with-2-sided-comfort-mattress-75-28-at-walmart-com?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+        "postedAt": "12/26 18:43",
+        "verdict": "low",
+        "score": 75,
+        "status": "live",
+        "reasons": [
+          "양면 매트리스가 포함된 넉넉한 75x28인치 규격의 야전침대 특가",
+          "캠핑 및 오토캠핑용 침대 매트 대용으로 가성비 우수"
+        ],
+        "cons": [
+          "백패킹용으로는 부피와 무게가 나감"
+        ],
+        "hist": [
+          59.0,
+          39.9
+        ]
+      },
+      {
+        "id": "sd-20590560",
+        "title": "REI 지난 시즌 아웃도어 의류 및 자켓류 최대 50% 할인",
+        "productKey": "rei-past-season",
+        "cat": "의류",
+        "price": 0,
+        "origPrice": 0,
+        "prevLow": 0,
+        "currency": "USD",
+        "isOverseas": true,
+        "shop": "REI",
+        "source": "Slickdeals(해외)",
+        "url": "https://slickdeals.net/f/20590560-rei-up-to-50-off-past-season-men-s-women-s-kids-styles-clothing-jackets-cycling-fitness-apparel-more-free-shipping-for-rei-members-or-on-100?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+        "postedAt": "12/26 14:46",
+        "verdict": "low",
+        "score": 70,
+        "status": "live",
+        "reasons": [
+          "REI 아웃도어 의류 및 자켓류 최대 50% 클리어런스",
+          "다양한 방한/아웃도어 의류를 저렴하게 직구할 기회"
+        ],
+        "cons": [
+          "인기 사이즈 및 색상은 빠르게 품절될 수 있음"
+        ],
+        "hist": []
+      },
       {
         "id": "src-127012",
         "title": "[아마존] 롯지 미국 250주년 기념 무쇠팬 10.25인치",
@@ -2233,63 +2288,6 @@
           20.0,
           8.97
         ]
-      },
-      {
-        "id": "item-frutpunch-sleeping-pad",
-        "title": "FrutPunch 에어 캠핑 매트 (풋펌프 내장)",
-        "productKey": "frutpunch-inflatable-pad",
-        "cat": "침낭·매트",
-        "price": 11.5,
-        "origPrice": 22.99,
-        "prevLow": 15.0,
-        "currency": "USD",
-        "isOverseas": true,
-        "shop": "아마존",
-        "source": "Slickdeals(해외)",
-        "url": "https://slickdeals.net/f/20577789-frutpunch-inflatable-camping-sleeping-pad-w-built-in-pillow-foot-pump-green-11-49-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-        "postedAt": "12/23 18:02",
-        "verdict": "low",
-        "score": 60,
-        "status": "live",
-        "reasons": [
-          "풋펌프 및 베개가 내장된 가성비 에어매트 50% 할인 특가"
-        ],
-        "cons": [
-          "이미 니모 텐서 올시즌 롱와이드 및 지라이트 솔을 보유하고 있어 스펙상 중복 및 R값 부족으로 실효성 낮음 (-30점 반영)"
-        ],
-        "hist": [
-          22.99,
-          11.5
-        ]
-      },
-      {
-        "id": "ppomppu-758509",
-        "title": "[G마켓] 네파 칸테토 트랙션 라이트 고어텍스 트레킹화",
-        "productKey": "nepa-canteto-gtx",
-        "cat": "신발",
-        "price": 79870,
-        "origPrice": 120000,
-        "prevLow": 85000,
-        "currency": "KRW",
-        "isOverseas": false,
-        "shop": "G마켓",
-        "source": "뽐뿌 국내",
-        "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758509",
-        "postedAt": "12/23 06:34",
-        "verdict": "low",
-        "score": 65,
-        "status": "live",
-        "reasons": [
-          "비브람 트랙션 및 고어텍스 적용으로 접지력과 방수성 우수",
-          "7만 대 가성비 좋은 트레킹화 가격"
-        ],
-        "cons": [
-          "유저 신발 사이즈(290mm)에 맞는 대형 사이즈 재고가 한정적일 수 있음"
-        ],
-        "hist": [
-          120000,
-          79870
-        ]
       }
     ]
   },
@@ -3027,5 +3025,5 @@
       }
     ]
   },
-  "updatedAt": "2026-12-27 03:31 KST"
+  "updatedAt": "2026-12-27 05:26 KST"
 }
