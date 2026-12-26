@@ -1266,8 +1266,37 @@
     }
   ],
   "deals": {
-    "lastRunAt": "2026-12-26 19:28",
+    "lastRunAt": "2026-12-27 01:28",
     "items": [
+      {
+        "id": "src-127012",
+        "title": "[아마존] 롯지 미국 250주년 기념 무쇠팬 10.25인치",
+        "productKey": "lodge-250th-skillet-10.25",
+        "cat": "취사·식수",
+        "price": 14.95,
+        "origPrice": 19.64,
+        "prevLow": 14.95,
+        "currency": "USD",
+        "isOverseas": true,
+        "shop": "아마존",
+        "source": "뽐뿌 해외",
+        "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu4&no=127012",
+        "postedAt": "12/19 15:35",
+        "verdict": "low",
+        "score": 85,
+        "status": "live",
+        "reasons": [
+          "캠핑 그리들 및 무쇠팬으로 유명한 롯지 250주년 기념 모델",
+          "미국 현지가 기준 역대급 할인 가격"
+        ],
+        "cons": [
+          "무쇠팬 특성상 무게가 나가고 시즈닝 등 초기 관리가 필요함"
+        ],
+        "hist": [
+          19.64,
+          14.95
+        ]
+      },
       {
         "id": "ppom-759031",
         "title": "노스페이스 남성 히말라얀 파카 RDS 다운",
@@ -1442,35 +1471,6 @@
         "hist": [
           250000,
           192100
-        ]
-      },
-      {
-        "id": "src-127012",
-        "title": "롯지 미국 250주년 기념 무쇠팬 10.25인치",
-        "productKey": "lodge-250th-skillet-10.25",
-        "cat": "취사·식수",
-        "price": 14.95,
-        "origPrice": 19.64,
-        "prevLow": 14.95,
-        "currency": "USD",
-        "isOverseas": true,
-        "shop": "아마존",
-        "source": "뽐뿌 해외",
-        "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu4&no=127012",
-        "postedAt": "12/19 15:35",
-        "verdict": "low",
-        "score": 65,
-        "status": "live",
-        "reasons": [
-          "캠핑 및 오토캠핑용 그리들/무쇠팬으로 인기 있는 롯지 250주년 기념 모델",
-          "역대급 할인가 적용"
-        ],
-        "cons": [
-          "무쇠팬 특성상 무게가 나가 백패킹용으로는 부적합"
-        ],
-        "hist": [
-          19.64,
-          14.95
         ]
       },
       {
@@ -3027,5 +3027,5 @@
       }
     ]
   },
-  "updatedAt": "2026-12-26 23:27 KST"
+  "updatedAt": "2026-12-27 01:29 KST"
 }
