@@ -1,6 +1,46 @@
 {
   "youtube": [
     {
+      "date": "2026-12-27",
+      "label": "12/27 (일)",
+      "intro": "2026년 12월 27일 출근길에 가볍게 귀로 듣기 좋은 추천 영상 목록입니다.",
+      "items": [
+        {
+          "vid": "jfC4drwRa3Q",
+          "title": "일본 가면 이건 꼭 사세요🇯🇵 뻔하지 않은 후쿠오카 쇼핑 하울 l 몽벨부터 중안부 축소 안경까지🛍️",
+          "channel": "오영주 OH!YOUNGJOO",
+          "cat": "outdoor",
+          "dur": "23:54",
+          "durMin": 24,
+          "pub": "6일 전",
+          "screenRec": true,
+          "why": "다양한 쇼핑 아이템을 구경하는 재미가 있어 (주말에 화면으로 보기 좋아요)"
+        },
+        {
+          "vid": "VMy0a-m43kk",
+          "title": "논어 줄거리와 해설, 남이 몰라줘도 배우는 이유 | 공자",
+          "channel": "지성의 통찰",
+          "cat": "human",
+          "dur": "14:18",
+          "durMin": 14,
+          "pub": "3일 전",
+          "screenRec": false,
+          "why": "출근길에 차분하게 인문학적 교훈을 얻기 좋은 깊이 있는 해설 강의입니다."
+        },
+        {
+          "vid": "VsqVgH06VKI",
+          "title": "[무공해] 태연과 T 안 나게 공감해 드립니다 [EN]",
+          "channel": "유병재",
+          "cat": "talk",
+          "dur": "51:27",
+          "durMin": 51,
+          "pub": "3주 전",
+          "screenRec": false,
+          "why": "편안하고 유쾌한 토크로 출근길 지루함을 달래기 좋습니다."
+        }
+      ]
+    },
+    {
       "date": "2026-12-26",
       "label": "12/26 (토)",
       "intro": "출근길에 가볍게 듣기 좋은 최신 기술, 과학, 경제 뉴스 및 토크 추천 목록입니다.",
@@ -1144,123 +1184,6 @@
           "pub": "3주 전",
           "screenRec": false,
           "why": "출근길에 빠르게 주요 국내외 뉴스 브리핑을 청취할 수 있습니다."
-        }
-      ]
-    },
-    {
-      "date": "2026-12-10",
-      "label": "12/10 (목)",
-      "intro": "출근길에 귀를 사로잡을 백패킹, AI 트렌드, 과학 난제, 시사 토크와 뉴스 모음입니다.",
-      "items": [
-        {
-          "vid": "aDvP-QvVkmE",
-          "title": "겨울 백패킹 준비물 총정리｜설산 대비 경량 장비 패킹 (Kakwa 55)",
-          "channel": "카리봉",
-          "cat": "outdoor",
-          "dur": "20:57",
-          "durMin": 21,
-          "pub": "2주 전",
-          "screenRec": true,
-          "why": "겨울철 설산 대비 장비 패킹 팁을 미리 점검하기 좋습니다. (주말에 화면으로 보기 좋아요)"
-        },
-        {
-          "vid": "hU8Pe5PptUk",
-          "title": "[통합본] 2027 트렌드 전망과 AI 시대에 살아남는 인간이 되는 방법 (김난도 교수)",
-          "channel": "파이낸셜뉴스",
-          "cat": "tech",
-          "dur": "47:06",
-          "durMin": 47,
-          "pub": "2주 전",
-          "screenRec": false,
-          "why": "김난도 교수의 목소리로 듣는 다가오는 2027년 트렌드와 AI 시대 생존 전략 강연입니다."
-        },
-        {
-          "vid": "ZWf1aMyMyWU",
-          "title": "167년 된 난제, 리만가설은 정말 증명되었나? 그 속에 남은 진실은?",
-          "channel": "안될과학 Unrealscience",
-          "cat": "science",
-          "dur": "16:54",
-          "durMin": 17,
-          "pub": "2주 전",
-          "screenRec": false,
-          "why": "수학계의 오래된 난제인 리만가설의 증명 과정과 그 의미를 흥미롭게 해설해 줍니다."
-        },
-        {
-          "vid": "3e65t7eoWpo",
-          "title": "[EN] 레트로는 핑계고｜EP.124 #공유 #송혜교 #양세찬 #유재석",
-          "channel": "뜬뜬 DdeunDdeun",
-          "cat": "talk",
-          "dur": "1:15:12",
-          "durMin": 75,
-          "pub": "3주 전",
-          "screenRec": false,
-          "why": "유재석과 게스트들의 유쾌한 입담으로 출근길 지루함을 날려주는 토크 콘텐츠입니다."
-        },
-        {
-          "vid": "l7IkBPL7lCE",
-          "title": "전 국민이 전쟁 대비! 핀란드의 철저한 생존 전략 (KBS_474회_2026.11.14.방송)",
-          "channel": "KBS 세계는지금",
-          "cat": "news",
-          "dur": "42:31",
-          "durMin": 43,
-          "pub": "3주 전",
-          "screenRec": false,
-          "why": "핀란드의 독보적인 안보 및 생존 전략을 깊이 있게 다룬 시사 뉴스 해설입니다."
-        },
-        {
-          "vid": "IQi8XXEj4fE",
-          "title": "[설명회] [2027 글로벌 비즈니스 트렌드 설명회] 3. 나보다 AI가 일을 더 잘하는 게 아닐까 생각이 든다면?!",
-          "channel": "KOTRA TV",
-          "cat": "tech",
-          "dur": "22:47",
-          "durMin": 23,
-          "pub": "3주 전",
-          "screenRec": false,
-          "why": "AI 시대 비즈니스 환경 변화에 대응하는 인사이트를 얻을 수 있는 설명회 음성입니다."
-        },
-        {
-          "vid": "05sIUPgRPgs",
-          "title": "AI가 증명했다는 리만 가설, 문과도 이해하게 설명하면",
-          "channel": "수치남",
-          "cat": "science",
-          "dur": "11:32",
-          "durMin": 12,
-          "pub": "2주 전",
-          "screenRec": false,
-          "why": "어렵게 느껴지는 리만 가설을 문과생도 쉽게 이해할 수 있도록 풀어 설명합니다."
-        },
-        {
-          "vid": "qIOruTYWBs0",
-          "title": "갱단 소탕인가 군사 개입인가…부켈레의 승부수 (KBS_475회_2026.11.21.방송)",
-          "channel": "KBS 세계는지금",
-          "cat": "news",
-          "dur": "42:14",
-          "durMin": 42,
-          "pub": "2주 전",
-          "screenRec": false,
-          "why": "최근 국제 정세와 글로벌 이슈를 짚어보는 깊이 있는 시사 보도 프로그램입니다."
-        },
-        {
-          "vid": "yye3P7cAduM",
-          "title": "[SUB] 빈집 잘 지키고 있나?👀 집주인의 생존 신고 with 지용이 형, 영배 형",
-          "channel": "집대성",
-          "cat": "talk",
-          "dur": "35:34",
-          "durMin": 36,
-          "pub": "2주 전",
-          "screenRec": false,
-          "why": "편안하고 유쾌한 분위기 속에서 이어지는 스타들의 진솔한 토크입니다."
-        },
-        {
-          "vid": "yrE3W-w7KpM",
-          "title": "미국 원자력 전문가 “한국은 이미 만들 줄 안다” 한국 핵잠수함에 남은 벽은 워싱턴",
-          "channel": "아무튼",
-          "cat": "news",
-          "dur": "22:43",
-          "durMin": 23,
-          "pub": "2주 전",
-          "screenRec": false,
-          "why": "한국의 핵잠수함 건조 가능성과 외교적 과제를 다룬 심층 뉴스 분석입니다."
         }
       ]
     }
@@ -3025,5 +2948,5 @@
       }
     ]
   },
-  "updatedAt": "2026-12-27 05:26 KST"
+  "updatedAt": "2026-12-27 05:57 KST"
 }
