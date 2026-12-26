@@ -1266,11 +1266,11 @@
     }
   ],
   "deals": {
-    "lastRunAt": "2026-12-26 07:34",
+    "lastRunAt": "2026-12-26 09:45",
     "items": [
       {
         "id": "sd-20585937",
-        "title": "Niorasen 메리노울 블렌드 삭스 3켤레",
+        "title": "니오라센 메리노 울 블렌드 양말 3켤레",
         "productKey": "niorasen-merino-socks",
         "cat": "의류",
         "price": 12.0,
@@ -1278,19 +1278,19 @@
         "prevLow": 12.0,
         "currency": "USD",
         "isOverseas": true,
-        "shop": "Amazon",
+        "shop": "아마존",
         "source": "Slickdeals(해외)",
         "url": "https://slickdeals.net/f/20585937-12-amazon-3-pairs-niorasen-merino-socks-for-men-women-thermal-winter-crew-warm-socks",
         "postedAt": "12/25 20:10",
         "verdict": "low",
-        "score": 82,
+        "score": 85,
         "status": "live",
         "reasons": [
-          "겨울철 등산·백패킹 필수품인 메리노울 블렌드 양말 3켤레 구성 가성비 우수",
-          "보유 중인 의류 및 방한 장비와 조합하여 동계 산행에 활용도 높음"
+          "메리노 울 50% 혼방 동계 방한 양말",
+          "3켤레 12달러로 가성비 우수"
         ],
         "cons": [
-          "해외 직구 상품으로 배송 기간 소요"
+          "미국 아마존 직구 필요"
         ],
         "hist": [
           18.0,
@@ -1299,7 +1299,7 @@
       },
       {
         "id": "sd-20585211",
-        "title": "CAMEL CROWN 남성 마운틴 방수 스키 자켓",
+        "title": "카멜크라운 남성 마운틴 방수 스키 자켓",
         "productKey": "camel-crown-waterproof-ski-jacket",
         "cat": "의류",
         "price": 21.99,
@@ -1307,19 +1307,19 @@
         "prevLow": 21.99,
         "currency": "USD",
         "isOverseas": true,
-        "shop": "Amazon",
+        "shop": "아마존",
         "source": "Slickdeals(해외)",
         "url": "https://slickdeals.net/f/20585211-camel-crown-men-s-mountain-waterproof-ski-jacket-w-detachable-hood-3-colors-l-xxl-from-21-99-free-shipping-w-prime-or-35",
         "postedAt": "12/25 08:36",
         "verdict": "low",
-        "score": 75,
+        "score": 60,
         "status": "live",
         "reasons": [
-          "188cm/90kg 스펙에 맞는 L~XXL 사이즈 선택 가능",
-          "동계 아웃도어 및 방한용 방수 자켓으로 부담 없는 가격"
+          "방수 기능성 아웃도어 자켓",
+          "L~XXL 사이즈 포함 초특가"
         ],
         "cons": [
-          "이미 다양한 아웃도어 하드쉘 및 자켓류 보유 중"
+          "보유 중인 상의 아크테릭스/몽벨 대비 헤비하거나 무거울 수 있음"
         ],
         "hist": [
           45.0,
@@ -3030,5 +3030,5 @@
       }
     ]
   },
-  "updatedAt": "2026-12-26 07:34 KST"
+  "updatedAt": "2026-12-26 09:45 KST"
 }
