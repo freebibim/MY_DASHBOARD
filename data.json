@@ -1266,8 +1266,67 @@
     }
   ],
   "deals": {
-    "lastRunAt": "2026-12-26 15:42",
+    "lastRunAt": "2026-12-26 17:36",
     "items": [
+      {
+        "id": "ppomppu-4-127012",
+        "title": "롯지 미국 250주년 기념 무쇠팬 10.25인치",
+        "productKey": "lodge-250th-skillet-10.25",
+        "cat": "취사·식수",
+        "price": 14.95,
+        "origPrice": 19.64,
+        "prevLow": 14.95,
+        "currency": "USD",
+        "isOverseas": true,
+        "shop": "아마존",
+        "source": "뽐뿌 해외",
+        "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu4&no=127012",
+        "postedAt": "12/19 15:35",
+        "verdict": "low",
+        "score": 85,
+        "status": "live",
+        "reasons": [
+          "캠핑 및 백패킹(오토캠핑/미니멀)용으로 좋은 롯지 250주년 기념 무쇠팬 특가",
+          "역대급 저렴한 현지가격 $14.95"
+        ],
+        "cons": [
+          "무쇠팬 특성상 무게가 나가 백패킹보다는 오토/미니멀 캠핑용에 적합",
+          "직구 제품으로 배대지 이용 필요"
+        ],
+        "hist": [
+          19.64,
+          14.95
+        ]
+      },
+      {
+        "id": "ppomppu-759017",
+        "title": "블랙야크 26년 노르디 벤치 다운자켓",
+        "productKey": "blackyak-nordy-bench-down",
+        "cat": "의류",
+        "price": 136290,
+        "origPrice": 180000,
+        "prevLow": 140000,
+        "currency": "KRW",
+        "isOverseas": false,
+        "shop": "SSG",
+        "source": "뽐뿌 국내",
+        "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=759017",
+        "postedAt": "12/26 08:03",
+        "verdict": "low",
+        "score": 75,
+        "status": "live",
+        "reasons": [
+          "한겨울 동계 캠핑 및 아웃도어 활동 시 활용하기 좋은 벤치 다운자켓",
+          "쿠폰 할인이 적용된 합리적인 가격"
+        ],
+        "cons": [
+          "기장감이 긴 벤치다운 스타일로 활동적인 등산용보다는 베이스캠프 및 일상용에 적합"
+        ],
+        "hist": [
+          180000,
+          136290
+        ]
+      },
       {
         "id": "src-759001",
         "title": "스노우피크 시티캠퍼 후드 헤비 다운 자켓 코코아",
@@ -2235,64 +2294,6 @@
           60.0,
           52.47
         ]
-      },
-      {
-        "id": "ppomppu-758349",
-        "title": "산야로 국산 액출 강염 버너 6480kal",
-        "productKey": "sanyaro-liquid-stove",
-        "cat": "취사·식수",
-        "price": 31920,
-        "origPrice": 45000,
-        "prevLow": 31000,
-        "currency": "KRW",
-        "isOverseas": false,
-        "shop": "롯데온",
-        "source": "뽐뿌 국내",
-        "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758349",
-        "postedAt": "12/22 12:16",
-        "verdict": "low",
-        "score": 65,
-        "status": "live",
-        "reasons": [
-          "동계 캠핑에 유용한 강력한 화력의 국산 액출 강염 버너",
-          "부탄가스 호환 가능하며 가성비 좋은 가격대"
-        ],
-        "cons": [
-          "백패킹용으로는 부피와 무게가 다소 나갈 수 있음"
-        ],
-        "hist": [
-          45000,
-          31920
-        ]
-      },
-      {
-        "id": "ppomppu-758347",
-        "title": "K2 씬에어 롱패딩 헤비다운",
-        "productKey": "k2-thinair-longdown",
-        "cat": "의류",
-        "price": 161838,
-        "origPrice": 350000,
-        "prevLow": 170000,
-        "currency": "KRW",
-        "isOverseas": false,
-        "shop": "신세계",
-        "source": "뽐뿌 국내",
-        "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758347",
-        "postedAt": "12/22 12:09",
-        "verdict": "low",
-        "score": 75,
-        "status": "live",
-        "reasons": [
-          "시즌 한파 대비용으로 우수한 보온성의 헤비 다운",
-          "삼성카드 할인 적용 시 역대급 최저가 수준"
-        ],
-        "cons": [
-          "활동적인 백패킹보다는 동계 베이스캠프나 일상용에 적합"
-        ],
-        "hist": [
-          350000,
-          161838
-        ]
       }
     ]
   },
@@ -3030,5 +3031,5 @@
       }
     ]
   },
-  "updatedAt": "2026-12-26 15:43 KST"
+  "updatedAt": "2026-12-26 17:36 KST"
 }
