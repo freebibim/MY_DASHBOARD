@@ -1112,8 +1112,95 @@
     }
   ],
   "deals": {
-    "lastRunAt": "2026-12-27 17:37",
+    "lastRunAt": "2026-12-28 07:28",
     "items": [
+      {
+        "id": "sd-20591004",
+        "title": "GVDV 1200D 휴대용 폴딩 캠핑 야전침대 (매트 포함)",
+        "productKey": "gvdv-folding-cot",
+        "cat": "동계용품",
+        "price": 39.9,
+        "origPrice": 59.9,
+        "prevLow": 39.9,
+        "currency": "USD",
+        "isOverseas": true,
+        "shop": "Walmart",
+        "source": "Slickdeals(해외)",
+        "url": "https://slickdeals.net/f/20591004-39-89-gvdv-folding-camping-cot-with-2-sided-comfort-mattress-75-28-at-walmart-com",
+        "postedAt": "12/26 18:43",
+        "verdict": "low",
+        "score": 65,
+        "status": "live",
+        "reasons": [
+          "양면 매트가 포함된 가성비 캠핑 야전침대",
+          "넉넉한 75x28인치 사이즈"
+        ],
+        "cons": [
+          "무게가 나가는 백패킹용보다는 오토캠핑·차박용에 적합"
+        ],
+        "hist": [
+          59.9,
+          39.9
+        ]
+      },
+      {
+        "id": "sd-20590560",
+        "title": "REI 지난 시즌 의류 및 아웃도어 재킷 최대 50% 할인",
+        "productKey": "rei-past-season-apparel",
+        "cat": "의류",
+        "price": 50.0,
+        "origPrice": 100.0,
+        "prevLow": 50.0,
+        "currency": "USD",
+        "isOverseas": true,
+        "shop": "REI",
+        "source": "Slickdeals(해외)",
+        "url": "https://slickdeals.net/f/20590560-rei-up-to-50-off-past-season-styles-clothing-jackets-cycling-fitness-apparel-more-free-shipping-for-rei-members-or-on-100",
+        "postedAt": "12/26 14:46",
+        "verdict": "low",
+        "score": 70,
+        "status": "live",
+        "reasons": [
+          "유명 아웃도어 편집숍 REI 이월 상품 최대 반값 세일",
+          "다양한 방한 의류 및 자켓 득템 기회"
+        ],
+        "cons": [
+          "이월 상품이라 인기 사이즈가 빠르게 품절될 수 있음"
+        ],
+        "hist": [
+          100.0,
+          50.0
+        ]
+      },
+      {
+        "id": "sd-20589534",
+        "title": "호카 유니섹스 리스토어 TC 슬립온 신발",
+        "productKey": "hoka-restore-tc",
+        "cat": "신발",
+        "price": 88.0,
+        "origPrice": 110.0,
+        "prevLow": 88.0,
+        "currency": "USD",
+        "isOverseas": true,
+        "shop": "Zappos",
+        "source": "Slickdeals(해외)",
+        "url": "https://slickdeals.net/f/20589534-hoka-men-s-or-women-s-restore-tc-slip-on-shoe-2-colors-88-free-shipping",
+        "postedAt": "12/27 08:31",
+        "verdict": "low",
+        "score": 68,
+        "status": "live",
+        "reasons": [
+          "캠핑 및 아웃도어 활동 후 리커버리 슈즈로 인기",
+          "무료 배송 혜택 포함"
+        ],
+        "cons": [
+          "보유 중인 호카 챌린저 GTX와 용도가 겹치지 않는 캠프/일상용"
+        ],
+        "hist": [
+          110.0,
+          88.0
+        ]
+      },
       {
         "id": "deal-01",
         "title": "블랙야크 플리스 자켓",
@@ -1518,61 +1605,6 @@
           25.0,
           14.95
         ]
-      },
-      {
-        "id": "sd-20591004",
-        "title": "GVDV 1200D 휴대용 폴딩 캠핑 야전침대 (75\" x 28\")",
-        "productKey": "gvdv-folding-cot",
-        "cat": "가구·스틱",
-        "price": 39.9,
-        "origPrice": 59.0,
-        "prevLow": 39.9,
-        "currency": "USD",
-        "isOverseas": true,
-        "shop": "Walmart",
-        "source": "Slickdeals(해외)",
-        "url": "https://slickdeals.net/f/20591004-39-89-gvdv-folding-camping-cot-with-2-sided-comfort-mattress-75-28-at-walmart-com?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-        "postedAt": "12/26 18:43",
-        "verdict": "low",
-        "score": 75,
-        "status": "live",
-        "reasons": [
-          "양면 매트리스가 포함된 넉넉한 75x28인치 규격의 야전침대 특가",
-          "캠핑 및 오토캠핑용 침대 매트 대용으로 가성비 우수"
-        ],
-        "cons": [
-          "백패킹용으로는 부피와 무게가 나감"
-        ],
-        "hist": [
-          59.0,
-          39.9
-        ]
-      },
-      {
-        "id": "sd-20590560",
-        "title": "REI 지난 시즌 아웃도어 의류 및 자켓류 최대 50% 할인",
-        "productKey": "rei-past-season",
-        "cat": "의류",
-        "price": 0,
-        "origPrice": 0,
-        "prevLow": 0,
-        "currency": "USD",
-        "isOverseas": true,
-        "shop": "REI",
-        "source": "Slickdeals(해외)",
-        "url": "https://slickdeals.net/f/20590560-rei-up-to-50-off-past-season-men-s-women-s-kids-styles-clothing-jackets-cycling-fitness-apparel-more-free-shipping-for-rei-members-or-on-100?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-        "postedAt": "12/26 14:46",
-        "verdict": "low",
-        "score": 70,
-        "status": "live",
-        "reasons": [
-          "REI 아웃도어 의류 및 자켓류 최대 50% 클리어런스",
-          "다양한 방한/아웃도어 의류를 저렴하게 직구할 기회"
-        ],
-        "cons": [
-          "인기 사이즈 및 색상은 빠르게 품절될 수 있음"
-        ],
-        "hist": []
       },
       {
         "id": "src-127012",
@@ -2100,35 +2132,6 @@
         ],
         "hist": [
           19.64,
-          14.95
-        ]
-      },
-      {
-        "id": "src-lodge250th",
-        "title": "[아마존] 롯지 미국 250주년 기념 무쇠팬 10.25인치",
-        "productKey": "lodge-250th-skillet",
-        "cat": "취사·식수",
-        "price": 14.95,
-        "origPrice": 25.0,
-        "prevLow": 16.0,
-        "currency": "USD",
-        "isOverseas": true,
-        "shop": "아마존",
-        "source": "뽐뿌 해외",
-        "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu4&no=127012",
-        "postedAt": "12/19 15:35",
-        "verdict": "low",
-        "score": 85,
-        "status": "live",
-        "reasons": [
-          "캠핑 무쇠팬으로 유명한 롯지 250주년 기념 한정판 특가",
-          "10.25인치 범용성 좋은 사이즈"
-        ],
-        "cons": [
-          "무쇠팬 특유의 시즈닝 및 무게 관리 필요"
-        ],
-        "hist": [
-          25.0,
           14.95
         ]
       }
@@ -3108,5 +3111,5 @@
       }
     ]
   },
-  "updatedAt": "2026-12-28 06:12 KST"
+  "updatedAt": "2026-12-28 07:28 KST"
 }
