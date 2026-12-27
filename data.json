@@ -1189,8 +1189,66 @@
     }
   ],
   "deals": {
-    "lastRunAt": "2026-12-27 15:43",
+    "lastRunAt": "2026-12-27 17:37",
     "items": [
+      {
+        "id": "deal-01",
+        "title": "블랙야크 플리스 자켓",
+        "productKey": "blackyak-fleece",
+        "cat": "의류",
+        "price": 38760,
+        "origPrice": 60000,
+        "prevLow": 40000,
+        "currency": "KRW",
+        "isOverseas": false,
+        "shop": "롯데ON",
+        "source": "뽐뿌 국내",
+        "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=759142",
+        "postedAt": "12/27 07:29",
+        "verdict": "low",
+        "score": 62,
+        "status": "live",
+        "reasons": [
+          "가성비 좋은 플리스 자켓 특가",
+          "동계 시즌 이너 또는 단독 활용 가능"
+        ],
+        "cons": [
+          "두께감이 있어 레이어링 시 품이 넉넉할 수 있음"
+        ],
+        "hist": [
+          60000,
+          38760
+        ]
+      },
+      {
+        "id": "deal-02",
+        "title": "호카 유니섹스 리스토어 TC 슬립온",
+        "productKey": "hoka-restore-tc",
+        "cat": "신발",
+        "price": 88,
+        "origPrice": 120,
+        "prevLow": 90,
+        "currency": "USD",
+        "isOverseas": true,
+        "shop": "Zappos",
+        "source": "Slickdeals(해외)",
+        "url": "https://slickdeals.net/f/20589534-hoka-men-s-or-women-s-restore-tc-slip-on-shoe-2-colors-88-free-shipping",
+        "postedAt": "12/27 08:31",
+        "verdict": "low",
+        "score": 75,
+        "status": "live",
+        "reasons": [
+          "아웃도어 후식용 및 캠핑용 리커버리 슈즈로 인기",
+          "미국 내 무료 배송 혜택"
+        ],
+        "cons": [
+          "배대지 이용 필요 및 사이즈 선택 유의"
+        ],
+        "hist": [
+          120,
+          88
+        ]
+      },
       {
         "id": "ppomppu-759131",
         "title": "[롯데백화점] 밀레 남성 26FW 노이 롱 2L 기능성 벤치다운 자켓",
@@ -2150,64 +2208,6 @@
           25.0,
           14.95
         ]
-      },
-      {
-        "id": "bb-758791",
-        "title": "블랙야크 퀄팅 하이넥 구스다운 자켓",
-        "productKey": "blackyak-quilting-goose-down",
-        "cat": "의류",
-        "price": 64860,
-        "origPrice": 90000,
-        "prevLow": 65000,
-        "currency": "KRW",
-        "isOverseas": false,
-        "shop": "네이버",
-        "source": "뽐뿌 국내",
-        "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758791",
-        "postedAt": "12/24 09:55",
-        "verdict": "low",
-        "score": 75,
-        "status": "live",
-        "reasons": [
-          "구스다운 충전재 가성비 우수",
-          "동계 아웃도어 미들레이어 및 일상복 활용 용이"
-        ],
-        "cons": [
-          "188cm/90kg 기준 110 사이즈 핏 확인 필요"
-        ],
-        "hist": [
-          90000,
-          64860
-        ]
-      },
-      {
-        "id": "bb-758789",
-        "title": "나이키 ACG 라바 플로우 남성 써마 핏 ADV 재킷",
-        "productKey": "nike-acg-lava-flow-therma-fit",
-        "cat": "의류",
-        "price": 157090,
-        "origPrice": 220000,
-        "prevLow": 160000,
-        "currency": "KRW",
-        "isOverseas": false,
-        "shop": "롯데온",
-        "source": "뽐뿌 국내",
-        "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758789",
-        "postedAt": "12/24 09:52",
-        "verdict": "low",
-        "score": 72,
-        "status": "live",
-        "reasons": [
-          "나이키 ACG 라인 동계 아우터 할인",
-          "보온성 및 기능성 우수"
-        ],
-        "cons": [
-          "가격대가 다소 높음"
-        ],
-        "hist": [
-          220000,
-          157090
-        ]
       }
     ]
   },
@@ -2945,5 +2945,5 @@
       }
     ]
   },
-  "updatedAt": "2026-12-27 15:43 KST"
+  "updatedAt": "2026-12-27 17:37 KST"
 }
