@@ -1189,11 +1189,11 @@
     }
   ],
   "deals": {
-    "lastRunAt": "2026-12-27 11:41",
+    "lastRunAt": "2026-12-27 13:43",
     "items": [
       {
         "id": "src-20591004",
-        "title": "GVDV 1200D 휴대용 폴딩 캠핑 야전침대 2면 매트 포함",
+        "title": "GVDV 1200D 포터블 폴딩 캠핑 야전침대 (2면 매트 포함)",
         "productKey": "gvdv-folding-cot",
         "cat": "가구·스틱",
         "price": 39.9,
@@ -1203,17 +1203,17 @@
         "isOverseas": true,
         "shop": "Walmart",
         "source": "Slickdeals(해외)",
-        "url": "https://slickdeals.net/f/20591004-39-89-gvdv-folding-camping-cot-with-2-sided-comfort-mattress-75-28-at-walmart-com",
+        "url": "https://slickdeals.net/f/20591004-39-89-gvdv-folding-camping-cot-with-2-sided-comfort-mattress-75-28-at-walmart-com?utm_source=rss&utm_content=fp&utm_medium=RSS2",
         "postedAt": "12/26 18:43",
         "verdict": "low",
-        "score": 65,
+        "score": 75,
         "status": "live",
         "reasons": [
-          "75x28인치 규격으로 188cm/90kg 스펙 사용자도 여유롭게 누울 수 있는 넉넉한 사이즈",
-          "양면 사용 가능한 매트가 포함되어 동계 및 환절기 캠핑 시 체온 유지에 유리"
+          "75x28인치 넉넉한 사이즈로 188cm/90kg 체격에 적합",
+          "양면 매트 포함 구성으로 가성비 우수"
         ],
         "cons": [
-          "무게와 부피가 있어 백패킹보다는 오토캠핑 및 차박용에 적합함"
+          "무게가 나가는 오토캠핑용 장비로 백패킹용으로는 부적합"
         ],
         "hist": [
           59.9,
@@ -1222,29 +1222,32 @@
       },
       {
         "id": "src-20590560",
-        "title": "REI 아웃도어 의류 및 지난 시즌 자켓·아패럴 최대 50% 할인",
+        "title": "REI 이월 아웃도어 의류 및 자켓 최대 50% 할인",
         "productKey": "rei-past-season-apparel",
         "cat": "의류",
-        "price": 0,
-        "origPrice": 0,
-        "prevLow": 0,
+        "price": 50.0,
+        "origPrice": 100.0,
+        "prevLow": 45.0,
         "currency": "USD",
         "isOverseas": true,
         "shop": "REI",
         "source": "Slickdeals(해외)",
-        "url": "https://slickdeals.net/f/20590560-rei-up-to-50-off-past-season-styles-clothing-jackets-cycling-fitness-apparel-more-free-shipping-for-rei-members-or-on-100",
+        "url": "https://slickdeals.net/f/20590560-rei-up-to-50-off-past-season-styles-clothing-jackets-cycling-fitness-apparel-more-free-shipping-for-rei-members-or-on-100?utm_source=rss&utm_content=fp&utm_medium=RSS2",
         "postedAt": "12/26 14:46",
         "verdict": "low",
-        "score": 75,
+        "score": 80,
         "status": "live",
         "reasons": [
-          "아웃도어 전문몰 REI의 지난 시즌 의류 및 자켓류를 최대 반값에 구매 가능",
-          "188cm/90kg 사용자에게 필요한 US L(110) 및 34-35 사이즈의 기능성 아웃도어 의류 득템 찬스"
+          "유명 아웃도어 브랜드 이월 상품 최대 반값 할인",
+          "동계 의류 및 자켓류 보강에 유리"
         ],
         "cons": [
-          "이월 상품 특성상 인기 사이즈와 색상은 빠르게 품절될 수 있음"
+          "인기 사이즈(US L)는 재고가 빠르게 소진될 수 있음"
         ],
-        "hist": []
+        "hist": [
+          100.0,
+          50.0
+        ]
       },
       {
         "id": "src-rei-past-season",
@@ -2941,5 +2944,5 @@
       }
     ]
   },
-  "updatedAt": "2026-12-27 11:42 KST"
+  "updatedAt": "2026-12-27 13:43 KST"
 }
