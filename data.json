@@ -1112,8 +1112,66 @@
     }
   ],
   "deals": {
-    "lastRunAt": "2026-12-28 16:10",
+    "lastRunAt": "2026-12-28 17:55",
     "items": [
+      {
+        "id": "src-127012",
+        "title": "롯지 미국 250주년 기념 무쇠팬 10.25인치",
+        "productKey": "lodge-250th-skillet-10.25",
+        "cat": "취사·식수",
+        "price": 14.95,
+        "origPrice": 19.64,
+        "prevLow": 14.95,
+        "currency": "USD",
+        "isOverseas": true,
+        "shop": "아마존",
+        "source": "뽐뿌 해외",
+        "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu4&no=127012",
+        "postedAt": "12/19 15:35",
+        "verdict": "low",
+        "score": 65,
+        "status": "live",
+        "reasons": [
+          "캠핑 및 야외 취사 시 활용하기 좋은 250주년 기념 무쇠팬",
+          "미국 현지 특가로 배대지 이용 시 가성비 우수"
+        ],
+        "cons": [
+          "무게가 무거워 백패킹용으로는 부적합하며 오토캠핑용에 적합"
+        ],
+        "hist": [
+          19.64,
+          14.95
+        ]
+      },
+      {
+        "id": "src-20595396",
+        "title": "칼라무스 울트레일 핑거리스 울 블렌드 장갑",
+        "productKey": "calamus-wooltrail-gloves",
+        "cat": "동계용품",
+        "price": 8.55,
+        "origPrice": 12.0,
+        "prevLow": 8.55,
+        "currency": "USD",
+        "isOverseas": true,
+        "shop": "아마존",
+        "source": "Slickdeals(해외)",
+        "url": "https://slickdeals.net/f/20595396-calamus-wooltrail-fishing-hunting-wool-gloves-small-medium-5-fingerless-heather-black-8-54?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+        "postedAt": "12/28 01:56",
+        "verdict": "low",
+        "score": 75,
+        "status": "live",
+        "reasons": [
+          "동계 산행 및 아웃도어 활동 시 손가락 조작이 편리한 핑거리스 울 블렌드 장갑",
+          "부담 없는 저렴한 가격"
+        ],
+        "cons": [
+          "한파 속 장시간 노출 시 손가락 끝 추위 유의"
+        ],
+        "hist": [
+          12.0,
+          8.55
+        ]
+      },
       {
         "id": "src-759275",
         "title": "[네이버] 에어박스 에어로플러스 TPU 캠핑 에어매트 10cm",
@@ -1636,35 +1694,6 @@
         ]
       },
       {
-        "id": "src-127012",
-        "title": "[아마존] 롯지 미국 250주년 기념 무쇠팬 10.25인치",
-        "productKey": "lodge-250th-skillet-10.25",
-        "cat": "취사·식수",
-        "price": 14.95,
-        "origPrice": 19.64,
-        "prevLow": 14.95,
-        "currency": "USD",
-        "isOverseas": true,
-        "shop": "아마존",
-        "source": "뽐뿌 해외",
-        "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu4&no=127012",
-        "postedAt": "12/19 15:35",
-        "verdict": "low",
-        "score": 85,
-        "status": "live",
-        "reasons": [
-          "캠핑 그리들 및 무쇠팬으로 유명한 롯지 250주년 기념 모델",
-          "미국 현지가 기준 역대급 할인 가격"
-        ],
-        "cons": [
-          "무쇠팬 특성상 무게가 나가고 시즈닝 등 초기 관리가 필요함"
-        ],
-        "hist": [
-          19.64,
-          14.95
-        ]
-      },
-      {
         "id": "ppom-759031",
         "title": "노스페이스 남성 히말라얀 파카 RDS 다운",
         "productKey": "thenorthface-himalayan-parka",
@@ -2103,35 +2132,6 @@
         "hist": [
           250000,
           213190
-        ]
-      },
-      {
-        "id": "slickdeals-20583948",
-        "title": "에디바우어 맨즈 레이니어 팬츠",
-        "productKey": "eddiebauer-mens-rainier-pants",
-        "cat": "의류",
-        "price": 19.99,
-        "origPrice": 65.0,
-        "prevLow": 19.99,
-        "currency": "USD",
-        "isOverseas": true,
-        "shop": "Woot",
-        "source": "Slickdeals(해외)",
-        "url": "https://slickdeals.net/f/20583948-eddie-bauer-men-s-rainier-active-performance-ripstop-pants-various-sizes-30-32-36-38-40-19-99-free-shipping-w-prime-or-6-fee-per-order?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-        "postedAt": "12/25 05:00",
-        "verdict": "low",
-        "score": 82,
-        "status": "live",
-        "reasons": [
-          "등산 및 아웃도어용으로 평이 좋은 립스탑 팬츠",
-          "역대급 할인가 적용"
-        ],
-        "cons": [
-          "허리 사이즈 34가 품절이고 36 등 인접 사이즈 위주로 확인 필요"
-        ],
-        "hist": [
-          65.0,
-          19.99
         ]
       }
     ]
@@ -3110,5 +3110,5 @@
       }
     ]
   },
-  "updatedAt": "2026-12-28 16:10 KST"
+  "updatedAt": "2026-12-28 17:55 KST"
 }
