@@ -1046,8 +1046,67 @@
     }
   ],
   "deals": {
-    "lastRunAt": "2026-12-28 17:55",
+    "lastRunAt": "2026-12-29 07:34",
     "items": [
+      {
+        "id": "src-20597007",
+        "title": "아크테릭스 남성 버텍스 알파인 GTX 등산화",
+        "productKey": "arcteryx-vertex-alpine-gtx",
+        "cat": "신발",
+        "price": 131.25,
+        "origPrice": 175.0,
+        "prevLow": 150.0,
+        "currency": "USD",
+        "isOverseas": true,
+        "shop": "Zappos",
+        "source": "Slickdeals(해외)",
+        "url": "https://slickdeals.net/f/20597007-arc-teryx-men-s-vertex-alpine-gtx-shoe-black-131-25-free-shipping",
+        "postedAt": "12/28 21:44",
+        "verdict": "low",
+        "score": 85,
+        "status": "live",
+        "reasons": [
+          "아크테릭스 고어텍스 알파인화 역대급 할인가 ($131.25)",
+          "미국 내 무료 배송"
+        ],
+        "cons": [
+          "직구 상품으로 배대지 이용 필요 및 사이즈 품절 주의",
+          "보유 중인 신발 모델과 브랜드 중복(-30점 감점 미적용 품목)"
+        ],
+        "hist": [
+          175.0,
+          131.25
+        ]
+      },
+      {
+        "id": "src-759417",
+        "title": "루메나 워머팟 프로 미니 온풍기",
+        "productKey": "lumena-warmerpot-pro",
+        "cat": "동계용품",
+        "price": 59000,
+        "origPrice": 69000,
+        "prevLow": 65000,
+        "currency": "KRW",
+        "isOverseas": false,
+        "shop": "루메나",
+        "source": "뽐뿌 국내",
+        "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=759417",
+        "postedAt": "12/28 15:41",
+        "verdict": "low",
+        "score": 60,
+        "status": "live",
+        "reasons": [
+          "동계 캠핑 및 실내 난방용으로 유용한 미니 온풍기 타임딜 할인",
+          "전도 센서 및 자동 종료 기능 탑재"
+        ],
+        "cons": [
+          "백패킹용으로는 부피와 무게가 다소 부담됨"
+        ],
+        "hist": [
+          69000,
+          59000
+        ]
+      },
       {
         "id": "src-127012",
         "title": "롯지 미국 250주년 기념 무쇠팬 10.25인치",
@@ -2008,64 +2067,6 @@
           5000,
           2500,
           2199
-        ]
-      },
-      {
-        "id": "src-20585211",
-        "title": "카멜크라운 맨즈 마운틴 방수 스키 자켓",
-        "productKey": "camel-crown-mountain-waterproof-ski-jacket",
-        "cat": "의류",
-        "price": 21.99,
-        "origPrice": 35.0,
-        "prevLow": 21.99,
-        "currency": "USD",
-        "isOverseas": true,
-        "shop": "아마존",
-        "source": "Slickdeals(해외)",
-        "url": "https://slickdeals.net/f/20585211-camel-crown-mountain-waterproof-ski-jacket-w-detachable-hood-3-colors-l-xxl-from-21-99-free-shipping-w-prime-or-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-        "postedAt": "12/25 08:36",
-        "verdict": "low",
-        "score": 65,
-        "status": "live",
-        "reasons": [
-          "188cm/90kg 스펙에 맞는 L~XXL 사이즈 구성 및 방수 아웃도어 자켓 특가",
-          "겨울철 등산 및 방한용으로 부담 없이 입기 좋은 가격"
-        ],
-        "cons": [
-          "보유 중인 하드쉘(몽벨 스톰크루저 등)과 용도가 겹치거나 성능 차이가 있을 수 있음"
-        ],
-        "hist": [
-          35.0,
-          21.99
-        ]
-      },
-      {
-        "id": "ppomppu-758901",
-        "title": "노스페이스 무브 라이트 EX 하이브리드 다운 코트",
-        "productKey": "thenorthface-move-light-ex-down-coat",
-        "cat": "의류",
-        "price": 213190,
-        "origPrice": 250000,
-        "prevLow": 210000,
-        "currency": "KRW",
-        "isOverseas": false,
-        "shop": "롯데온",
-        "source": "뽐뿌 국내",
-        "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758901",
-        "postedAt": "12/25 07:44",
-        "verdict": "near",
-        "score": 65,
-        "status": "live",
-        "reasons": [
-          "한파 대비 동계 아우터로 활용 가능한 다운 코트",
-          "XS부터 XXXL까지 폭넓은 사이즈 제공"
-        ],
-        "cons": [
-          "백패킹용으로는 부피와 무게가 다소 부담스러울 수 있음"
-        ],
-        "hist": [
-          250000,
-          213190
         ]
       }
     ]
@@ -3044,5 +3045,5 @@
       }
     ]
   },
-  "updatedAt": "2026-12-29 06:03 KST"
+  "updatedAt": "2026-12-29 07:34 KST"
 }
