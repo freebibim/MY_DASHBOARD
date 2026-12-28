@@ -1112,8 +1112,37 @@
     }
   ],
   "deals": {
-    "lastRunAt": "2026-12-28 07:28",
+    "lastRunAt": "2026-12-28 16:10",
     "items": [
+      {
+        "id": "src-759275",
+        "title": "[네이버] 에어박스 에어로플러스 TPU 캠핑 에어매트 10cm",
+        "productKey": "airbox-aeroplus-tpu-10cm",
+        "cat": "침낭·매트",
+        "price": 173000,
+        "origPrice": 305000,
+        "prevLow": 160000,
+        "currency": "KRW",
+        "isOverseas": false,
+        "shop": "네이버",
+        "source": "뽐뿌 국내",
+        "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=759275",
+        "postedAt": "12/28 05:40",
+        "verdict": "near",
+        "score": 65,
+        "status": "live",
+        "reasons": [
+          "정가 대비 약 40% 할인된 합리적인 가격",
+          "일반 PVC가 아닌 내구성 좋은 TPU 소재 적용"
+        ],
+        "cons": [
+          "중고 표기이나 샘플 새상품이라는 설명 확인 필요"
+        ],
+        "hist": [
+          305000,
+          173000
+        ]
+      },
       {
         "id": "sd-20591004",
         "title": "GVDV 1200D 휴대용 폴딩 캠핑 야전침대 (매트 포함)",
@@ -2104,36 +2133,6 @@
           65.0,
           19.99
         ]
-      },
-      {
-        "id": "amz-lod-250th-10",
-        "title": "[아마존] 롯지 미국 250주년 기념 무쇠팬 10.25인치",
-        "productKey": "lodge-250th-skillet-10.25",
-        "cat": "취사·식수",
-        "price": 14.95,
-        "origPrice": 19.64,
-        "prevLow": 14.95,
-        "currency": "USD",
-        "isOverseas": true,
-        "shop": "아마존",
-        "source": "뽐뿌 해외",
-        "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu4&no=127012",
-        "postedAt": "12/19 15:35",
-        "verdict": "low",
-        "score": 65,
-        "status": "live",
-        "reasons": [
-          "250주년 기념 에디션 무쇠팬 역대급 할인가",
-          "캠핑 그리들 및 화로대 조리용으로 적합"
-        ],
-        "cons": [
-          "무쇠팬 특성상 무게가 나가 백패킹용으로는 부적합",
-          "직배송비 또는 배대지 비용 발생"
-        ],
-        "hist": [
-          19.64,
-          14.95
-        ]
       }
     ]
   },
@@ -3111,5 +3110,5 @@
       }
     ]
   },
-  "updatedAt": "2026-12-28 13:59 KST"
+  "updatedAt": "2026-12-28 16:10 KST"
 }
