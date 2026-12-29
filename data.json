@@ -1046,8 +1046,69 @@
     }
   ],
   "deals": {
-    "lastRunAt": "2026-12-29 16:08",
+    "lastRunAt": "2026-12-29 17:49",
     "items": [
+      {
+        "id": "hoka-transport-gtx-01",
+        "title": "HOKA 남성 트랜스포트 GORE-TEX 등산화",
+        "productKey": "hoka-transport-gtx",
+        "cat": "신발",
+        "price": 87.17,
+        "origPrice": 150.0,
+        "prevLow": 90.0,
+        "currency": "USD",
+        "isOverseas": true,
+        "shop": "Zappos",
+        "source": "Slickdeals(해외)",
+        "url": "https://slickdeals.net/f/20599491-hoka-men-s-transport-gore-TEX-shoes-black-87-17-free-shipping",
+        "postedAt": "12/28 23:05",
+        "verdict": "low",
+        "score": 62,
+        "status": "live",
+        "reasons": [
+          "고어텍스 멤브레인이 적용된 아웃도어/어반 하이브리드 슈즈 특가",
+          "미국 현지 배송비 무료로 직구 체감 가성비 우수"
+        ],
+        "cons": [
+          "보유 중인 호카 챌린저 GTX와 용도가 일부 겹칠 수 있음",
+          "재고와 사이즈가 제한적임(290mm 사이즈 확인 필요)"
+        ],
+        "hist": [
+          150.0,
+          90.0,
+          87.17
+        ]
+      },
+      {
+        "id": "coast-qb2r-light-01",
+        "title": "Coast QB2R 2000루멘 충전식 유틸리티 랜턴",
+        "productKey": "coast-qb2r",
+        "cat": "랜턴",
+        "price": 14.88,
+        "origPrice": 30.0,
+        "prevLow": 15.0,
+        "currency": "USD",
+        "isOverseas": true,
+        "shop": "Home Depot",
+        "source": "Slickdeals(해외)",
+        "url": "https://slickdeals.net/f/20600904-coast-qb2r-2000-lumen-rechargeable-freestanding-utility-light-w-magnet-14-88-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+        "postedAt": "12/29 02:59",
+        "verdict": "low",
+        "score": 58,
+        "status": "live",
+        "reasons": [
+          "최대 2000루멘의 강력한 광량과 자석 내장으로 캠핑/쉘터 내부 활용도 높음",
+          "15달러 미만의 부담 없는 역대급 특가"
+        ],
+        "cons": [
+          "백패킹용으로는 부피와 무게가 다소 나갈 수 있음"
+        ],
+        "hist": [
+          30.0,
+          15.0,
+          14.88
+        ]
+      },
       {
         "id": "ppom-759492",
         "title": "에어셀 워셔블 무자계 전기요 킹사이즈+가방",
@@ -2008,64 +2069,6 @@
         "hist": [
           250000,
           192100
-        ]
-      },
-      {
-        "id": "sd-20585937",
-        "title": "니오라센 메리노 울 블렌드 양말 3켤레",
-        "productKey": "niorasen-merino-socks",
-        "cat": "의류",
-        "price": 12.0,
-        "origPrice": 18.0,
-        "prevLow": 12.0,
-        "currency": "USD",
-        "isOverseas": true,
-        "shop": "아마존",
-        "source": "Slickdeals(해외)",
-        "url": "https://slickdeals.net/f/20585937-12-amazon-3-pairs-niorasen-merino-socks-for-men-women-thermal-winter-crew-warm-socks",
-        "postedAt": "12/25 20:10",
-        "verdict": "low",
-        "score": 85,
-        "status": "live",
-        "reasons": [
-          "메리노 울 50% 혼방 동계 방한 양말",
-          "3켤레 12달러로 가성비 우수"
-        ],
-        "cons": [
-          "미국 아마존 직구 필요"
-        ],
-        "hist": [
-          18.0,
-          12.0
-        ]
-      },
-      {
-        "id": "sd-20585211",
-        "title": "카멜크라운 남성 마운틴 방수 스키 자켓",
-        "productKey": "camel-crown-waterproof-ski-jacket",
-        "cat": "의류",
-        "price": 21.99,
-        "origPrice": 45.0,
-        "prevLow": 21.99,
-        "currency": "USD",
-        "isOverseas": true,
-        "shop": "아마존",
-        "source": "Slickdeals(해외)",
-        "url": "https://slickdeals.net/f/20585211-camel-crown-men-s-mountain-waterproof-ski-jacket-w-detachable-hood-3-colors-l-xxl-from-21-99-free-shipping-w-prime-or-35",
-        "postedAt": "12/25 08:36",
-        "verdict": "low",
-        "score": 60,
-        "status": "live",
-        "reasons": [
-          "방수 기능성 아웃도어 자켓",
-          "L~XXL 사이즈 포함 초특가"
-        ],
-        "cons": [
-          "보유 중인 상의 아크테릭스/몽벨 대비 헤비하거나 무거울 수 있음"
-        ],
-        "hist": [
-          45.0,
-          21.99
         ]
       }
     ]
@@ -3044,5 +3047,5 @@
       }
     ]
   },
-  "updatedAt": "2026-12-29 16:08 KST"
+  "updatedAt": "2026-12-29 17:49 KST"
 }
