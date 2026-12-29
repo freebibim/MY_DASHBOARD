@@ -1046,11 +1046,11 @@
     }
   ],
   "deals": {
-    "lastRunAt": "2026-12-29 12:56",
+    "lastRunAt": "2026-12-29 14:46",
     "items": [
       {
         "id": "sd-20599491",
-        "title": "HOKA Men's Transport GORE-TEX Shoes (Black)",
+        "title": "HOKA 남성 트랜스포트 고어텍스 신발 블랙",
         "productKey": "hoka-transport-gtx",
         "cat": "신발",
         "price": 87.17,
@@ -1060,18 +1060,18 @@
         "isOverseas": true,
         "shop": "Zappos",
         "source": "Slickdeals(해외)",
-        "url": "https://slickdeals.net/f/20599491-hoka-men-s-transport-gore-tex-shoes-black-87-17-free-shipping",
+        "url": "https://slickdeals.net/f/20599491-hoka-men-s-transport-gore-tex-shoes-black-87-17-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
         "postedAt": "12/28 23:05",
         "verdict": "low",
         "score": 65,
         "status": "live",
         "reasons": [
-          "호카 고어텍스 아웃도어 슈즈 역대급 할인가",
-          "미국 내 무료 배송"
+          "고어텍스 방수 기능 탑재 아웃도어 슈즈",
+          "역대급 할인 가격"
         ],
         "cons": [
-          "사이즈 재고 제한적",
-          "보유 중인 호카 챌린저 GTX와 유사 용도"
+          "보유 중인 호카 챌린저 GTX와 용도가 약간 겹칠 수 있음",
+          "사이즈 제한 있음"
         ],
         "hist": [
           150.0,
@@ -3042,5 +3042,5 @@
       }
     ]
   },
-  "updatedAt": "2026-12-29 12:56 KST"
+  "updatedAt": "2026-12-29 14:46 KST"
 }
