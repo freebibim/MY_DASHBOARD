@@ -1046,8 +1046,99 @@
     }
   ],
   "deals": {
-    "lastRunAt": "2026-12-29 19:45",
+    "lastRunAt": "2026-12-29 21:47",
     "items": [
+      {
+        "id": "sd-20599491",
+        "title": "[Zappos] 호카 맨즈 트랜스포트 GORE-TEX 신발 블랙 ($87.17/무료)",
+        "productKey": "hoka-transport-gtx",
+        "cat": "신발",
+        "price": 87.17,
+        "origPrice": 150.0,
+        "prevLow": 120.0,
+        "currency": "USD",
+        "isOverseas": true,
+        "shop": "Zappos",
+        "source": "Slickdeals(해외)",
+        "url": "https://slickdeals.net/f/20599491-hoka-men-s-transport-gore-tex-shoes-black-87-17-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+        "postedAt": "12/28 23:05",
+        "verdict": "low",
+        "score": 65,
+        "status": "live",
+        "reasons": [
+          "고어텍스 방수 기능 탑재",
+          "역대급 할인 가격"
+        ],
+        "cons": [
+          "사용자가 보유 중인 호카 챌린저 GTX와 유사 모델 (-30점 감점 반영)",
+          "제한된 사이즈"
+        ],
+        "hist": [
+          150.0,
+          120.0,
+          87.17
+        ]
+      },
+      {
+        "id": "sd-20600268",
+        "title": "[Walmart] 오자크 트레일 맨즈 퍼포먼스 비니 ($5.95)",
+        "productKey": "ozark-trail-performance-beanie",
+        "cat": "의류",
+        "price": 5.95,
+        "origPrice": 10.0,
+        "prevLow": 6.5,
+        "currency": "USD",
+        "isOverseas": true,
+        "shop": "Walmart",
+        "source": "Slickdeals(해외)",
+        "url": "https://slickdeals.net/f/20600268-ozark-trail-men-s-performance-beanie-w-pom-reflective-stripe-black-5-95-free-shipping-w-walmart-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+        "postedAt": "12/29 12:44",
+        "verdict": "low",
+        "score": 75,
+        "status": "live",
+        "reasons": [
+          "동계 백패킹용 가성비 비니",
+          "반사 스트라이프 적용"
+        ],
+        "cons": [
+          "배송비 조건 맞추기 필요"
+        ],
+        "hist": [
+          10.0,
+          6.5,
+          5.95
+        ]
+      },
+      {
+        "id": "sd-20600904",
+        "title": "[HomeDepot] 코스트 QB2R 2000루멘 충전식 유틸리티 랜턴 ($14.88)",
+        "productKey": "coast-qb2r-utility-light",
+        "cat": "랜턴",
+        "price": 14.88,
+        "origPrice": 30.0,
+        "prevLow": 18.0,
+        "currency": "USD",
+        "isOverseas": true,
+        "shop": "Home Depot",
+        "source": "Slickdeals(해외)",
+        "url": "https://slickdeals.net/f/20600904-coast-qb2r-2000-lumen-freestanding-utility-light-w-magnet-14-88-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+        "postedAt": "12/29 02:59",
+        "verdict": "low",
+        "score": 80,
+        "status": "live",
+        "reasons": [
+          "강력한 2000루멘 밝기 및 자석 부착 기능",
+          "캠핑 및 야외 활동용으로 우수"
+        ],
+        "cons": [
+          "무게가 다소 나갈 수 있음"
+        ],
+        "hist": [
+          30.0,
+          18.0,
+          14.88
+        ]
+      },
       {
         "id": "src-20599491",
         "title": "호카 남성용 트랜스포트 고어텍스 신발",
@@ -1167,37 +1258,6 @@
         "hist": [
           60000,
           49000
-        ]
-      },
-      {
-        "id": "sd-20599491",
-        "title": "호카 남성 트랜스포트 고어텍스 신발",
-        "productKey": "hoka-transport-gtx",
-        "cat": "신발",
-        "price": 87.17,
-        "origPrice": 150.0,
-        "prevLow": 90.0,
-        "currency": "USD",
-        "isOverseas": true,
-        "shop": "Zappos",
-        "source": "Slickdeals(해외)",
-        "url": "https://slickdeals.net/f/20599491-hoka-men-s-transport-gore-tex-shoes-black-87-17-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-        "postedAt": "12/28 23:05",
-        "verdict": "low",
-        "score": 75,
-        "status": "live",
-        "reasons": [
-          "고어텍스 방수 기능이 적용된 아웃도어/트레킹화 특가",
-          "현재 보유 중인 호카 챌린저 GTX와 다른 라이프스타일/트레킹 겸용 모델",
-          "역대급 할인율 적용으로 직구 메리트 높음"
-        ],
-        "cons": [
-          "잔여 사이즈가 한정적이므로 290mm(US 11) 재고 확인 필수",
-          "해외 직구 제품으로 배송 기간 소요"
-        ],
-        "hist": [
-          150.0,
-          87.17
         ]
       },
       {
@@ -2011,65 +2071,6 @@
         "hist": [
           180000,
           161430
-        ]
-      },
-      {
-        "id": "ppomppu-4-127012",
-        "title": "롯지 미국 250주년 기념 무쇠팬 10.25인치",
-        "productKey": "lodge-250th-skillet-10.25",
-        "cat": "취사·식수",
-        "price": 14.95,
-        "origPrice": 19.64,
-        "prevLow": 14.95,
-        "currency": "USD",
-        "isOverseas": true,
-        "shop": "아마존",
-        "source": "뽐뿌 해외",
-        "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu4&no=127012",
-        "postedAt": "12/19 15:35",
-        "verdict": "low",
-        "score": 85,
-        "status": "live",
-        "reasons": [
-          "캠핑 및 백패킹(오토캠핑/미니멀)용으로 좋은 롯지 250주년 기념 무쇠팬 특가",
-          "역대급 저렴한 현지가격 $14.95"
-        ],
-        "cons": [
-          "무쇠팬 특성상 무게가 나가 백패킹보다는 오토/미니멀 캠핑용에 적합",
-          "직구 제품으로 배대지 이용 필요"
-        ],
-        "hist": [
-          19.64,
-          14.95
-        ]
-      },
-      {
-        "id": "ppomppu-759017",
-        "title": "블랙야크 26년 노르디 벤치 다운자켓",
-        "productKey": "blackyak-nordy-bench-down",
-        "cat": "의류",
-        "price": 136290,
-        "origPrice": 180000,
-        "prevLow": 140000,
-        "currency": "KRW",
-        "isOverseas": false,
-        "shop": "SSG",
-        "source": "뽐뿌 국내",
-        "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=759017",
-        "postedAt": "12/26 08:03",
-        "verdict": "low",
-        "score": 75,
-        "status": "live",
-        "reasons": [
-          "한겨울 동계 캠핑 및 아웃도어 활동 시 활용하기 좋은 벤치 다운자켓",
-          "쿠폰 할인이 적용된 합리적인 가격"
-        ],
-        "cons": [
-          "기장감이 긴 벤치다운 스타일로 활동적인 등산용보다는 베이스캠프 및 일상용에 적합"
-        ],
-        "hist": [
-          180000,
-          136290
         ]
       }
     ]
@@ -3048,5 +3049,5 @@
       }
     ]
   },
-  "updatedAt": "2026-12-29 19:45 KST"
+  "updatedAt": "2026-12-29 21:47 KST"
 }
