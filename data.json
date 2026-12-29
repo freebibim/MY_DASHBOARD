@@ -1046,11 +1046,41 @@
     }
   ],
   "deals": {
-    "lastRunAt": "2026-12-29 14:46",
+    "lastRunAt": "2026-12-29 16:08",
     "items": [
       {
+        "id": "ppom-759492",
+        "title": "에어셀 워셔블 무자계 전기요 킹사이즈+가방",
+        "productKey": "aircell-electric-mat-king",
+        "cat": "동계용품",
+        "price": 49000,
+        "origPrice": 60000,
+        "prevLow": 49000,
+        "currency": "KRW",
+        "isOverseas": false,
+        "shop": "지마켓",
+        "source": "뽐뿌 국내",
+        "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=759492",
+        "postedAt": "12/29 06:04",
+        "verdict": "low",
+        "score": 85,
+        "status": "live",
+        "reasons": [
+          "에어셀 구조로 동계 캠핑 시 등배김 방지에 효과적",
+          "워셔블 및 무자계 설계로 아웃도어 환경에서 안전하게 사용 가능",
+          "전용 가방 포함 구성으로 수납 및 이동 편리"
+        ],
+        "cons": [
+          "킹사이즈로 부피가 약간 있어 백패킹보다는 오토캠핑/쉘터용에 적합"
+        ],
+        "hist": [
+          60000,
+          49000
+        ]
+      },
+      {
         "id": "sd-20599491",
-        "title": "HOKA 남성 트랜스포트 고어텍스 신발 블랙",
+        "title": "호카 남성 트랜스포트 고어텍스 신발",
         "productKey": "hoka-transport-gtx",
         "cat": "신발",
         "price": 87.17,
@@ -1063,15 +1093,16 @@
         "url": "https://slickdeals.net/f/20599491-hoka-men-s-transport-gore-tex-shoes-black-87-17-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
         "postedAt": "12/28 23:05",
         "verdict": "low",
-        "score": 65,
+        "score": 75,
         "status": "live",
         "reasons": [
-          "고어텍스 방수 기능 탑재 아웃도어 슈즈",
-          "역대급 할인 가격"
+          "고어텍스 방수 기능이 적용된 아웃도어/트레킹화 특가",
+          "현재 보유 중인 호카 챌린저 GTX와 다른 라이프스타일/트레킹 겸용 모델",
+          "역대급 할인율 적용으로 직구 메리트 높음"
         ],
         "cons": [
-          "보유 중인 호카 챌린저 GTX와 용도가 약간 겹칠 수 있음",
-          "사이즈 제한 있음"
+          "잔여 사이즈가 한정적이므로 290mm(US 11) 재고 확인 필수",
+          "해외 직구 제품으로 배송 기간 소요"
         ],
         "hist": [
           150.0,
@@ -2035,35 +2066,6 @@
         "hist": [
           45.0,
           21.99
-        ]
-      },
-      {
-        "id": "ppm-758951",
-        "title": "듀얼 손난로 6000mAh",
-        "productKey": "generic-dual-handwarmer",
-        "cat": "동계용품",
-        "price": 9900,
-        "origPrice": 13900,
-        "prevLow": 9900,
-        "currency": "KRW",
-        "isOverseas": false,
-        "shop": "네이버",
-        "source": "뽐뿌 국내",
-        "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758951",
-        "postedAt": "12/25 15:33",
-        "verdict": "low",
-        "score": 80,
-        "status": "live",
-        "reasons": [
-          "동계 백패킹 필수 아이템 충전식 손난로",
-          "무료배송 1만원 이하 핫딜"
-        ],
-        "cons": [
-          "6000mAh 용량으로 다소 짧을 수 있음"
-        ],
-        "hist": [
-          13900,
-          9900
         ]
       }
     ]
@@ -3042,5 +3044,5 @@
       }
     ]
   },
-  "updatedAt": "2026-12-29 14:46 KST"
+  "updatedAt": "2026-12-29 16:08 KST"
 }
