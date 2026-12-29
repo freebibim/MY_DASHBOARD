@@ -1046,8 +1046,38 @@
     }
   ],
   "deals": {
-    "lastRunAt": "2026-12-29 17:49",
+    "lastRunAt": "2026-12-29 19:45",
     "items": [
+      {
+        "id": "src-20599491",
+        "title": "호카 남성용 트랜스포트 고어텍스 신발",
+        "productKey": "hoka-transport-gtx",
+        "cat": "신발",
+        "price": 87.2,
+        "origPrice": 140.0,
+        "prevLow": 90.0,
+        "currency": "USD",
+        "isOverseas": true,
+        "shop": "Zappos",
+        "source": "Slickdeals(해외)",
+        "url": "https://slickdeals.net/f/20599491-hoka-men-s-transport-gore-tex-shoes-black-87-17-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+        "postedAt": "12/28 23:05",
+        "verdict": "low",
+        "score": 65,
+        "status": "live",
+        "reasons": [
+          "고어텍스 방수 적용 아웃도어 슈즈 역대급 할인가",
+          "무료 배송 적용"
+        ],
+        "cons": [
+          "일부 사이즈만 재고 잔존",
+          "보유 중인 호카 챌린저와 용도가 약간 겹칠 수 있음"
+        ],
+        "hist": [
+          140.0,
+          87.2
+        ]
+      },
       {
         "id": "hoka-transport-gtx-01",
         "title": "HOKA 남성 트랜스포트 GORE-TEX 등산화",
@@ -2041,35 +2071,6 @@
           180000,
           136290
         ]
-      },
-      {
-        "id": "src-759001",
-        "title": "스노우피크 시티캠퍼 후드 헤비 다운 자켓 코코아",
-        "productKey": "snowpeak-citycamper-heavydown",
-        "cat": "의류",
-        "price": 192100,
-        "origPrice": 250000,
-        "prevLow": 190000,
-        "currency": "KRW",
-        "isOverseas": false,
-        "shop": "29CM",
-        "source": "뽐뿌 국내",
-        "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=759001",
-        "postedAt": "12/26 05:50",
-        "verdict": "near",
-        "score": 60,
-        "status": "live",
-        "reasons": [
-          "한겨울 아우터로 활용하기 좋은 볼륨감 있는 헤비 다운 자켓",
-          "데일리에 착용하기 좋은 코코아 컬러"
-        ],
-        "cons": [
-          "백패킹용으로는 부피와 무게가 다소 부담될 수 있음"
-        ],
-        "hist": [
-          250000,
-          192100
-        ]
       }
     ]
   },
@@ -3047,5 +3048,5 @@
       }
     ]
   },
-  "updatedAt": "2026-12-29 17:49 KST"
+  "updatedAt": "2026-12-29 19:45 KST"
 }
