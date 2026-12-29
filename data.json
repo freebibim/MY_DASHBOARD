@@ -1046,8 +1046,67 @@
     }
   ],
   "deals": {
-    "lastRunAt": "2026-12-29 10:12",
+    "lastRunAt": "2026-12-29 12:56",
     "items": [
+      {
+        "id": "sd-20599491",
+        "title": "HOKA Men's Transport GORE-TEX Shoes (Black)",
+        "productKey": "hoka-transport-gtx",
+        "cat": "신발",
+        "price": 87.17,
+        "origPrice": 150.0,
+        "prevLow": 90.0,
+        "currency": "USD",
+        "isOverseas": true,
+        "shop": "Zappos",
+        "source": "Slickdeals(해외)",
+        "url": "https://slickdeals.net/f/20599491-hoka-men-s-transport-gore-tex-shoes-black-87-17-free-shipping",
+        "postedAt": "12/28 23:05",
+        "verdict": "low",
+        "score": 65,
+        "status": "live",
+        "reasons": [
+          "호카 고어텍스 아웃도어 슈즈 역대급 할인가",
+          "미국 내 무료 배송"
+        ],
+        "cons": [
+          "사이즈 재고 제한적",
+          "보유 중인 호카 챌린저 GTX와 유사 용도"
+        ],
+        "hist": [
+          150.0,
+          87.17
+        ]
+      },
+      {
+        "id": "sd-20597007",
+        "title": "Arc'teryx Men's Vertex Alpine GTX Shoe",
+        "productKey": "arcteryx-vertex-alpine-gtx",
+        "cat": "신발",
+        "price": 131.25,
+        "origPrice": 200.0,
+        "prevLow": 140.0,
+        "currency": "USD",
+        "isOverseas": true,
+        "shop": "Zappos",
+        "source": "Slickdeals(해외)",
+        "url": "https://slickdeals.net/f/20597007-arc-teryx-men-s-vertex-alpine-gtx-shoe-black-131-25-free-shipping",
+        "postedAt": "12/28 21:44",
+        "verdict": "low",
+        "score": 75,
+        "status": "live",
+        "reasons": [
+          "아크테릭스 고어텍스 알파인 등산화 할인",
+          "국내 발사이즈 290mm 유저에게 적합한 고성능 장비"
+        ],
+        "cons": [
+          "미국 배대지 이용 필요"
+        ],
+        "hist": [
+          200.0,
+          131.25
+        ]
+      },
       {
         "id": "deal-arcteryx-vertex-alpine",
         "title": "Arc'teryx Men's Vertex Alpine GTX Shoe ($131.25/무료배송)",
@@ -2005,66 +2064,6 @@
         "hist": [
           13900,
           9900
-        ]
-      },
-      {
-        "id": "camel-crown-ski-jacket-01",
-        "title": "카멜크라운 남성 마운틴 방수 스키 자켓 (탈부착 후드)",
-        "productKey": "camel-crown-mountain-ski-jacket",
-        "cat": "의류",
-        "price": 21.99,
-        "origPrice": 45.0,
-        "prevLow": 25.0,
-        "currency": "USD",
-        "isOverseas": true,
-        "shop": "아마존",
-        "source": "Slickdeals(해외)",
-        "url": "https://slickdeals.net/f/20585211-camel-crown-men-s-mountain-waterproof-ski-jacket-w-detachable-hood-3-colors-l-xxl-from-21-99-free-shipping-w-prime-or-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-        "postedAt": "12/25 08:36",
-        "verdict": "low",
-        "score": 65,
-        "status": "live",
-        "reasons": [
-          "188cm/90kg 스펙에 맞는 L~XXL 여유 있는 사이즈 제공",
-          "동계 아웃도어 및 방한용으로 활용하기 좋은 방수 자켓 특가"
-        ],
-        "cons": [
-          "미국 배대지 이용 필요",
-          "보유 중인 아크테릭스 및 몽벨 헤비 아우터와 용도가 일부 겹칠 수 있음"
-        ],
-        "hist": [
-          45.0,
-          21.99
-        ]
-      },
-      {
-        "id": "ppomppu-758919",
-        "title": "[SSG] 블랙야크 L퍼카라 롱 다운자켓",
-        "productKey": "blackyak-l-fur-kara-long-down",
-        "cat": "의류",
-        "price": 113225,
-        "origPrice": 250000,
-        "prevLow": 120000,
-        "currency": "KRW",
-        "isOverseas": false,
-        "shop": "SSG",
-        "source": "뽐뿌 국내",
-        "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758919",
-        "postedAt": "12/25 11:19",
-        "verdict": "low",
-        "score": 75,
-        "status": "live",
-        "reasons": [
-          "한겨울 야외 활동 및 방한용으로 활용하기 좋은 다운 자켓 특가",
-          "쿠폰 적용 시 역대급 할인가 제공"
-        ],
-        "cons": [
-          "코트형 디자인으로 격렬한 백패킹용보다는 동계 베이스캠프나 일상 겸용으로 적합"
-        ],
-        "hist": [
-          250000,
-          120000,
-          113225
         ]
       }
     ]
@@ -3043,5 +3042,5 @@
       }
     ]
   },
-  "updatedAt": "2026-12-29 10:12 KST"
+  "updatedAt": "2026-12-29 12:56 KST"
 }
