@@ -1046,47 +1046,45 @@
     }
   ],
   "deals": {
-    "lastRunAt": "2026-12-29 21:47",
+    "lastRunAt": "2026-12-30 03:42",
     "items": [
       {
-        "id": "sd-20599491",
-        "title": "[Zappos] 호카 맨즈 트랜스포트 GORE-TEX 신발 블랙 ($87.17/무료)",
-        "productKey": "hoka-transport-gtx",
-        "cat": "신발",
-        "price": 87.17,
-        "origPrice": 150.0,
-        "prevLow": 120.0,
+        "id": "sd-20600904",
+        "title": "Coast QB2R 2000 루멘 충전식 유틸리티 라이트",
+        "productKey": "coast-qb2r",
+        "cat": "랜턴",
+        "price": 1490,
+        "origPrice": 2500,
+        "prevLow": 1488,
         "currency": "USD",
         "isOverseas": true,
-        "shop": "Zappos",
+        "shop": "Home Depot",
         "source": "Slickdeals(해외)",
-        "url": "https://slickdeals.net/f/20599491-hoka-men-s-transport-gore-tex-shoes-black-87-17-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-        "postedAt": "12/28 23:05",
+        "url": "https://slickdeals.net/f/20600904-coast-qb2r-2000-lumen-rechargeable-freestanding-utility-light-w-magnet-14-88-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+        "postedAt": "12/29 02:59",
         "verdict": "low",
-        "score": 65,
+        "score": 75,
         "status": "live",
         "reasons": [
-          "고어텍스 방수 기능 탑재",
-          "역대급 할인 가격"
+          "2000루멘 고광량 충전식 랜턴으로 동계 캠핑 유틸리티 조명으로 적합",
+          "자석 및 프리스타일 거치 가능하여 활용도 높음"
         ],
         "cons": [
-          "사용자가 보유 중인 호카 챌린저 GTX와 유사 모델 (-30점 감점 반영)",
-          "제한된 사이즈"
+          "백패킹용으로는 다소 무거울 수 있음"
         ],
         "hist": [
-          150.0,
-          120.0,
-          87.17
+          2500,
+          1490
         ]
       },
       {
         "id": "sd-20600268",
-        "title": "[Walmart] 오자크 트레일 맨즈 퍼포먼스 비니 ($5.95)",
+        "title": "Ozark Trail 남성용 퍼포먼스 비니",
         "productKey": "ozark-trail-performance-beanie",
-        "cat": "의류",
-        "price": 5.95,
-        "origPrice": 10.0,
-        "prevLow": 6.5,
+        "cat": "동계용품",
+        "price": 595,
+        "origPrice": 999,
+        "prevLow": 595,
         "currency": "USD",
         "isOverseas": true,
         "shop": "Walmart",
@@ -1094,49 +1092,76 @@
         "url": "https://slickdeals.net/f/20600268-ozark-trail-men-s-performance-beanie-w-pom-reflective-stripe-black-5-95-free-shipping-w-walmart-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
         "postedAt": "12/29 12:44",
         "verdict": "low",
-        "score": 75,
+        "score": 70,
         "status": "live",
         "reasons": [
-          "동계 백패킹용 가성비 비니",
-          "반사 스트라이프 적용"
+          "동계 등산 및 백패킹 필수 방한 소품",
+          "반사 스트라이프 적용으로 야간 활동 시 안전성 확보"
         ],
         "cons": [
-          "배송비 조건 맞추기 필요"
+          "단독 배송 시 배대지 비용 발생 가능"
         ],
         "hist": [
-          10.0,
-          6.5,
-          5.95
+          999,
+          595
         ]
       },
       {
-        "id": "sd-20600904",
-        "title": "[HomeDepot] 코스트 QB2R 2000루멘 충전식 유틸리티 랜턴 ($14.88)",
-        "productKey": "coast-qb2r-utility-light",
-        "cat": "랜턴",
-        "price": 14.88,
-        "origPrice": 30.0,
-        "prevLow": 18.0,
+        "id": "sd-20599491",
+        "title": "HOKA 남성용 트랜스포트 고어텍스 슈즈",
+        "productKey": "hoka-transport-gtx",
+        "cat": "신발",
+        "price": 8720,
+        "origPrice": 15000,
+        "prevLow": 8717,
         "currency": "USD",
         "isOverseas": true,
-        "shop": "Home Depot",
+        "shop": "Zappos",
         "source": "Slickdeals(해외)",
-        "url": "https://slickdeals.net/f/20600904-coast-qb2r-2000-lumen-freestanding-utility-light-w-magnet-14-88-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-        "postedAt": "12/29 02:59",
+        "url": "https://slickdeals.net/f/20599491-hoka-men-s-transport-gore-text-shoes-black-87-17-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+        "postedAt": "12/28 23:05",
         "verdict": "low",
-        "score": 80,
+        "score": 82,
         "status": "live",
         "reasons": [
-          "강력한 2000루멘 밝기 및 자석 부착 기능",
-          "캠핑 및 야외 활동용으로 우수"
+          "호카 290mm(US 11) 스펙에 맞는 사이즈 제한적 할인 중",
+          "고어텍스 방수 멤브레인 적용으로 아웃도어 및 트레킹에 최적"
         ],
         "cons": [
-          "무게가 다소 나갈 수 있음"
+          "일부 잔여 사이즈(블랙)만 특가 적용됨"
         ],
         "hist": [
-          30.0,
-          18.0,
-          14.88
+          15000,
+          8720
+        ]
+      },
+      {
+        "id": "sd-20603781",
+        "title": "Hanes 에코스마트 플리스 풀오버 후디",
+        "productKey": "hanes-ecosmart-fleece-hoodie",
+        "cat": "의류",
+        "price": 670,
+        "origPrice": 1500,
+        "prevLow": 670,
+        "currency": "USD",
+        "isOverseas": true,
+        "shop": "Amazon",
+        "source": "Slickdeals(해외)",
+        "url": "https://slickdeals.net/f/20603781-hanes-men-s-pullover-ecosmart-hooded-sweatshirt-6-71?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+        "postedAt": "12/29 17:28",
+        "verdict": "low",
+        "score": 68,
+        "status": "live",
+        "reasons": [
+          "가성비 좋은 미드웨이트 플리스 후디",
+          "캠핑 베이스 레이어 또는 휴식용 의류로 활용 가능"
+        ],
+        "cons": [
+          "전문 아웃도어 브랜드 기능성 플리스에 비해서는 보온·투습력 제한적"
+        ],
+        "hist": [
+          1500,
+          670
         ]
       },
       {
@@ -2042,35 +2067,6 @@
         "hist": [
           200000,
           151560
-        ]
-      },
-      {
-        "id": "ppom-759025",
-        "title": "아이더 남성 라벨르 캐시미어 미들 코트 다운",
-        "productKey": "eider-labelle-middle-down",
-        "cat": "의류",
-        "price": 161430,
-        "origPrice": 180000,
-        "prevLow": 180000,
-        "currency": "KRW",
-        "isOverseas": false,
-        "shop": "G마켓",
-        "source": "뽐뿌 국내",
-        "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=759025",
-        "postedAt": "12/26 08:57",
-        "verdict": "low",
-        "score": 60,
-        "status": "live",
-        "reasons": [
-          "윈드스토퍼 원단 적용으로 방풍 기능 우수",
-          "허벅지까지 내려오는 기장감"
-        ],
-        "cons": [
-          "아웃도어 전문 헤비다운에 비해 무게감 존재"
-        ],
-        "hist": [
-          180000,
-          161430
         ]
       }
     ]
@@ -3049,5 +3045,5 @@
       }
     ]
   },
-  "updatedAt": "2026-12-30 01:42 KST"
+  "updatedAt": "2026-12-30 03:43 KST"
 }
