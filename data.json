@@ -991,8 +991,68 @@
     }
   ],
   "deals": {
-    "lastRunAt": "2026-12-30 19:41",
+    "lastRunAt": "2026-12-30 23:46",
     "items": [
+      {
+        "id": "sd-20604579",
+        "title": "Minthouz 3000mAh 충전식 발열 장갑",
+        "productKey": "minthouz-heated-gloves",
+        "cat": "동계용품",
+        "price": 26.99,
+        "origPrice": 35.0,
+        "prevLow": 28.0,
+        "currency": "USD",
+        "isOverseas": true,
+        "shop": "Amazon / Ninghuus",
+        "source": "Slickdeals(해외)",
+        "url": "https://slickdeals.net/f/20604579-minthouz-rechargeable-heated-gloves-w-2x-3000mah-batteries-3-heat-settings-27-free-s-h",
+        "postedAt": "12/30 02:31",
+        "verdict": "low",
+        "score": 75,
+        "status": "live",
+        "reasons": [
+          "동계 백패킹 및 야외 활동에 유용한 3000mAh 배터리 내장 발열 장갑",
+          "프로모션 코드 적용으로 현지가 27달러 역대급 가성비"
+        ],
+        "cons": [
+          "직구 제품으로 국내 AS 불가 및 배대지 이용 필요"
+        ],
+        "hist": [
+          35.0,
+          28.0,
+          26.99
+        ]
+      },
+      {
+        "id": "sd-20603400",
+        "title": "브룩스 남성 하이페리온 3 러닝화",
+        "productKey": "brooks-hyperion-3",
+        "cat": "신발",
+        "price": 79.99,
+        "origPrice": 130.0,
+        "prevLow": 85.0,
+        "currency": "USD",
+        "isOverseas": true,
+        "shop": "Woot!",
+        "source": "Slickdeals(해외)",
+        "url": "https://slickdeals.net/f/20603400-brooks-men-s-hyperion-3-running-shoes-various-79-99-free-shipping-w-prime-or-6-fee-per-order",
+        "postedAt": "12/30 00:32",
+        "verdict": "low",
+        "score": 60,
+        "status": "live",
+        "reasons": [
+          "가볍고 반응성이 좋아 트레일 및 아웃도어 러닝에 활용 가능",
+          "80달러 이하 파격 할인가"
+        ],
+        "cons": [
+          "사용자 발 사이즈(290mm/US 11) 재고 확인 필요 및 중복 브랜드(신발류) 보유 감점(-30)"
+        ],
+        "hist": [
+          130.0,
+          85.0,
+          79.99
+        ]
+      },
       {
         "id": "ppom-759755",
         "title": "컬럼비아 플리스 자켓 민트",
@@ -1077,63 +1137,6 @@
         "hist": [
           15.0,
           11.05
-        ]
-      },
-      {
-        "id": "sd-20604579",
-        "title": "Minthouz 충전식 방한 장갑",
-        "productKey": "minthouz-heated-gloves",
-        "cat": "동계용품",
-        "price": 27.0,
-        "origPrice": 50.0,
-        "prevLow": 27.0,
-        "currency": "USD",
-        "isOverseas": true,
-        "shop": "Amazon",
-        "source": "Slickdeals(해외)",
-        "url": "https://slickdeals.net/f/20604579-minthouz-rechargeable-heated-gloves-w-2x-3000mah-batteries-3-heat-settings-27-free-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-        "postedAt": "12/30 02:31",
-        "verdict": "low",
-        "score": 75,
-        "status": "live",
-        "reasons": [
-          "배터리 포함 충전식 방한 장갑 50% 할인 특가",
-          "동계 백패킹 및 야외 활동 시 손 시림 방지에 유용"
-        ],
-        "cons": [
-          "배터리 내장으로 무게감 및 부피가 있을 수 있음"
-        ],
-        "hist": [
-          50.0,
-          27.0
-        ]
-      },
-      {
-        "id": "sd-20603400",
-        "title": "브룩스 맨즈 하이페리온 3 러닝화",
-        "productKey": "brooks-hyperion-3",
-        "cat": "신발",
-        "price": 79.99,
-        "origPrice": 100.0,
-        "prevLow": 79.99,
-        "currency": "USD",
-        "isOverseas": true,
-        "shop": "Woot!",
-        "source": "Slickdeals(해외)",
-        "url": "https://slickdeals.net/f/20603400-brooks-men-s-hyperion-3-running-shoes-various-79-99-free-shipping-w-prime-or-6-fee-per-order?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-        "postedAt": "12/30 00:32",
-        "verdict": "near",
-        "score": 60,
-        "status": "live",
-        "reasons": [
-          "브룩스 경량 러닝화 특가 할인"
-        ],
-        "cons": [
-          "등산화·트레일런닝화가 아닌 로드 러닝화 모델"
-        ],
-        "hist": [
-          100.0,
-          79.99
         ]
       },
       {
@@ -2993,5 +2996,5 @@
       }
     ]
   },
-  "updatedAt": "2026-12-30 21:45 KST"
+  "updatedAt": "2026-12-30 23:46 KST"
 }
