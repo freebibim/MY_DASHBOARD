@@ -991,8 +991,158 @@
     }
   ],
   "deals": {
-    "lastRunAt": "2026-12-30 09:43",
+    "lastRunAt": "2026-12-30 11:45",
     "items": [
+      {
+        "id": "ppomppu-759665",
+        "title": "네파 투부스 다운 자켓",
+        "productKey": "nepa-toubus",
+        "cat": "의류",
+        "price": 57800,
+        "origPrice": 98000,
+        "prevLow": 60000,
+        "currency": "KRW",
+        "isOverseas": false,
+        "shop": "29CM",
+        "source": "뽐뿌 국내",
+        "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=759665",
+        "postedAt": "12/30 02:20",
+        "verdict": "low",
+        "score": 65,
+        "status": "live",
+        "reasons": [
+          "구스 충전재 다운 자켓 역대급 할인가",
+          "동계 아웃도어 방한용으로 가성비 우수"
+        ],
+        "cons": [
+          "인기 사이즈 빠르게 품절 중"
+        ],
+        "hist": [
+          98000,
+          60000,
+          57800
+        ]
+      },
+      {
+        "id": "ppomppu-759656",
+        "title": "ANDZ 블루종 립스탑 덕다운 하이넥",
+        "productKey": "andz-ripstop-down",
+        "cat": "의류",
+        "price": 60600,
+        "origPrice": 120000,
+        "prevLow": 65000,
+        "currency": "KRW",
+        "isOverseas": false,
+        "shop": "하프클럽",
+        "source": "뽐뿌 국내",
+        "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=759656",
+        "postedAt": "12/30 02:03",
+        "verdict": "low",
+        "score": 60,
+        "status": "live",
+        "reasons": [
+          "덕다운 충전재 및 립스탑 원단 적용",
+          "깔끔한 하이넥 디자인으로 활용도 높음"
+        ],
+        "cons": [
+          "전문 산행용보다는 가벼운 아웃도어·타운용"
+        ],
+        "hist": [
+          120000,
+          65000,
+          60600
+        ]
+      },
+      {
+        "id": "slickdeals-20604579",
+        "title": "Minthouz 5000mAh 충전식 발열 장갑",
+        "productKey": "minthouz-heated-gloves",
+        "cat": "동계용품",
+        "price": 27.0,
+        "origPrice": 49.99,
+        "prevLow": 30.0,
+        "currency": "USD",
+        "isOverseas": true,
+        "shop": "Amazon",
+        "source": "Slickdeals(해외)",
+        "url": "https://slickdeals.net/f/20604579-minthouz-rechargeable-heated-gloves-w-2x-3000mah-batteries-3-heat-settings-27-free-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+        "postedAt": "12/30 02:31",
+        "verdict": "low",
+        "score": 75,
+        "status": "live",
+        "reasons": [
+          "5000mAh 듀얼 배터리 포함된 동계 필수 발열 장갑",
+          "50% 프로모션 코드 적용으로 직구 가성비 극대화"
+        ],
+        "cons": [
+          "해외 배송 및 배대지 이용 필요"
+        ],
+        "hist": [
+          49.99,
+          30.0,
+          27.0
+        ]
+      },
+      {
+        "id": "slickdeals-20603781",
+        "title": "Hanes 에코스마트 플리스 풀오버 후디",
+        "productKey": "hanes-ecosmart-hoodie",
+        "cat": "의류",
+        "price": 6.7,
+        "origPrice": 20.0,
+        "prevLow": 8.0,
+        "currency": "USD",
+        "isOverseas": true,
+        "shop": "Amazon",
+        "source": "Slickdeals(해외)",
+        "url": "https://slickdeals.net/f/20603781-hanes-men-s-pullover-ecosmart-hooded-sweatshirt-6-71?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+        "postedAt": "12/29 17:28",
+        "verdict": "low",
+        "score": 70,
+        "status": "live",
+        "reasons": [
+          "미드웨이트 플리스 소재로 동계 레이어링 활용 가능",
+          "매우 저렴한 가격대"
+        ],
+        "cons": [
+          "기능성 아웃도어 전용 플리스(예: 제로그램 등)에 비해서는 투습·속건성 부족"
+        ],
+        "hist": [
+          20.0,
+          8.0,
+          6.7
+        ]
+      },
+      {
+        "id": "slickdeals-20600904",
+        "title": "Coast QB2R 2000루멘 충전식 유틸리티 랜턴",
+        "productKey": "coast-qb2r-utility-light",
+        "cat": "랜턴",
+        "price": 14.9,
+        "origPrice": 30.0,
+        "prevLow": 18.0,
+        "currency": "USD",
+        "isOverseas": true,
+        "shop": "Home Depot",
+        "source": "Slickdeals(해외)",
+        "url": "https://slickdeals.net/f/20600904-coast-qb2r-2000-lumen-rechargeable-freestanding-utility-light-w-magnet-14-88-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+        "postedAt": "12/29 02:59",
+        "verdict": "low",
+        "score": 72,
+        "status": "live",
+        "reasons": [
+          "최대 2000루멘의 강력한 광량과 마그네틱 거치 기능",
+          "캠핑 및 오지 야간 활동용 조명으로 훌륭한 가성비"
+        ],
+        "cons": [
+          "백패킹용으로는 무게와 부피가 다소 부담될 수 있음"
+        ],
+        "hist": [
+          30.0,
+          18.0,
+          14.9
+        ]
+      },
       {
         "id": "ppomppu-759621",
         "title": "핫앤핫 대용량 슈퍼곰도리 핫팩 160g + 군용 손난로 50개",
@@ -1867,151 +2017,6 @@
         "hist": [
           50,
           25
-        ]
-      },
-      {
-        "id": "src-gvdv-folding-cot",
-        "title": "GVDV 1200D 휴대용 폴딩 캠핑 야전침대 (양면 매트 포함)",
-        "productKey": "gvdv-folding-camping-cot",
-        "cat": "가구·스틱",
-        "price": 39.9,
-        "origPrice": 50,
-        "prevLow": 40,
-        "currency": "USD",
-        "isOverseas": true,
-        "shop": "Walmart",
-        "source": "Slickdeals(해외)",
-        "url": "https://slickdeals.net/f/20591004-39-89-gvdv-folding-camping-cot-with-2-sided-comfort-mattress-75-28-at-walmart-com?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-        "postedAt": "12/26 18:43",
-        "verdict": "near",
-        "score": 40,
-        "status": "live",
-        "reasons": [
-          "75x28인치 규격의 넉넉한 사이즈와 양면 매트 포함 구성"
-        ],
-        "cons": [
-          "백패킹용으로는 부피와 무게가 너무 무거워 오토캠핑용에 국한됨"
-        ],
-        "hist": [
-          50,
-          39.9
-        ]
-      },
-      {
-        "id": "item-01",
-        "title": "GVDV 1200D 접이식 캠핑 야전침대 w/ 2면 매트리스",
-        "productKey": "gvdv-folding-cot",
-        "cat": "가구·스틱",
-        "price": 39.9,
-        "origPrice": 50.0,
-        "prevLow": 39.9,
-        "currency": "USD",
-        "isOverseas": true,
-        "shop": "Walmart",
-        "source": "Slickdeals(해외)",
-        "url": "https://slickdeals.net/f/20591004-39-89-gvdv-folding-camping-cot-with-2-sided-comfort-mattress-75-28-at-walmart-com",
-        "postedAt": "12/26 18:43",
-        "verdict": "low",
-        "score": 65,
-        "status": "live",
-        "reasons": [
-          "75x28인치 규격으로 체격이 큰 사용자도 편안한 수면 가능",
-          "양면 매트리스 포함 구성으로 가성비 뛰어남"
-        ],
-        "cons": [
-          "부피와 무게가 나가 백패킹용으로는 부적합하며 오토캠핑용에 적합"
-        ],
-        "hist": [
-          50.0,
-          39.9
-        ]
-      },
-      {
-        "id": "item-02",
-        "title": "REI 시즌 이월 아웃도어 의류 및 자켓류 최대 50% 할인",
-        "productKey": "rei-past-season-apparel",
-        "cat": "의류",
-        "price": 70.0,
-        "origPrice": 140.0,
-        "prevLow": 70.0,
-        "currency": "USD",
-        "isOverseas": true,
-        "shop": "REI",
-        "source": "Slickdeals(해외)",
-        "url": "https://slickdeals.net/f/20590560-rei-up-to-50-off-past-season-styles-clothing-jackets-cycling-fitness-apparel-more-free-shipping-for-rei-members-or-on-100",
-        "postedAt": "12/26 14:46",
-        "verdict": "low",
-        "score": 75,
-        "status": "live",
-        "reasons": [
-          "유명 아웃도어 편집숍 REI의 지난 시즌 의류 및 자켓류 최대 반값 할인",
-          "동계 산행 및 아웃도어 활동에 필요한 기능성 의류를 합리적인 가격에 구매 가능"
-        ],
-        "cons": [
-          "이월 상품 특성상 인기 사이즈와 컬러가 빠르게 품절될 수 있음"
-        ],
-        "hist": [
-          140.0,
-          70.0
-        ]
-      },
-      {
-        "id": "item-03",
-        "title": "롯지 미국 250주년 기념 무쇠팬 10.25인치",
-        "productKey": "lodge-250th-skillet",
-        "cat": "취사·식수",
-        "price": 14.95,
-        "origPrice": 25.0,
-        "prevLow": 14.95,
-        "currency": "USD",
-        "isOverseas": true,
-        "shop": "Amazon",
-        "source": "뽐뿌 해외",
-        "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu4&no=127012",
-        "postedAt": "12/19 15:35",
-        "verdict": "low",
-        "score": 70,
-        "status": "live",
-        "reasons": [
-          "캠핑용 무쇠팬으로 유명한 롯지의 250주년 기념 모델 할인",
-          "10.25인치 범용성 좋은 사이즈"
-        ],
-        "cons": [
-          "무쇠팬 특유의 무거운 무게로 오토캠핑 및 차량 이동 시에만 활용 가능"
-        ],
-        "hist": [
-          25.0,
-          14.95
-        ]
-      },
-      {
-        "id": "ppom-759031",
-        "title": "노스페이스 남성 히말라얀 파카 RDS 다운",
-        "productKey": "thenorthface-himalayan-parka",
-        "cat": "의류",
-        "price": 589200,
-        "origPrice": 650000,
-        "prevLow": 600000,
-        "currency": "KRW",
-        "isOverseas": false,
-        "shop": "롯데백화점",
-        "source": "뽐뿌 국내",
-        "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=759031",
-        "postedAt": "12/26 10:00",
-        "verdict": "low",
-        "score": 65,
-        "status": "live",
-        "reasons": [
-          "한겨울 한파 및 야외활동에 적합한 대장급 다운 패딩",
-          "RDS 인증 구스다운 충전재 사용"
-        ],
-        "cons": [
-          "고가의 가격대",
-          "격렬한 백패킹 보다는 동계 베이스캠프 및 혹한기용"
-        ],
-        "hist": [
-          650000,
-          589200
         ]
       }
     ]
@@ -2990,5 +2995,5 @@
       }
     ]
   },
-  "updatedAt": "2026-12-30 09:43 KST"
+  "updatedAt": "2026-12-30 11:45 KST"
 }
