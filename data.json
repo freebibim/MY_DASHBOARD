@@ -991,36 +991,64 @@
     }
   ],
   "deals": {
-    "lastRunAt": "2026-12-30 23:46",
+    "lastRunAt": "2026-12-31 01:40",
     "items": [
       {
-        "id": "sd-20604579",
-        "title": "Minthouz 3000mAh 충전식 발열 장갑",
-        "productKey": "minthouz-heated-gloves",
-        "cat": "동계용품",
-        "price": 26.99,
-        "origPrice": 35.0,
-        "prevLow": 28.0,
+        "id": "sd-20605818",
+        "title": "콜롬비아 남성 글렌네커 레이크 2 레인 자켓",
+        "productKey": "columbia-glennaker-lake-2",
+        "cat": "의류",
+        "price": 28.0,
+        "origPrice": 50.0,
+        "prevLow": 30.0,
         "currency": "USD",
         "isOverseas": true,
-        "shop": "Amazon / Ninghuus",
+        "shop": "Amazon",
         "source": "Slickdeals(해외)",
-        "url": "https://slickdeals.net/f/20604579-minthouz-rechargeable-heated-gloves-w-2x-3000mah-batteries-3-heat-settings-27-free-s-h",
-        "postedAt": "12/30 02:31",
+        "url": "https://slickdeals.net/f/20605818-columbia-men-s-glennaker-lake-ii-rain-jacket-medium-or-3x-select-colors-28-00?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+        "postedAt": "12/30 15:36",
         "verdict": "low",
-        "score": 75,
+        "score": 65,
         "status": "live",
         "reasons": [
-          "동계 백패킹 및 야외 활동에 유용한 3000mAh 배터리 내장 발열 장갑",
-          "프로모션 코드 적용으로 현지가 27달러 역대급 가성비"
+          "가성비 좋은 방수 레이주 자켓 특가",
+          "미국 내 무료 배송"
         ],
         "cons": [
-          "직구 제품으로 국내 AS 불가 및 배대지 이용 필요"
+          "특정 사이즈(3X 등) 위주로 할인 적용"
         ],
         "hist": [
-          35.0,
-          28.0,
-          26.99
+          50.0,
+          28.0
+        ]
+      },
+      {
+        "id": "sd-20604579",
+        "title": "민투즈 충전식 방한 장갑",
+        "productKey": "minthouz-heated-gloves",
+        "cat": "동계용품",
+        "price": 27.0,
+        "origPrice": 49.99,
+        "prevLow": 29.0,
+        "currency": "USD",
+        "isOverseas": true,
+        "shop": "Amazon",
+        "source": "Slickdeals(해외)",
+        "url": "https://slickdeals.net/f/20604579-minthouz-rechargeable-heated-gloves-w-2x-3000mah-batteries-3-heat-settings-27-free-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+        "postedAt": "12/30 02:31",
+        "verdict": "low",
+        "score": 70,
+        "status": "live",
+        "reasons": [
+          "동계 백패킹 및 혹한기 산행에 유용한 발열 장갑",
+          "50% 할인 쿠폰 적용가"
+        ],
+        "cons": [
+          "배터리 포함으로 무게감이 있음"
+        ],
+        "hist": [
+          49.99,
+          27.0
         ]
       },
       {
@@ -1989,35 +2017,6 @@
         "hist": [
           25.0,
           14.95
-        ]
-      },
-      {
-        "id": "slickdeals-20591004",
-        "title": "GVDV 1200D 포터블 폴딩 캠핑 야전침대 w/ 2-Sided 매트리스",
-        "productKey": "gvdv-folding-cot",
-        "cat": "가구·스틱",
-        "price": 39.9,
-        "origPrice": 70.0,
-        "prevLow": 39.9,
-        "currency": "USD",
-        "isOverseas": true,
-        "shop": "Walmart",
-        "source": "Slickdeals(해외)",
-        "url": "https://slickdeals.net/f/20591004-39-89-gvdv-folding-camping-cot-with-2-sided-comfort-mattress-75-28-at-walmart-com?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-        "postedAt": "12/26 18:43",
-        "verdict": "low",
-        "score": 68,
-        "status": "live",
-        "reasons": [
-          "양면 매트리스가 포함된 튼튼한 오토캠핑용 야전침대 특가",
-          "월마트 무료 배송 포함"
-        ],
-        "cons": [
-          "배대지 이용 필요 및 부피와 무게로 인해 백패킹 무관"
-        ],
-        "hist": [
-          70.0,
-          39.9
         ]
       }
     ]
@@ -2996,5 +2995,5 @@
       }
     ]
   },
-  "updatedAt": "2026-12-30 23:46 KST"
+  "updatedAt": "2026-12-31 01:40 KST"
 }
