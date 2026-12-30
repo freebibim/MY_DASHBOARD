@@ -991,8 +991,37 @@
     }
   ],
   "deals": {
-    "lastRunAt": "2026-12-30 03:42",
+    "lastRunAt": "2026-12-30 09:43",
     "items": [
+      {
+        "id": "ppomppu-759621",
+        "title": "핫앤핫 대용량 슈퍼곰도리 핫팩 160g + 군용 손난로 50개",
+        "productKey": "hot-hot-supergomdori",
+        "cat": "동계용품",
+        "price": 26100,
+        "origPrice": 35000,
+        "prevLow": 25000,
+        "currency": "KRW",
+        "isOverseas": false,
+        "shop": "G마켓",
+        "source": "뽐뿌 국내",
+        "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=759621",
+        "postedAt": "12/29 19:22",
+        "verdict": "near",
+        "score": 75,
+        "status": "live",
+        "reasons": [
+          "동계 백패킹 필수 품목인 대용량 핫팩 대량 구성",
+          "가성비 좋은 160g 규격"
+        ],
+        "cons": [
+          "부피와 무게가 나가서 백패킹 시 수납 고려 필요"
+        ],
+        "hist": [
+          35000,
+          26100
+        ]
+      },
       {
         "id": "sd-20600904",
         "title": "Coast QB2R 2000 루멘 충전식 유틸리티 라이트",
@@ -1984,35 +2013,6 @@
           650000,
           589200
         ]
-      },
-      {
-        "id": "ppom-759029",
-        "title": "아이더 26년 신상 남여공용 롱다운자켓",
-        "productKey": "eider-long-down",
-        "cat": "의류",
-        "price": 151560,
-        "origPrice": 200000,
-        "prevLow": 160000,
-        "currency": "KRW",
-        "isOverseas": false,
-        "shop": "옥션",
-        "source": "뽐뿌 국내",
-        "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=759029",
-        "postedAt": "12/26 09:41",
-        "verdict": "avg",
-        "score": 50,
-        "status": "live",
-        "reasons": [
-          "무릎 아래까지 내려오는 긴 기장으로 방한 효과 우수",
-          "26년 신상 모델 할인"
-        ],
-        "cons": [
-          "활동성이 중요한 등산 및 백패킹용으로는 부적합"
-        ],
-        "hist": [
-          200000,
-          151560
-        ]
       }
     ]
   },
@@ -2990,5 +2990,5 @@
       }
     ]
   },
-  "updatedAt": "2026-12-30 07:29 KST"
+  "updatedAt": "2026-12-30 09:43 KST"
 }
