@@ -991,8 +991,94 @@
     }
   ],
   "deals": {
-    "lastRunAt": "2026-12-30 11:45",
+    "lastRunAt": "2026-12-30 15:55",
     "items": [
+      {
+        "id": "sd-20604579",
+        "title": "Minthouz 충전식 방한 장갑",
+        "productKey": "minthouz-heated-gloves",
+        "cat": "동계용품",
+        "price": 27.0,
+        "origPrice": 50.0,
+        "prevLow": 27.0,
+        "currency": "USD",
+        "isOverseas": true,
+        "shop": "Amazon",
+        "source": "Slickdeals(해외)",
+        "url": "https://slickdeals.net/f/20604579-minthouz-rechargeable-heated-gloves-w-2x-3000mah-batteries-3-heat-settings-27-free-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+        "postedAt": "12/30 02:31",
+        "verdict": "low",
+        "score": 75,
+        "status": "live",
+        "reasons": [
+          "배터리 포함 충전식 방한 장갑 50% 할인 특가",
+          "동계 백패킹 및 야외 활동 시 손 시림 방지에 유용"
+        ],
+        "cons": [
+          "배터리 내장으로 무게감 및 부피가 있을 수 있음"
+        ],
+        "hist": [
+          50.0,
+          27.0
+        ]
+      },
+      {
+        "id": "sd-20603400",
+        "title": "브룩스 맨즈 하이페리온 3 러닝화",
+        "productKey": "brooks-hyperion-3",
+        "cat": "신발",
+        "price": 79.99,
+        "origPrice": 100.0,
+        "prevLow": 79.99,
+        "currency": "USD",
+        "isOverseas": true,
+        "shop": "Woot!",
+        "source": "Slickdeals(해외)",
+        "url": "https://slickdeals.net/f/20603400-brooks-men-s-hyperion-3-running-shoes-various-79-99-free-shipping-w-prime-or-6-fee-per-order?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+        "postedAt": "12/30 00:32",
+        "verdict": "near",
+        "score": 60,
+        "status": "live",
+        "reasons": [
+          "브룩스 경량 러닝화 특가 할인"
+        ],
+        "cons": [
+          "등산화·트레일런닝화가 아닌 로드 러닝화 모델"
+        ],
+        "hist": [
+          100.0,
+          79.99
+        ]
+      },
+      {
+        "id": "sd-20600904",
+        "title": "코스트 QB2R 2000루멘 충전식 유틸리티 라이트",
+        "productKey": "coast-qb2r",
+        "cat": "랜턴",
+        "price": 14.88,
+        "origPrice": 25.0,
+        "prevLow": 14.88,
+        "currency": "USD",
+        "isOverseas": true,
+        "shop": "Home Depot",
+        "source": "Slickdeals(해외)",
+        "url": "https://slickdeals.net/f/20600904-coast-qb2r-2000-lumen-rechargeable-freestanding-utility-light-w-magnet-14-88-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+        "postedAt": "12/30 02:59",
+        "verdict": "low",
+        "score": 70,
+        "status": "live",
+        "reasons": [
+          "최대 2000루멘 밝기의 충전식 작업/캠핑용 랜턴",
+          "자석 내장으로 오토캠핑 및 베이스캠프용으로 활용도 높음"
+        ],
+        "cons": [
+          "백패킹용으로는 부피와 무게가 다소 나갈 수 있음"
+        ],
+        "hist": [
+          25.0,
+          14.88
+        ]
+      },
       {
         "id": "ppomppu-759665",
         "title": "네파 투부스 다운 자켓",
@@ -1170,35 +1256,6 @@
         "hist": [
           35000,
           26100
-        ]
-      },
-      {
-        "id": "sd-20600904",
-        "title": "Coast QB2R 2000 루멘 충전식 유틸리티 라이트",
-        "productKey": "coast-qb2r",
-        "cat": "랜턴",
-        "price": 1490,
-        "origPrice": 2500,
-        "prevLow": 1488,
-        "currency": "USD",
-        "isOverseas": true,
-        "shop": "Home Depot",
-        "source": "Slickdeals(해외)",
-        "url": "https://slickdeals.net/f/20600904-coast-qb2r-2000-lumen-rechargeable-freestanding-utility-light-w-magnet-14-88-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-        "postedAt": "12/29 02:59",
-        "verdict": "low",
-        "score": 75,
-        "status": "live",
-        "reasons": [
-          "2000루멘 고광량 충전식 랜턴으로 동계 캠핑 유틸리티 조명으로 적합",
-          "자석 및 프리스타일 거치 가능하여 활용도 높음"
-        ],
-        "cons": [
-          "백패킹용으로는 다소 무거울 수 있음"
-        ],
-        "hist": [
-          2500,
-          1490
         ]
       },
       {
@@ -1959,64 +2016,6 @@
         "hist": [
           100.0,
           50.0
-        ]
-      },
-      {
-        "id": "src-rei-past-season",
-        "title": "REI 과거 시즌 의류 및 자켓류 최대 50% 할인",
-        "productKey": "rei-past-season-apparel",
-        "cat": "의류",
-        "price": 50,
-        "origPrice": 100,
-        "prevLow": 60,
-        "currency": "USD",
-        "isOverseas": true,
-        "shop": "REI",
-        "source": "Slickdeals(해외)",
-        "url": "https://slickdeals.net/f/20590560-rei-up-to-50-off-past-season-styles-clothing-jackets-cycling-fitness-apparel-more-free-shipping-for-rei-members-or-on-100?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-        "postedAt": "12/26 14:46",
-        "verdict": "low",
-        "score": 65,
-        "status": "live",
-        "reasons": [
-          "아웃도어 의류 및 자켓류 이월 상품 최대 반값 할인",
-          "회원 무료 배송 혜택 활용 가능"
-        ],
-        "cons": [
-          "사이즈 및 색상 재고가 한정적일 수 있음"
-        ],
-        "hist": [
-          100,
-          50
-        ]
-      },
-      {
-        "id": "src-minthouz-heated-gloves",
-        "title": "Minthouz 5000mAh 충전식 발열 장갑",
-        "productKey": "minthouz-rechargeable-heated-gloves",
-        "cat": "동계용품",
-        "price": 25,
-        "origPrice": 50,
-        "prevLow": 25,
-        "currency": "USD",
-        "isOverseas": true,
-        "shop": "Amazon",
-        "source": "Slickdeals(해외)",
-        "url": "https://slickdeals.net/f/20588280-minthouz-men-s-women-s-rechargeable-heated-gloves-w-5000mah-dual-batteries-3-heat-settings-size-l-xl-2-colors-from-24-99-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-        "postedAt": "12/26 23:55",
-        "verdict": "low",
-        "score": 75,
-        "status": "live",
-        "reasons": [
-          "5000mAh 대용량 배터리 포함 3단계 온도 조절 발열 장갑",
-          "동계 백패킹 및 산행 시 손 시림 방지에 유용한 방한 용품"
-        ],
-        "cons": [
-          "프로모션 코드 적용 필수"
-        ],
-        "hist": [
-          50,
-          25
         ]
       }
     ]
@@ -2995,5 +2994,5 @@
       }
     ]
   },
-  "updatedAt": "2026-12-30 13:51 KST"
+  "updatedAt": "2026-12-30 15:55 KST"
 }
