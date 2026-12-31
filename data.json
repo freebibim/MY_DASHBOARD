@@ -958,8 +958,66 @@
     }
   ],
   "deals": {
-    "lastRunAt": "2026-12-31 09:42",
+    "lastRunAt": "2026-12-31 21:45",
     "items": [
+      {
+        "id": "ppomppu-759900",
+        "title": "[11번가] 송병장 핫팩 대용량 150G 30개",
+        "productKey": "songbyungjang-hotpack-150g-30",
+        "cat": "동계용품",
+        "price": 11900,
+        "origPrice": 15000,
+        "prevLow": 11500,
+        "currency": "KRW",
+        "isOverseas": false,
+        "shop": "11번가",
+        "source": "뽐뿌 국내",
+        "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=759900",
+        "postedAt": "12/31 12:28",
+        "verdict": "low",
+        "score": 85,
+        "status": "live",
+        "reasons": [
+          "동계 등산 및 아웃도어 활동 필수품인 대용량 핫팩 특가",
+          "개당 약 396원으로 가성비 우수"
+        ],
+        "cons": [
+          "소모품으로 재고 소진 시 종료"
+        ],
+        "hist": [
+          15000,
+          11900
+        ]
+      },
+      {
+        "id": "ppomppu-759898",
+        "title": "[G마켓] 핫앤핫 대용량 슈퍼곰도리 핫팩 160g 50개",
+        "productKey": "hotnhot-supergomdori-160g-50",
+        "cat": "동계용품",
+        "price": 25500,
+        "origPrice": 30000,
+        "prevLow": 25000,
+        "currency": "KRW",
+        "isOverseas": false,
+        "shop": "G마켓",
+        "source": "뽐뿌 국내",
+        "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=759898",
+        "postedAt": "12/31 11:41",
+        "verdict": "low",
+        "score": 82,
+        "status": "live",
+        "reasons": [
+          "24시간 지속되는 160g 대용량 동계용 핫팩",
+          "부직포가 부드러워 야외 활동 시 사용감 좋음"
+        ],
+        "cons": [
+          "부피와 무게가 있어 백패킹 시 수납 고려 필요"
+        ],
+        "hist": [
+          30000,
+          25500
+        ]
+      },
       {
         "id": "ppom-759801",
         "title": "노스페이스 남성 무브 라이트 EX 하이브리드 다운 코트 BLACK",
@@ -1926,64 +1984,6 @@
         "hist": [
           60000,
           38760
-        ]
-      },
-      {
-        "id": "deal-02",
-        "title": "호카 유니섹스 리스토어 TC 슬립온",
-        "productKey": "hoka-restore-tc",
-        "cat": "신발",
-        "price": 88,
-        "origPrice": 120,
-        "prevLow": 90,
-        "currency": "USD",
-        "isOverseas": true,
-        "shop": "Zappos",
-        "source": "Slickdeals(해외)",
-        "url": "https://slickdeals.net/f/20589534-hoka-men-s-or-women-s-restore-tc-slip-on-shoe-2-colors-88-free-shipping",
-        "postedAt": "12/27 08:31",
-        "verdict": "low",
-        "score": 75,
-        "status": "live",
-        "reasons": [
-          "아웃도어 후식용 및 캠핑용 리커버리 슈즈로 인기",
-          "미국 내 무료 배송 혜택"
-        ],
-        "cons": [
-          "배대지 이용 필요 및 사이즈 선택 유의"
-        ],
-        "hist": [
-          120,
-          88
-        ]
-      },
-      {
-        "id": "ppomppu-759131",
-        "title": "[롯데백화점] 밀레 남성 26FW 노이 롱 2L 기능성 벤치다운 자켓",
-        "productKey": "millet-noi-down",
-        "cat": "의류",
-        "price": 119930,
-        "origPrice": 250000,
-        "prevLow": 120000,
-        "currency": "KRW",
-        "isOverseas": false,
-        "shop": "롯데백화점",
-        "source": "뽐뿌 국내",
-        "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=759131",
-        "postedAt": "12/27 05:16",
-        "verdict": "low",
-        "score": 65,
-        "status": "live",
-        "reasons": [
-          "겨울철 방한 및 베이스캠프 대기용으로 적합한 롱다운 자켓 특가",
-          "무료 배송 혜택"
-        ],
-        "cons": [
-          "백패킹용으로는 부피와 무게가 다소 나갈 수 있음"
-        ],
-        "hist": [
-          250000,
-          119930
         ]
       }
     ]
@@ -2962,5 +2962,5 @@
       }
     ]
   },
-  "updatedAt": "2026-12-31 19:44 KST"
+  "updatedAt": "2026-12-31 21:45 KST"
 }
