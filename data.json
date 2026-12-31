@@ -958,8 +958,37 @@
     }
   ],
   "deals": {
-    "lastRunAt": "2026-12-31 01:40",
+    "lastRunAt": "2026-12-31 09:42",
     "items": [
+      {
+        "id": "ppom-759801",
+        "title": "노스페이스 남성 무브 라이트 EX 하이브리드 다운 코트 BLACK",
+        "productKey": "northface-move-light-ex",
+        "cat": "의류",
+        "price": 193980,
+        "origPrice": 277000,
+        "prevLow": 190000,
+        "currency": "KRW",
+        "isOverseas": false,
+        "shop": "29cm",
+        "source": "뽐뿌 국내",
+        "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=759801",
+        "postedAt": "12/31 00:10",
+        "verdict": "near",
+        "score": 65,
+        "status": "live",
+        "reasons": [
+          "겨울철 아웃도어 및 일상용으로 활용하기 좋은 다운 코트 특가",
+          "카카오페이 결제 및 30% 쿠폰 적용으로 가격 메리트 있음"
+        ],
+        "cons": [
+          "백패킹용으로는 기장이 길어 다소 무겁고 거추장스러울 수 있음"
+        ],
+        "hist": [
+          277000,
+          193980
+        ]
+      },
       {
         "id": "sd-20605818",
         "title": "콜롬비아 남성 글렌네커 레이크 2 레인 자켓",
@@ -1956,35 +1985,6 @@
           250000,
           119930
         ]
-      },
-      {
-        "id": "ppomppu4-127012",
-        "title": "[아마존] 롯지 미국 250주년 기념 무쇠팬 10.25인치",
-        "productKey": "lodge-250th-skillet",
-        "cat": "취사·식수",
-        "price": 14.95,
-        "origPrice": 25.0,
-        "prevLow": 14.95,
-        "currency": "USD",
-        "isOverseas": true,
-        "shop": "아마존",
-        "source": "뽐뿌 해외",
-        "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu4&no=127012",
-        "postedAt": "12/19 15:35",
-        "verdict": "low",
-        "score": 70,
-        "status": "live",
-        "reasons": [
-          "캠핑 및 오캠용으로 활용도 높은 롯지 250주년 기념 무쇠팬 역대급 할인가",
-          "미국 현지가 기준 15불 미만 혜택"
-        ],
-        "cons": [
-          "무쇠팬 특성상 무게가 나가 백패킹용으로는 부적합"
-        ],
-        "hist": [
-          25.0,
-          14.95
-        ]
       }
     ]
   },
@@ -2962,5 +2962,5 @@
       }
     ]
   },
-  "updatedAt": "2026-12-31 07:34 KST"
+  "updatedAt": "2026-12-31 09:42 KST"
 }
