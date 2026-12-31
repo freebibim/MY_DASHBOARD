@@ -1,6 +1,68 @@
 {
   "youtube": [
     {
+      "date": "2027-01-01",
+      "label": "1/1 (금)",
+      "intro": "출근길에 귀로 듣기 좋은 인문, 과학, 아웃도어 및 토크 프로그램 모음입니다.",
+      "items": [
+        {
+          "vid": "r_gn-RzT8Kg",
+          "title": "백패킹 필수 장비 7가지, 왜 2개씩 필요할까?",
+          "channel": "노마로드 Backpacking",
+          "cat": "outdoor",
+          "dur": "13:29",
+          "durMin": 13,
+          "pub": "6시간 전",
+          "screenRec": true,
+          "why": "백패킹 필수 장비 노하우를 다룬 영상으로 (주말에 화면으로 보기 좋아요)"
+        },
+        {
+          "vid": "MWfmUfZ6sis",
+          "title": "리만가설, 소수는 왜 양자 세계를 닮았을까 | 눈으로 이해하기",
+          "channel": "특이점탐구생활",
+          "cat": "science",
+          "dur": "16:27",
+          "durMin": 16,
+          "pub": "6일 전",
+          "screenRec": false,
+          "why": "수학적 호기심을 채워주는 흥미로운 과학 해설"
+        },
+        {
+          "vid": "T5nw20-4KGI",
+          "title": "세상을 다스린 황제는 왜 자기 자신과 싸웠을까?",
+          "channel": "AI 시대에 꼭 필요한 인문학 | 사상가 100인",
+          "cat": "human",
+          "dur": "40:30",
+          "durMin": 41,
+          "pub": "17시간 전",
+          "screenRec": false,
+          "why": "출근길 깊은 사색을 돕는 인문학 강의"
+        },
+        {
+          "vid": "8tWziln9cTE",
+          "title": "사회초년생을 위한 화술 특강",
+          "channel": "침착맨",
+          "cat": "talk",
+          "dur": "2:36:24",
+          "durMin": 156,
+          "pub": "3주 전",
+          "screenRec": false,
+          "why": "편안하게 들으면서 소통 능력을 키울 수 있는 대화 특강"
+        },
+        {
+          "vid": "RXc1-kmS_2Y",
+          "title": "[EP.1 FULL] ※오해하지 마세요 진짜 단합 중입니다※  | 🤝담합대회",
+          "channel": "채널 반달",
+          "cat": "talk",
+          "dur": "1:21:26",
+          "durMin": 81,
+          "pub": "5일 전",
+          "screenRec": false,
+          "why": "가볍게 웃으며 출근길 지루함을 달래주는 토크 콘텐츠"
+        }
+      ]
+    },
+    {
       "date": "2026-12-31",
       "label": "12/31 (목)",
       "intro": "아웃도어 정보부터 인문학과 깊이 있는 토크까지 출근길에 듣기 좋은 알찬 콘텐츠를 모았습니다.",
@@ -880,79 +942,6 @@
           "pub": "2주 전",
           "screenRec": false,
           "why": "가볍고 흥미로운 이야기로 출근길 지루함을 달래기 좋은 토크 콘텐츠입니다."
-        }
-      ]
-    },
-    {
-      "date": "2026-12-17",
-      "label": "12/17 (목)",
-      "intro": "출근길에 듣기 좋은 아웃도어, 테크, 인문 교양 콘텐츠 6선입니다.",
-      "items": [
-        {
-          "vid": "d_OJiYqpcT4",
-          "title": "Rab vs Arc'teryx vs Patagonia: 제가 소프트쉘 재킷 5종을 직접 테스트해봤습니다. 여러분은 그럴 필요가 없어요.",
-          "channel": "Review Gizmo",
-          "cat": "outdoor",
-          "dur": "4:49",
-          "durMin": 5,
-          "pub": "3주 전",
-          "screenRec": true,
-          "why": "소프트쉘 재킷 5종 비교 테스트 실물 리뷰 (주말에 화면으로 보기 좋아요)"
-        },
-        {
-          "vid": "pYtvKPaZIH0",
-          "title": "[피클 AI] 피클AI로 월 200만원 버는 방법",
-          "channel": "AI신사",
-          "cat": "tech",
-          "dur": "8:44",
-          "durMin": 9,
-          "pub": "13일 전",
-          "screenRec": false,
-          "why": "AI 활용 부업 트렌드를 오디오로 가볍게 청취하기 좋습니다."
-        },
-        {
-          "vid": "F1PKfbB_e7s",
-          "title": "AI 디자인 1위 정체 밝혀졌다.. 작은 스타트업 신모델 반란.. ㄷㄷ",
-          "channel": "성공지식백과",
-          "cat": "tech",
-          "dur": "6:53",
-          "durMin": 7,
-          "pub": "12일 전",
-          "screenRec": false,
-          "why": "최신 AI 디자인 트렌드와 스타트업 소식을 빠르게 파악할 수 있습니다."
-        },
-        {
-          "vid": "-gjMEpwjPlI",
-          "title": "[경주문화유산해설사 양성교육] 신라의 궁성, 천년 왕경의 역사와 문화 | 손수협 국립경주박물관대학 교수",
-          "channel": "신라문화원TV",
-          "cat": "human",
-          "dur": "1:01:53",
-          "durMin": 62,
-          "pub": "13일 전",
-          "screenRec": false,
-          "why": "신라 역사와 문화에 대한 깊이 있는 해설 강의로 몰입감이 좋습니다."
-        },
-        {
-          "vid": "hDAetuUDYR8",
-          "title": "[감동과 교양의 명작] 자식에게 재산을 물려준 날, 왜 부모의 자리가 사라질까?｜『대지』 에밀 졸라 #대지 #에밀졸라 #명작오디오북",
-          "channel": "지혜와팁",
-          "cat": "human",
-          "dur": "19:27",
-          "durMin": 19,
-          "pub": "9일 전",
-          "screenRec": false,
-          "why": "명작 소설을 바탕으로 한 오디오북으로 출근길 교양을 채우기 좋습니다."
-        },
-        {
-          "vid": "G3nvissuD_8",
-          "title": "他们笑我穿着朴素毫无家底，可谁都猜不到，我每一次看似平常的出手，都在默默埋下财富版图的伏笔",
-          "channel": "失控漫剧社",
-          "cat": "sports",
-          "dur": "7:21:00",
-          "durMin": 441,
-          "pub": "12시간 전",
-          "screenRec": false,
-          "why": "긴 호흡으로 이어지는 오디오 콘텐츠입니다."
         }
       ]
     }
@@ -2963,5 +2952,5 @@
       }
     ]
   },
-  "updatedAt": "2027-01-01 05:31 KST"
+  "updatedAt": "2027-01-01 06:01 KST"
 }
