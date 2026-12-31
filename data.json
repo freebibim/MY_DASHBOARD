@@ -958,8 +958,38 @@
     }
   ],
   "deals": {
-    "lastRunAt": "2026-12-31 23:46",
+    "lastRunAt": "2027-01-01 05:31",
     "items": [
+      {
+        "id": "columbia-rain-jacket-2488",
+        "title": "컬럼비아 남성 글레네커 레이크 II 레인 자켓 (1X)",
+        "productKey": "columbia-glennaker-lake-2",
+        "cat": "의류",
+        "price": 24.88,
+        "origPrice": 35.0,
+        "prevLow": 24.88,
+        "currency": "USD",
+        "isOverseas": true,
+        "shop": "Amazon",
+        "source": "Slickdeals(해외)",
+        "url": "https://slickdeals.net/f/20611506-columbia-men-s-glennaker-lake-ii-rain-jacket-size-1x-sail-red-black-24-88-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+        "postedAt": "12/31 19:09",
+        "verdict": "low",
+        "score": 65,
+        "status": "live",
+        "reasons": [
+          "아웃도어 방수 자켓 역대급 할인가",
+          "우중 산행 및 캠핑용 방풍·방수 자켓으로 활용 용이"
+        ],
+        "cons": [
+          "사이즈가 1X(US 빅사이즈)로 매우 큼",
+          "미국 내 배대지 이용 필요"
+        ],
+        "hist": [
+          35.0,
+          24.88
+        ]
+      },
       {
         "id": "ppomppu-759900",
         "title": "[11번가] 송병장 핫팩 대용량 150g 30개",
@@ -1956,35 +1986,6 @@
           59.9,
           39.9
         ]
-      },
-      {
-        "id": "sd-20590560",
-        "title": "REI 지난 시즌 의류 및 아웃도어 재킷 최대 50% 할인",
-        "productKey": "rei-past-season-apparel",
-        "cat": "의류",
-        "price": 50.0,
-        "origPrice": 100.0,
-        "prevLow": 50.0,
-        "currency": "USD",
-        "isOverseas": true,
-        "shop": "REI",
-        "source": "Slickdeals(해외)",
-        "url": "https://slickdeals.net/f/20590560-rei-up-to-50-off-past-season-styles-clothing-jackets-cycling-fitness-apparel-more-free-shipping-for-rei-members-or-on-100",
-        "postedAt": "12/26 14:46",
-        "verdict": "low",
-        "score": 70,
-        "status": "live",
-        "reasons": [
-          "유명 아웃도어 편집숍 REI 이월 상품 최대 반값 세일",
-          "다양한 방한 의류 및 자켓 득템 기회"
-        ],
-        "cons": [
-          "이월 상품이라 인기 사이즈가 빠르게 품절될 수 있음"
-        ],
-        "hist": [
-          100.0,
-          50.0
-        ]
       }
     ]
   },
@@ -2962,5 +2963,5 @@
       }
     ]
   },
-  "updatedAt": "2027-01-01 03:38 KST"
+  "updatedAt": "2027-01-01 05:31 KST"
 }
