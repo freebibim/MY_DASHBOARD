@@ -958,16 +958,16 @@
     }
   ],
   "deals": {
-    "lastRunAt": "2026-12-31 21:45",
+    "lastRunAt": "2026-12-31 23:46",
     "items": [
       {
         "id": "ppomppu-759900",
-        "title": "[11번가] 송병장 핫팩 대용량 150G 30개",
-        "productKey": "songbyungjang-hotpack-150g-30",
+        "title": "[11번가] 송병장 핫팩 대용량 150g 30개",
+        "productKey": "songbyeongjang-hotpack-150g-30",
         "cat": "동계용품",
         "price": 11900,
         "origPrice": 15000,
-        "prevLow": 11500,
+        "prevLow": 11900,
         "currency": "KRW",
         "isOverseas": false,
         "shop": "11번가",
@@ -978,11 +978,11 @@
         "score": 85,
         "status": "live",
         "reasons": [
-          "동계 등산 및 아웃도어 활동 필수품인 대용량 핫팩 특가",
-          "개당 약 396원으로 가성비 우수"
+          "동계 야외활동 및 등산 필수품인 대용량 핫팩 구성",
+          "개당 약 396원의 우수한 가성비"
         ],
         "cons": [
-          "소모품으로 재고 소진 시 종료"
+          "무게가 나 나가므로 백패킹 시 수량 조절 필요"
         ],
         "hist": [
           15000,
@@ -992,11 +992,11 @@
       {
         "id": "ppomppu-759898",
         "title": "[G마켓] 핫앤핫 대용량 슈퍼곰도리 핫팩 160g 50개",
-        "productKey": "hotnhot-supergomdori-160g-50",
+        "productKey": "hotnhot-super-gomdori-160g-50",
         "cat": "동계용품",
         "price": 25500,
         "origPrice": 30000,
-        "prevLow": 25000,
+        "prevLow": 25500,
         "currency": "KRW",
         "isOverseas": false,
         "shop": "G마켓",
@@ -1007,15 +1007,73 @@
         "score": 82,
         "status": "live",
         "reasons": [
-          "24시간 지속되는 160g 대용량 동계용 핫팩",
-          "부직포가 부드러워 야외 활동 시 사용감 좋음"
+          "동계 텐트 내 취침 및 혹한기 등산에 유용한 24시간 지속 대용량 핫팩",
+          "개당 500원대 이하의 합리적인 가격"
         ],
         "cons": [
-          "부피와 무게가 있어 백패킹 시 수납 고려 필요"
+          "대량 구매라 보관 공간 필요"
         ],
         "hist": [
           30000,
           25500
+        ]
+      },
+      {
+        "id": "ppomppu-759902",
+        "title": "[롯데온] 트라이 기모 내복세트",
+        "productKey": "try-fleece-thermal-set",
+        "cat": "의류",
+        "price": 8790,
+        "origPrice": 12000,
+        "prevLow": 8790,
+        "currency": "KRW",
+        "isOverseas": false,
+        "shop": "롯데온",
+        "source": "뽐뿌 국내",
+        "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=759902",
+        "postedAt": "12/31 12:56",
+        "verdict": "low",
+        "score": 75,
+        "status": "live",
+        "reasons": [
+          "동계 야외 활동 시 베이스레이어 레이어링용 기모 내복 세트",
+          "부담 없는 8천원대 특가"
+        ],
+        "cons": [
+          "보유 중인 브린제 기능성 내의와 용도가 겹칠 수 있음"
+        ],
+        "hist": [
+          12000,
+          8790
+        ]
+      },
+      {
+        "id": "slickdeals-20608362",
+        "title": "[Amazon] Carhartt Insulated Lunch Cooler",
+        "productKey": "carhartt-insulated-lunch-cooler",
+        "cat": "배낭·수납",
+        "price": 18.26,
+        "origPrice": 24.99,
+        "prevLow": 18.26,
+        "currency": "USD",
+        "isOverseas": true,
+        "shop": "Amazon",
+        "source": "Slickdeals(해외)",
+        "url": "https://slickdeals.net/f/20608362-carhartt-insulated-lunch-cooler-brown-or-gravel-18-26-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+        "postedAt": "12/30 22:00",
+        "verdict": "low",
+        "score": 70,
+        "status": "live",
+        "reasons": [
+          "캠핑 및 피크닉용 보냉/보온 런치 쿨러",
+          "내구성 좋은 카하트 재질"
+        ],
+        "cons": [
+          "경량 백패킹용으로는 부피와 무게가 있음"
+        ],
+        "hist": [
+          24.99,
+          18.26
         ]
       },
       {
@@ -1926,64 +1984,6 @@
         "hist": [
           100.0,
           50.0
-        ]
-      },
-      {
-        "id": "sd-20589534",
-        "title": "호카 유니섹스 리스토어 TC 슬립온 신발",
-        "productKey": "hoka-restore-tc",
-        "cat": "신발",
-        "price": 88.0,
-        "origPrice": 110.0,
-        "prevLow": 88.0,
-        "currency": "USD",
-        "isOverseas": true,
-        "shop": "Zappos",
-        "source": "Slickdeals(해외)",
-        "url": "https://slickdeals.net/f/20589534-hoka-men-s-or-women-s-restore-tc-slip-on-shoe-2-colors-88-free-shipping",
-        "postedAt": "12/27 08:31",
-        "verdict": "low",
-        "score": 68,
-        "status": "live",
-        "reasons": [
-          "캠핑 및 아웃도어 활동 후 리커버리 슈즈로 인기",
-          "무료 배송 혜택 포함"
-        ],
-        "cons": [
-          "보유 중인 호카 챌린저 GTX와 용도가 겹치지 않는 캠프/일상용"
-        ],
-        "hist": [
-          110.0,
-          88.0
-        ]
-      },
-      {
-        "id": "deal-01",
-        "title": "블랙야크 플리스 자켓",
-        "productKey": "blackyak-fleece",
-        "cat": "의류",
-        "price": 38760,
-        "origPrice": 60000,
-        "prevLow": 40000,
-        "currency": "KRW",
-        "isOverseas": false,
-        "shop": "롯데ON",
-        "source": "뽐뿌 국내",
-        "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=759142",
-        "postedAt": "12/27 07:29",
-        "verdict": "low",
-        "score": 62,
-        "status": "live",
-        "reasons": [
-          "가성비 좋은 플리스 자켓 특가",
-          "동계 시즌 이너 또는 단독 활용 가능"
-        ],
-        "cons": [
-          "두께감이 있어 레이어링 시 품이 넉넉할 수 있음"
-        ],
-        "hist": [
-          60000,
-          38760
         ]
       }
     ]
@@ -2962,5 +2962,5 @@
       }
     ]
   },
-  "updatedAt": "2026-12-31 21:45 KST"
+  "updatedAt": "2026-12-31 23:46 KST"
 }
