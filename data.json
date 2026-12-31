@@ -947,8 +947,68 @@
     }
   ],
   "deals": {
-    "lastRunAt": "2027-01-01 05:31",
+    "lastRunAt": "2027-01-01 07:31",
     "items": [
+      {
+        "id": "src-columbia-glennaker-ii",
+        "title": "컬럼비아 남성 글레네커 레이크 II 레인 자켓 (사이즈 1X)",
+        "productKey": "columbia-glennaker-lake-2-rain-jacket",
+        "cat": "의류",
+        "price": 24.88,
+        "origPrice": 35.0,
+        "prevLow": 24.88,
+        "currency": "USD",
+        "isOverseas": true,
+        "shop": "Amazon",
+        "source": "Slickdeals(해외)",
+        "url": "https://slickdeals.net/f/20611506-columbia-men-s-glennaker-lake-ii-rain-jacket-size-1x-sail-red-black-24-88-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+        "postedAt": "12/31 19:09",
+        "verdict": "low",
+        "score": 65,
+        "status": "live",
+        "reasons": [
+          "188cm / 90kg 스펙에 맞는 1X(US XL급) 방수 자켓 특가",
+          "미국내 무료 배송 및 역대급 할인가 적용"
+        ],
+        "cons": [
+          "배대지 이용 필요",
+          "보유 중인 방수 자켓(몽벨 스톰크루저 등)과 용도 중복 가능성"
+        ],
+        "hist": [
+          35.0,
+          24.88
+        ]
+      },
+      {
+        "id": "src-tnf-vault-backpack",
+        "title": "노스페이스 볼트 랩탑 백팩 27L (안트라사이트 그레이)",
+        "productKey": "the-north-face-vault",
+        "cat": "배낭·수납",
+        "price": 39.2,
+        "origPrice": 64.4,
+        "prevLow": 39.2,
+        "currency": "USD",
+        "isOverseas": true,
+        "shop": "Amazon",
+        "source": "Slickdeals(해외)",
+        "url": "https://slickdeals.net/f/20611383-27l-the-north-face-vault-laptop-backpack-anthracite-grey-39-20-w-coupon?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+        "postedAt": "12/31 22:04",
+        "verdict": "low",
+        "score": 60,
+        "status": "live",
+        "reasons": [
+          "노스페이스 27L 데일리 및 가벼운 당일 산행용 백팩 할인",
+          "쿠폰 적용으로 가성비 우수"
+        ],
+        "cons": [
+          "배대지 비용 별도 발생",
+          "본격적인 백패킹용으로는 용량 부족"
+        ],
+        "hist": [
+          64.4,
+          39.2
+        ]
+      },
       {
         "id": "columbia-rain-jacket-2488",
         "title": "컬럼비아 남성 글레네커 레이크 II 레인 자켓 (1X)",
@@ -1916,64 +1976,6 @@
         "hist": [
           12.0,
           8.55
-        ]
-      },
-      {
-        "id": "src-759275",
-        "title": "[네이버] 에어박스 에어로플러스 TPU 캠핑 에어매트 10cm",
-        "productKey": "airbox-aeroplus-tpu-10cm",
-        "cat": "침낭·매트",
-        "price": 173000,
-        "origPrice": 305000,
-        "prevLow": 160000,
-        "currency": "KRW",
-        "isOverseas": false,
-        "shop": "네이버",
-        "source": "뽐뿌 국내",
-        "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=759275",
-        "postedAt": "12/28 05:40",
-        "verdict": "near",
-        "score": 65,
-        "status": "live",
-        "reasons": [
-          "정가 대비 약 40% 할인된 합리적인 가격",
-          "일반 PVC가 아닌 내구성 좋은 TPU 소재 적용"
-        ],
-        "cons": [
-          "중고 표기이나 샘플 새상품이라는 설명 확인 필요"
-        ],
-        "hist": [
-          305000,
-          173000
-        ]
-      },
-      {
-        "id": "sd-20591004",
-        "title": "GVDV 1200D 휴대용 폴딩 캠핑 야전침대 (매트 포함)",
-        "productKey": "gvdv-folding-cot",
-        "cat": "동계용품",
-        "price": 39.9,
-        "origPrice": 59.9,
-        "prevLow": 39.9,
-        "currency": "USD",
-        "isOverseas": true,
-        "shop": "Walmart",
-        "source": "Slickdeals(해외)",
-        "url": "https://slickdeals.net/f/20591004-39-89-gvdv-folding-camping-cot-with-2-sided-comfort-mattress-75-28-at-walmart-com",
-        "postedAt": "12/26 18:43",
-        "verdict": "low",
-        "score": 65,
-        "status": "live",
-        "reasons": [
-          "양면 매트가 포함된 가성비 캠핑 야전침대",
-          "넉넉한 75x28인치 사이즈"
-        ],
-        "cons": [
-          "무게가 나가는 백패킹용보다는 오토캠핑·차박용에 적합"
-        ],
-        "hist": [
-          59.9,
-          39.9
         ]
       }
     ]
@@ -2952,5 +2954,5 @@
       }
     ]
   },
-  "updatedAt": "2027-01-01 06:01 KST"
+  "updatedAt": "2027-01-01 07:31 KST"
 }
