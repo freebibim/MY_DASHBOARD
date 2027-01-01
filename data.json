@@ -947,8 +947,123 @@
     }
   ],
   "deals": {
-    "lastRunAt": "2027-01-01 17:46",
+    "lastRunAt": "2027-01-01 19:42",
     "items": [
+      {
+        "id": "sd-20613804",
+        "title": "Mac Sports 더블 캠핑 체어",
+        "productKey": "macsports-double-chair",
+        "cat": "가구·스틱",
+        "price": 39.99,
+        "origPrice": 55.0,
+        "prevLow": 39.99,
+        "currency": "USD",
+        "isOverseas": true,
+        "shop": "Costco",
+        "source": "Slickdeals(해외)",
+        "url": "https://slickdeals.net/f/20613804-mac-sports-double-camping-chair-39-99-free-shipping-costco-com",
+        "postedAt": "1/1 09:57",
+        "verdict": "low",
+        "score": 65,
+        "status": "live",
+        "reasons": [
+          "캠핑용 2인용 체어 역대급 할인가",
+          "무료 배송 포함"
+        ],
+        "cons": [
+          "부피가 커서 백패킹용으로는 부적합"
+        ],
+        "hist": [
+          55.0,
+          39.99
+        ]
+      },
+      {
+        "id": "pp-760021",
+        "title": "DOXX 인산철 고속충전 보조배터리 1만/2만mAh",
+        "productKey": "doxx-lifepo4-powerbank",
+        "cat": "동계용품",
+        "price": 19800,
+        "origPrice": 25000,
+        "prevLow": 19800,
+        "currency": "KRW",
+        "isOverseas": false,
+        "shop": "카카오",
+        "source": "뽐뿌 국내",
+        "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=760021",
+        "postedAt": "1/1 08:49",
+        "verdict": "low",
+        "score": 75,
+        "status": "live",
+        "reasons": [
+          "열폭주 위험이 낮은 인산철 배터리로 동계 야외 활동에 안전",
+          "기내 반입 가능 및 수명이 긴 장점"
+        ],
+        "cons": [
+          "1만mAh 기준 231g으로 초경량은 아님"
+        ],
+        "hist": [
+          25000,
+          19800
+        ]
+      },
+      {
+        "id": "sd-20611506",
+        "title": "컬럼비아 맨즈 글렌네커 레이크 II 레인 자켓",
+        "productKey": "columbia-glennaker-lake-2",
+        "cat": "의류",
+        "price": 24.88,
+        "origPrice": 35.0,
+        "prevLow": 24.88,
+        "currency": "USD",
+        "isOverseas": true,
+        "shop": "Amazon",
+        "source": "Slickdeals(해외)",
+        "url": "https://slickdeals.net/f/20611506-columbia-men-s-glennaker-lake-ii-rain-jacket-size-1x-sail-red-black-24-88-free-shipping-w-prime-or-on-35",
+        "postedAt": "1/1 19:09",
+        "verdict": "low",
+        "score": 45,
+        "status": "live",
+        "reasons": [
+          "가성비 좋은 방수 레인 자켓 특가"
+        ],
+        "cons": [
+          "사이즈가 1X(US 빅사이즈)로 한정되어 사용자 스펙에 다소 큼",
+          "보유 중인 아크테릭스/몽벨 하드쉘과 겹침"
+        ],
+        "hist": [
+          35.0,
+          24.88
+        ]
+      },
+      {
+        "id": "sd-20611383",
+        "title": "노스페이스 볼트 랩탑 백팩 27L",
+        "productKey": "thenorthface-vault-27l",
+        "cat": "배낭·수납",
+        "price": 39.2,
+        "origPrice": 64.4,
+        "prevLow": 39.2,
+        "currency": "USD",
+        "isOverseas": true,
+        "shop": "Amazon",
+        "source": "Slickdeals(해외)",
+        "url": "https://slickdeals.net/f/20611383-27l-the-north-face-vault-laptop-backpack-anthracite-grey-39-20-w-coupon",
+        "postedAt": "1/1 22:04",
+        "verdict": "low",
+        "score": 50,
+        "status": "live",
+        "reasons": [
+          "노스페이스 27L 일상 및 가성비 데이팩 할인"
+        ],
+        "cons": [
+          "백패킹용 대형 배낭이나 UL 배낭 용도에는 맞지 않음"
+        ],
+        "hist": [
+          64.4,
+          39.2
+        ]
+      },
       {
         "id": "columbia-great-heart-1",
         "title": "컬럼비아 남성 그레이트 하트 마운틴 하프집 티셔츠",
@@ -1857,123 +1972,6 @@
           30.0,
           15.0,
           14.88
-        ]
-      },
-      {
-        "id": "ppom-759492",
-        "title": "에어셀 워셔블 무자계 전기요 킹사이즈+가방",
-        "productKey": "aircell-electric-mat-king",
-        "cat": "동계용품",
-        "price": 49000,
-        "origPrice": 60000,
-        "prevLow": 49000,
-        "currency": "KRW",
-        "isOverseas": false,
-        "shop": "지마켓",
-        "source": "뽐뿌 국내",
-        "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=759492",
-        "postedAt": "12/29 06:04",
-        "verdict": "low",
-        "score": 85,
-        "status": "live",
-        "reasons": [
-          "에어셀 구조로 동계 캠핑 시 등배김 방지에 효과적",
-          "워셔블 및 무자계 설계로 아웃도어 환경에서 안전하게 사용 가능",
-          "전용 가방 포함 구성으로 수납 및 이동 편리"
-        ],
-        "cons": [
-          "킹사이즈로 부피가 약간 있어 백패킹보다는 오토캠핑/쉘터용에 적합"
-        ],
-        "hist": [
-          60000,
-          49000
-        ]
-      },
-      {
-        "id": "sd-20597007",
-        "title": "Arc'teryx Men's Vertex Alpine GTX Shoe",
-        "productKey": "arcteryx-vertex-alpine-gtx",
-        "cat": "신발",
-        "price": 131.25,
-        "origPrice": 200.0,
-        "prevLow": 140.0,
-        "currency": "USD",
-        "isOverseas": true,
-        "shop": "Zappos",
-        "source": "Slickdeals(해외)",
-        "url": "https://slickdeals.net/f/20597007-arc-teryx-men-s-vertex-alpine-gtx-shoe-black-131-25-free-shipping",
-        "postedAt": "12/28 21:44",
-        "verdict": "low",
-        "score": 75,
-        "status": "live",
-        "reasons": [
-          "아크테릭스 고어텍스 알파인 등산화 할인",
-          "국내 발사이즈 290mm 유저에게 적합한 고성능 장비"
-        ],
-        "cons": [
-          "미국 배대지 이용 필요"
-        ],
-        "hist": [
-          200.0,
-          131.25
-        ]
-      },
-      {
-        "id": "deal-arcteryx-vertex-alpine",
-        "title": "Arc'teryx Men's Vertex Alpine GTX Shoe ($131.25/무료배송)",
-        "productKey": "arcteryx-vertex-alpine-gtx",
-        "cat": "신발",
-        "price": 131.25,
-        "origPrice": 180.0,
-        "prevLow": 131.25,
-        "currency": "USD",
-        "isOverseas": true,
-        "shop": "Zappos",
-        "source": "Slickdeals(해외)",
-        "url": "https://slickdeals.net/f/20597007-arc-teryx-men-s-vertex-alpine-gtx-shoe-black-131-25-free-shipping",
-        "postedAt": "12/28 21:44",
-        "verdict": "low",
-        "score": 60,
-        "status": "live",
-        "reasons": [
-          "고어텍스 알파인 등산화 역대급 할인가",
-          "미국 내 무료 배송 혜택"
-        ],
-        "cons": [
-          "보유 중인 신발 사이즈(290mm)와 재고 실시간 확인 필요"
-        ],
-        "hist": [
-          180.0,
-          131.25
-        ]
-      },
-      {
-        "id": "deal-hoka-transport-gtx",
-        "title": "HOKA Men's Transport GORE-TEX Shoes ($87.20/무료배송)",
-        "productKey": "hoka-transport-gtx",
-        "cat": "신발",
-        "price": 87.2,
-        "origPrice": 150.0,
-        "prevLow": 87.2,
-        "currency": "USD",
-        "isOverseas": true,
-        "shop": "Zappos",
-        "source": "Slickdeals(해외)",
-        "url": "https://slickdeals.net/f/20599491-hoka-men-s-transport-gore-tex-shoes-black-87-17-free-shipping",
-        "postedAt": "12/28 23:05",
-        "verdict": "low",
-        "score": 55,
-        "status": "live",
-        "reasons": [
-          "호카 고어텍스 방수 트레킹화 특가",
-          "무료 배송 적용 가능"
-        ],
-        "cons": [
-          "호카 챌린저 GTX 290mm를 이미 보유하고 있어 중복 느낌 있음 (-30점 감점 반영)"
-        ],
-        "hist": [
-          150.0,
-          87.2
         ]
       }
     ]
@@ -2952,5 +2950,5 @@
       }
     ]
   },
-  "updatedAt": "2027-01-01 17:46 KST"
+  "updatedAt": "2027-01-01 19:43 KST"
 }
