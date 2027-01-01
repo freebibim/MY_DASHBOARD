@@ -947,8 +947,36 @@
     }
   ],
   "deals": {
-    "lastRunAt": "2027-01-01 07:31",
+    "lastRunAt": "2027-01-01 15:58",
     "items": [
+      {
+        "id": "item-760000",
+        "title": "블랙야크 귀달이 패딩캡 2BYHTF4911",
+        "productKey": "blackyak-padding-cap",
+        "cat": "동계용품",
+        "price": 18550,
+        "origPrice": 30000,
+        "prevLow": 19000,
+        "currency": "KRW",
+        "isOverseas": false,
+        "shop": "롯데온",
+        "source": "뽐뿌 국내",
+        "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=760000",
+        "postedAt": "1/1 05:30",
+        "verdict": "low",
+        "score": 65,
+        "status": "live",
+        "reasons": [
+          "겨울철 야외 활동 시 유용한 귀달이 패딩캡 1만원대 특가"
+        ],
+        "cons": [
+          "배송비 3,000원 별도"
+        ],
+        "hist": [
+          30000,
+          18550
+        ]
+      },
       {
         "id": "src-columbia-glennaker-ii",
         "title": "컬럼비아 남성 글레네커 레이크 II 레인 자켓 (사이즈 1X)",
@@ -1948,35 +1976,6 @@
           19.64,
           14.95
         ]
-      },
-      {
-        "id": "src-20595396",
-        "title": "칼라무스 울트레일 핑거리스 울 블렌드 장갑",
-        "productKey": "calamus-wooltrail-gloves",
-        "cat": "동계용품",
-        "price": 8.55,
-        "origPrice": 12.0,
-        "prevLow": 8.55,
-        "currency": "USD",
-        "isOverseas": true,
-        "shop": "아마존",
-        "source": "Slickdeals(해외)",
-        "url": "https://slickdeals.net/f/20595396-calamus-wooltrail-fishing-hunting-wool-gloves-small-medium-5-fingerless-heather-black-8-54?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-        "postedAt": "12/28 01:56",
-        "verdict": "low",
-        "score": 75,
-        "status": "live",
-        "reasons": [
-          "동계 산행 및 아웃도어 활동 시 손가락 조작이 편리한 핑거리스 울 블렌드 장갑",
-          "부담 없는 저렴한 가격"
-        ],
-        "cons": [
-          "한파 속 장시간 노출 시 손가락 끝 추위 유의"
-        ],
-        "hist": [
-          12.0,
-          8.55
-        ]
       }
     ]
   },
@@ -2954,5 +2953,5 @@
       }
     ]
   },
-  "updatedAt": "2027-01-01 13:53 KST"
+  "updatedAt": "2027-01-01 15:58 KST"
 }
