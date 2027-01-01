@@ -947,8 +947,95 @@
     }
   ],
   "deals": {
-    "lastRunAt": "2027-01-01 15:58",
+    "lastRunAt": "2027-01-01 17:46",
     "items": [
+      {
+        "id": "columbia-great-heart-1",
+        "title": "컬럼비아 남성 그레이트 하트 마운틴 하프집 티셔츠",
+        "productKey": "columbia-great-heart-halfzip",
+        "cat": "의류",
+        "price": 30150,
+        "origPrice": 50000,
+        "prevLow": 32000,
+        "currency": "KRW",
+        "isOverseas": false,
+        "shop": "롯데온",
+        "source": "뽐뿌 국내",
+        "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=760018",
+        "postedAt": "1/1 08:28",
+        "verdict": "low",
+        "score": 65,
+        "status": "live",
+        "reasons": [
+          "겨울철 아웃도어 및 레이어링용으로 활용하기 좋은 두께감",
+          "무료 배송 및 합리적인 가격대"
+        ],
+        "cons": [
+          "동일 브랜드 보유 제품과의 정합성 확인 필요"
+        ],
+        "hist": [
+          50000,
+          30150
+        ]
+      },
+      {
+        "id": "columbia-glennaker-2",
+        "title": "콜럼비아 남성 글레네이커 레이크 II 레인 자켓",
+        "productKey": "columbia-glennaker-lake-ii",
+        "cat": "의류",
+        "price": 2488.0,
+        "origPrice": 3500.0,
+        "prevLow": 2500.0,
+        "currency": "USD",
+        "isOverseas": true,
+        "shop": "Amazon",
+        "source": "Slickdeals(해외)",
+        "url": "https://slickdeals.net/f/20611506-columbia-men-s-glennaker-lake-ii-rain-jacket-size-1x-sail-red-black-24-88-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+        "postedAt": "12/31 19:09",
+        "verdict": "low",
+        "score": 62,
+        "status": "live",
+        "reasons": [
+          "가볍고 실용적인 방풍/방수 레인 자켓 특가",
+          "미국 내 무료 배송 적용"
+        ],
+        "cons": [
+          "사이즈가 1X로 제한적이며 해외 직구 필요"
+        ],
+        "hist": [
+          3500.0,
+          2488.0
+        ]
+      },
+      {
+        "id": "tnf-vault-backpack-3",
+        "title": "노스페이스 볼트 백팩 27L",
+        "productKey": "thenorthface-vault-27l",
+        "cat": "배낭·수납",
+        "price": 3920.0,
+        "origPrice": 6626.0,
+        "prevLow": 4000.0,
+        "currency": "USD",
+        "isOverseas": true,
+        "shop": "Amazon",
+        "source": "Slickdeals(해외)",
+        "url": "https://slickdeals.net/f/20611383-27l-the-north-face-vault-laptop-backpack-anthracite-grey-39-20-w-coupon?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+        "postedAt": "12/31 22:04",
+        "verdict": "low",
+        "score": 60,
+        "status": "live",
+        "reasons": [
+          "일상 및 가벼운 하이킹용으로 활용도 높은 노스페이스 백팩",
+          "쿠폰 할인 적용으로 가성비 우수"
+        ],
+        "cons": [
+          "대형 백팩(카콰 55 등) 보유자에겐 용도가 겹칠 수 있음"
+        ],
+        "hist": [
+          6626.0,
+          3920.0
+        ]
+      },
       {
         "id": "item-760000",
         "title": "블랙야크 귀달이 패딩캡 2BYHTF4911",
@@ -1887,94 +1974,6 @@
         "hist": [
           150.0,
           87.2
-        ]
-      },
-      {
-        "id": "src-20597007",
-        "title": "아크테릭스 남성 버텍스 알파인 GTX 등산화",
-        "productKey": "arcteryx-vertex-alpine-gtx",
-        "cat": "신발",
-        "price": 131.25,
-        "origPrice": 175.0,
-        "prevLow": 150.0,
-        "currency": "USD",
-        "isOverseas": true,
-        "shop": "Zappos",
-        "source": "Slickdeals(해외)",
-        "url": "https://slickdeals.net/f/20597007-arc-teryx-men-s-vertex-alpine-gtx-shoe-black-131-25-free-shipping",
-        "postedAt": "12/28 21:44",
-        "verdict": "low",
-        "score": 85,
-        "status": "live",
-        "reasons": [
-          "아크테릭스 고어텍스 알파인화 역대급 할인가 ($131.25)",
-          "미국 내 무료 배송"
-        ],
-        "cons": [
-          "직구 상품으로 배대지 이용 필요 및 사이즈 품절 주의",
-          "보유 중인 신발 모델과 브랜드 중복(-30점 감점 미적용 품목)"
-        ],
-        "hist": [
-          175.0,
-          131.25
-        ]
-      },
-      {
-        "id": "src-759417",
-        "title": "루메나 워머팟 프로 미니 온풍기",
-        "productKey": "lumena-warmerpot-pro",
-        "cat": "동계용품",
-        "price": 59000,
-        "origPrice": 69000,
-        "prevLow": 65000,
-        "currency": "KRW",
-        "isOverseas": false,
-        "shop": "루메나",
-        "source": "뽐뿌 국내",
-        "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=759417",
-        "postedAt": "12/28 15:41",
-        "verdict": "low",
-        "score": 60,
-        "status": "live",
-        "reasons": [
-          "동계 캠핑 및 실내 난방용으로 유용한 미니 온풍기 타임딜 할인",
-          "전도 센서 및 자동 종료 기능 탑재"
-        ],
-        "cons": [
-          "백패킹용으로는 부피와 무게가 다소 부담됨"
-        ],
-        "hist": [
-          69000,
-          59000
-        ]
-      },
-      {
-        "id": "src-127012",
-        "title": "롯지 미국 250주년 기념 무쇠팬 10.25인치",
-        "productKey": "lodge-250th-skillet-10.25",
-        "cat": "취사·식수",
-        "price": 14.95,
-        "origPrice": 19.64,
-        "prevLow": 14.95,
-        "currency": "USD",
-        "isOverseas": true,
-        "shop": "아마존",
-        "source": "뽐뿌 해외",
-        "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu4&no=127012",
-        "postedAt": "12/19 15:35",
-        "verdict": "low",
-        "score": 65,
-        "status": "live",
-        "reasons": [
-          "캠핑 및 야외 취사 시 활용하기 좋은 250주년 기념 무쇠팬",
-          "미국 현지 특가로 배대지 이용 시 가성비 우수"
-        ],
-        "cons": [
-          "무게가 무거워 백패킹용으로는 부적합하며 오토캠핑용에 적합"
-        ],
-        "hist": [
-          19.64,
-          14.95
         ]
       }
     ]
@@ -2953,5 +2952,5 @@
       }
     ]
   },
-  "updatedAt": "2027-01-01 15:58 KST"
+  "updatedAt": "2027-01-01 17:46 KST"
 }
