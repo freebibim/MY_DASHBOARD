@@ -947,7 +947,7 @@
     }
   ],
   "deals": {
-    "lastRunAt": "2027-01-01 21:44",
+    "lastRunAt": "2027-01-01 23:44",
     "items": [
       {
         "id": "sd-20613804",
@@ -967,12 +967,12 @@
         "score": 65,
         "status": "live",
         "reasons": [
-          "2인용 캠핑 체어 역대급 할인가",
-          "무료 배송 포함"
+          "코스트코 멤버십 할인가 적용",
+          "2인용 캠핑 체어 가성비 굿"
         ],
         "cons": [
-          "코스트코 멤버십 필요",
-          "부피가 커서 백패킹용으로는 부적합"
+          "부피가 커서 백패킹용으로는 부적합",
+          "코스트코 회원 한정"
         ],
         "hist": [
           54.99,
@@ -981,8 +981,8 @@
       },
       {
         "id": "sd-20611506",
-        "title": "컬럼비아 남성 글레네커 레이크 II 레인 자켓",
-        "productKey": "columbia-glennaker-lake-2-rain-jacket",
+        "title": "컬럼비아 맨즈 글렌네이커 레이크 2 레인 자켓",
+        "productKey": "columbia-glennaker-lake-2",
         "cat": "의류",
         "price": 24.88,
         "origPrice": 35.0,
@@ -994,15 +994,15 @@
         "url": "https://slickdeals.net/f/20611506-columbia-men-s-glennaker-lake-ii-rain-jacket-size-1x-sail-red-black-24-88-free-shipping-w-prime-or-on-35",
         "postedAt": "1/1 19:09",
         "verdict": "low",
-        "score": 50,
+        "score": 62,
         "status": "live",
         "reasons": [
-          "가성비 방수/방풍 레인 자켓 특가",
-          "아마존 쿠폰 적용가"
+          "아마존 추가 쿠폰 적용 레인 자켓 특가",
+          "가볍게 입기 좋은 방수 자켓"
         ],
         "cons": [
-          "특정 사이즈(1X) 한정 할인",
-          "유저 스펙(110/L) 대비 사이즈 불일치 가능성"
+          "사이즈가 1X(빅사이즈) 한정",
+          "보유 중인 경량 자켓류와 용도가 겹칠 수 있음"
         ],
         "hist": [
           35.0,
@@ -1011,7 +1011,7 @@
       },
       {
         "id": "sd-20611383",
-        "title": "노스페이스 볼트 27L 노트북 백팩",
+        "title": "노스페이스 볼트 랩탑 백팩 27L",
         "productKey": "the-north-face-vault-backpack",
         "cat": "배낭·수납",
         "price": 39.2,
@@ -1024,14 +1024,14 @@
         "url": "https://slickdeals.net/f/20611383-27l-the-north-face-vault-laptop-backpack-anthracite-grey-39-20-w-coupon",
         "postedAt": "1/1 22:04",
         "verdict": "low",
-        "score": 55,
+        "score": 60,
         "status": "live",
         "reasons": [
-          "노스페이스 데이팩 쿠폰 할인가",
-          "일상 및 가벼운 하이킹용으로 활용 가능"
+          "아마존 쿠폰 적용 노스페이스 27L 백팩 역대급 할인가",
+          "일상 및 가벼운 트레킹 겸용 가능"
         ],
         "cons": [
-          "본격적인 백패킹용 배낭은 아님"
+          "전문 백패킹용으로는 용량 부족 (27L)"
         ],
         "hist": [
           64.4,
@@ -2953,5 +2953,5 @@
       }
     ]
   },
-  "updatedAt": "2027-01-01 21:44 KST"
+  "updatedAt": "2027-01-01 23:44 KST"
 }
